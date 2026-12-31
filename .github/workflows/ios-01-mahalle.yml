@@ -4,7 +4,9 @@ on:
     branches: ["claude/tender-babbage-eait7y", main]
     paths: ["01-mahalle/oyun/**", ".github/workflows/ios-01-mahalle.yml"]
   workflow_dispatch:
-concurrency: { group: mahalle-ios-${{ github.ref }}, cancel-in-progress: true }
+concurrency:
+  group: mahalle-ios-${{ github.ref }}
+  cancel-in-progress: true
 permissions: { contents: read }
 env:
   GODOT: 4.5.1-stable
