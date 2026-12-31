@@ -44,9 +44,9 @@ varyant('poyraz',2,kiyafet=giy(G+'2',5,(.10,.18,.33),SIYAH,duz=True))
 ekle('dursun',7,('Dursun Kaya','Dursun Dayı',64,'Kahveci','Nüktedan, herkesin sırrını bilir, kimseye söylemez.','Kırk yıldır Dostlar Kahvehanesi’ni işletir. Baran’ın babasının en yakın arkadaşıydı.',b(yetenek=['Mahalle bilgisi'],ses=['dfki',.86,.92],iliski={'baran':'Babasının emaneti'})),
  yas=70,kas=.4,kilo=.62,boy=.4,oran=.4,kiyafet=giy(G+'1',0,(.55,.50,.40),(.14,.12,.10)),sac='short04',sac_renk=(.55,.54,.52),sakal=.15,biyik=1.,golge=.3,cilt='old_caucasian_male',kas_renk=(.35,.34,.33))
 ekle('meryem',8,('Meryem Karahan','Meryem Ana',56,'Baran’ın annesi','Dertli ama dik duran bir ana.','Eşini genç yaşta kaybetti, iki çocuğunu evlere temizliğe giderek büyüttü.',b(yetenek=[],ses=['kadin',.94,.94],iliski={'baran':'Oğlu','elif':'Kızı'})),
- yas=62,kadin=True,kas=.4,kilo=.66,boy=.35,cilt='middleage_caucasian_female',kiyafet=giy('female_casualsuit01',1,(.28,.16,.24),(.10,.09,.12),duz=True),sac='bob02',sac_renk=(.22,.19,.17))
+ yas=62,kadin=True,kas=.4,kilo=.66,boy=.35,cilt='middleage_caucasian_female',kiyafet=giy('female_casualsuit01',1,(.28,.16,.24),(.10,.09,.12),duz=True),sac='ponytail01',sac_renk=(.30,.27,.25))
 ekle('elif',9,('Elif Karahan','Elif',21,'Baran’ın kız kardeşi','Zeki, inatçı; ağabeyinin yolundan korkar.','Hukuk okuyor. Baran’ın bu hayattan çıkmasını istiyor.',b(yetenek=['Hukuk'],ses=['kadin',1.08,1.02],iliski={'baran':'Ağabeyi'})),
- yas=22,kadin=True,kas=.45,kilo=.4,boy=.5,cilt='young_caucasian_female',kiyafet=giy('female_casualsuit01',5,(.62,.60,.55),KOTK,duz=True),sac='long01',sac_renk=(.10,.06,.04))
+ yas=22,kadin=True,kas=.45,kilo=.4,boy=.5,cilt='young_caucasian_female',kiyafet=giy('female_casualsuit01',5,(.07,.34,.33),KOTK,duz=True),sac='long01',sac_renk=(.10,.06,.04))
 ekle('zeynep',10,('Zeynep Aksoy','Zeynep Hemşire',28,'Hemşire','Merhametli, sözünü sakınmaz.','Devlet Hastanesi’nde acil hemşiresi. Baran’la yarım kalmış bir hikâyesi var.',b(yetenek=['Tedavi'],ses=['kadin',1.0,1.0],iliski={'baran':'Yarım kalan sevda','poyraz':'Kardeşi gibi'})),
  yas=28,kadin=True,kas=.5,kilo=.42,boy=.55,cilt='young_caucasian_female2',kiyafet=giy('female_casualsuit01',5,(.70,.80,.82),(.55,.68,.72),duz=True),sac='ponytail01',sac_renk=(.13,.075,.04))
 ekle('riza',11,('Rıza Tekin','Komiser Rıza',48,'Komiser','Yorgun, dürüst, tecrübeli.','Yirmi beş yıllık polis. Baran’ın babasının dosyasını hâlâ kapatmadı.',b(yetenek=['Soruşturma'],ses=['dfki',.95,1.0],iliski={'baran':'Göz hapsinde tutar'})),
@@ -105,7 +105,7 @@ siv('sivil3',43,yas=24,kas=.5,kilo=.4,boy=.6,kiyafet=giy(G+'4',5,(.14,.36,.28),S
 siv('sivil4',44,yas=45,kas=.45,kilo=.75,boy=.45,kiyafet=giy(G+'3',4,(.36,.38,.22),BEJ),sac='short01',sac_renk=(.2,.18,.16),biyik=.9,golge=.5,cilt='middleage_caucasian_male')
 siv('kadin1',45,kadin=True,yas=35,kas=.45,kilo=.55,boy=.45,cilt='middleage_caucasian_female',kiyafet=giy('female_casualsuit01',1,(.30,.34,.44),(.12,.11,.12),duz=True),sac='long01',sac_renk=(.12,.07,.04),ses=['kadin',1.,1.04])
 siv('kadin2',46,kadin=True,yas=24,kas=.45,kilo=.4,boy=.5,cilt='young_caucasian_female2',kiyafet=giy('female_casualsuit01',5,(.40,.12,.16),KOT,duz=True),sac='braid01',sac_renk=(.10,.06,.035),ses=['kadin',1.1,1.06])
-siv('kadin3',47,kadin=True,yas=66,kas=.35,kilo=.7,boy=.3,cilt='old_caucasian_female',kiyafet=giy('female_casualsuit01',0,(.18,.22,.20),(.12,.10,.10),duz=True),sac='bob02',sac_renk=(.5,.48,.46),ses=['kadin',.9,.92])
+siv('kadin3',47,kadin=True,yas=66,kas=.35,kilo=.7,boy=.3,cilt='old_caucasian_female',kiyafet=giy('female_casualsuit01',0,(.18,.22,.20),(.12,.10,.10),duz=True),sac='ponytail01',sac_renk=(.5,.48,.46),ses=['kadin',.9,.92])
 siv('dusman1',51,yas=27,kas=.65,kilo=.45,boy=.55,kiyafet=giy(G+'5',3,(.07,.07,.09),KOTK),sac='short02',sac_renk=SIY,sakal=.7,biyik=.6,golge=.5,ses=['fettah',.98,1.06])
 siv('dusman2',52,yas=31,kas=.7,kilo=.6,boy=.65,kiyafet=giy(G+'2',4,(.14,.11,.09),HAKI,duz=True),sac=None,sakal=.9,biyik=.8,golge=.6,ses=['fahrettin',.92,1.06])
 siv('dusman3',53,yas=25,kas=.5,kilo=.35,boy=.5,kiyafet=giy(G+'6',5,(.30,.30,.32),SIYAH,duz=True),sac='short04',sac_renk=KOY,golge=.4,sakal=.2,ses=['fahrettin',1.08,1.12])

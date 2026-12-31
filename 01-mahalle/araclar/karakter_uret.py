@@ -210,7 +210,7 @@ def build(name,c):
     if not os.path.exists(TEX+snm): l=lum(im(R+f'textures/skin_{sn}.jpg',1024)); save(nmap(gaussian_filter(l,.7)-gaussian_filter(l,6),5.),snm,90)
     SK=g.mat('Cilt',tex=stx,normal='doku/'+snm,rough=.6)
     hd=(v[FV].mean(1)[:,1]>neck+.1)&~np.isin(REG[FV][:,0],[4,5,6])
-    for nm_,sel,mo in (('Kafa',f&hd,True),('Govde',f&~hd,False)):
+    for nm_,sel,mo in (('KafaYuz',f&hd,True),('Govde',f&~hd,False)):
         if not sel.any(): continue
         a,b=FV[sel],FT[sel]; t=np.concatenate([a[:,[0,1,2]],a[:,[0,2,3]]]);u=np.concatenate([b[:,[0,1,2]],b[:,[0,2,3]]])
         parts.append((nm_,split(P(v),n_all,W,t,u,UV,[(x-v)*sc for x in vm] if mo else None),SK,morN if mo else None))

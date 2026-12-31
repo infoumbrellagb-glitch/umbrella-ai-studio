@@ -1,0 +1,11 @@
+01 Mahalle  ·  Sürüm 1.0.0
+
+Bu oyundaki kişiler, olaylar ve kurumlar hayal ürünüdür.
+
+Motor: Godot Engine 4.5 (MIT).
+Karakter temel ağı: MakeHuman (CC0).
+Hareket verisi: "The data used in this project was obtained from mocap.cs.cmu.edu. Database created with funding from NSF EIA-0196217."
+Seslendirme: Piper Türkçe sesleri. fahrettin ve fettah CC0; dfki CC BY-NC-SA 4.0 (ticari olmayan kullanım).
+Ses efektleri: fastmotion-sfx (CC0) ve özgün sentez.
+Müzik: bu oyun için üretilmiş özgün eserler.
+Yazı tipleri: Barlow, Barlow Condensed, Anton (SIL Open Font License).

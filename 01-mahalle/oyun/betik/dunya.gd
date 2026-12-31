@@ -1,5 +1,6 @@
 class_name Dunya extends Node3D
 ## Açık dünya: parça yükleme, kapılar, eşyalar, ışıklar, gökyüzü, hava, saat
+const HARITA:Texture2D=preload("res://varliklar/dunya/harita.png")
 static var ben:Dunya
 var J:Dictionary; var mal:Dictionary={}; var parcalar:Dictionary={}; var istek:Dictionary={}; var odak:Node3D; var odak_konum:=Vector3.ZERO
 var gunes:DirectionalLight3D; var env:Environment; var gok:ShaderMaterial; var ortam:WorldEnvironment
@@ -12,7 +13,8 @@ func _init()->void: ben=self
 func _ready()->void:
 	J=JSON.parse_string(FileAccess.get_file_as_string("res://varliklar/dunya/dunya.json"))
 	_malzeme(); _gok(); _kapi_kur(); _isik_kur(); _su(); _yagmur()
-	for e in J.esyalar: var k:=_pk(Vector3(e[1],0,e[3])); if not esya_parca.has(k): esya_parca[k]=[]
+	for e in J.esyalar:
+		var k:=_pk(Vector3(e[1],0,e[3])); if not esya_parca.has(k): esya_parca[k]=[]
 	for e in J.esyalar: esya_parca[_pk(Vector3(e[1],0,e[3]))].append(e)
 	guncelle_gok()
 func nokta(ad:String)->Vector3:
@@ -33,6 +35,7 @@ func _malzeme()->void:
 	var c:=ShaderMaterial.new(); c.shader=preload("res://golge/cam.gdshader"); mal["cam"]=c
 	for a in [["yaprak","yaprak.png",1.0],["grafiti","grafiti.png",0.0]]:
 		var m:=ShaderMaterial.new(); m.shader=preload("res://golge/yaprak.gdshader"); m.set_shader_parameter("doku",doku_yukle(a[1])); m.set_shader_parameter("salla",a[2]); mal[a[0]]=m
+	for k in mal: (mal[k] as ShaderMaterial).set_shader_parameter("lamba",doku_yukle("lamba.png"))
 	var t:=StandardMaterial3D.new(); t.albedo_texture=doku_yukle("tabela.jpg"); t.emission_enabled=true; t.emission_texture=t.albedo_texture; t.emission_energy_multiplier=.0; t.roughness=.5; mal["tabela"]=t
 func _gok()->void:
 	ortam=WorldEnvironment.new(); env=Environment.new(); env.background_mode=Environment.BG_SKY; env.sky=Sky.new(); env.sky.radiance_size=Sky.RADIANCE_SIZE_128; env.sky.process_mode=Sky.PROCESS_MODE_INCREMENTAL; gok=ShaderMaterial.new(); gok.shader=preload("res://golge/gok.gdshader"); env.sky.sky_material=gok
@@ -54,9 +57,9 @@ func guncelle_gok()->void:
 	if saat>6.0 and saat<18.8: yon=Vector3(-cos(a)*.85,maxf(sin(a),.09),.42).normalized()
 	else: yon=Vector3(-.35,.75,-.4).normalized()
 	gunes.look_at_from_position(yon*10,Vector3.ZERO); var gr:Color=ka(saat,[[0,Color(.45,.55,.85)],[5.9,Color(.45,.55,.85)],[6.3,Color(1,.6,.35)],[8,Color(1,.86,.68)],[12,Color(1,.96,.88)],[16.5,Color(1,.86,.66)],[18.6,Color(1,.48,.22)],[19.1,Color(.45,.55,.85)],[24,Color(.45,.55,.85)]])
-	gunes.light_color=gr; gunes.light_energy=ka(saat,[[0,.16],[5.6,.16],[6.1,.25],[7.5,1.5],[12,2.1],[17,1.6],[18.5,.4],[19.2,.16],[24,.16]])*(1.0-kap*.8)
+	gunes.light_color=gr; gunes.light_energy=ka(saat,[[0,.3],[5.6,.3],[6.1,.25],[7.5,1.5],[12,2.1],[17,1.6],[18.5,.4],[19.2,.3],[24,.3]])*(1.0-kap*.8)
 	gok.set_shader_parameter("gunrenk",gr*(1.0-kap*.85)*(1.0-g*.75)); gok.set_shader_parameter("gunyon",yon)
-	var icm:=iceride(odak_konum); env.ambient_light_source=Environment.AMBIENT_SOURCE_COLOR if g>.55 or icm else Environment.AMBIENT_SOURCE_SKY; env.ambient_light_color=Color(.62,.56,.5) if icm else Color(.3,.36,.55); env.ambient_light_energy=(.75 if icm else .55) if g>.55 or icm else 1.0; env.background_energy_multiplier=1.0; env.fog_light_color=ufk.lerp(ust,.35); env.fog_density=.0012+yagmur*.004+sis*.03; env.fog_light_energy=1.0; env.tonemap_exposure=lerpf(1.05,1.5,g)
+	var icm:=iceride(odak_konum); env.ambient_light_source=Environment.AMBIENT_SOURCE_COLOR if g>.55 or icm else Environment.AMBIENT_SOURCE_SKY; env.ambient_light_color=Color(.62,.56,.5) if icm else Color(.3,.36,.55); env.ambient_light_energy=(.8 if icm else .95) if g>.55 or icm else 1.0; env.background_energy_multiplier=1.0; env.fog_light_color=ufk.lerp(ust,.35); env.fog_density=.0012+yagmur*.004+sis*.03; env.fog_light_energy=1.0; env.tonemap_exposure=lerpf(1.05,1.5,g)
 	RenderingServer.global_shader_parameter_set("gece",g); (mal["tabela"] as StandardMaterial3D).emission_energy_multiplier=g*.85
 func hava_ayarla(h:String,aninda:=false)->void:
 	hava=h; yagmur_hedef={"acik":0.0,"bulutlu":.0,"yagmur":.7,"firtina":1.0,"sis":0.0}.get(h,0.0); sis_hedef={"sis":1.0,"bulutlu":.35,"firtina":.2}.get(h,0.0); hava_sayac=randf_range(300,600)
@@ -115,13 +118,17 @@ func _ekle(k:Vector2i,sahne:PackedScene)->void:
 		var s:=load("res://varliklar/mobilya/%s.glb"%e[0]) as PackedScene; if s==null: continue
 		var o:=s.instantiate() as Node3D; n.add_child(o); o.position=Vector3(e[1],e[2],e[3])-n.position; o.rotation.y=e[4]
 		for m in o.find_children("*","MeshInstance3D",true,false): m.visibility_range_end=42.0; m.visibility_range_end_margin=4.0; m.gi_mode=0
+	var nv:="res://varliklar/dunya/nav/%s.res"%J.parcalar["%d,%d"%[k.x,k.y]]
+	if ResourceLoader.exists(nv):
+		var r:=NavigationRegion3D.new(); r.navigation_mesh=load(nv); n.add_child(r)
 	add_child(n)
 # ---------------------------------------------------------------- kapılar
 func _kapi_kur()->void:
 	for k in J.kapilar: var d:=Kapi.new(); d.kur(k,mal); add_child(d); kapilar.append(d)
 func yakin_kapi(p:Vector3,mes:=2.2)->Kapi:
 	var en:Kapi=null; var m:=mes
-	for k in kapilar: var u:=k.merkez().distance_to(p+Vector3(0,1,0)); if u<m: m=u; en=k
+	for k in kapilar:
+		var u:=k.merkez().distance_to(p+Vector3(0,1,0)); if u<m: m=u; en=k
 	return en
 func kapi(ad:String)->Kapi:
 	for k in kapilar: if k.ad==ad: return k
@@ -140,7 +147,7 @@ func _isik_dagit()->void:
 	l.sort_custom(func(a,b): return a[0]<b[0])
 	for i in lamba_havuz.size():
 		var o:=lamba_havuz[i]
-		if i<mini(n,l.size()): var q=l[i][1]; o.global_position=q[0]; o.light_energy=q[1]*(g if q[4] else lerpf(.75,1.0,g)); o.omni_range=q[2]; o.light_color=q[3]; o.visible=true
+		if i<mini(n,l.size()): var q=l[i][1]; o.global_position=q[0]; o.light_energy=q[1]*(g if q[4] else lerpf(.75,1.0,g)); o.omni_range=q[2]; o.light_color=q[3]; o.light_cull_mask=2 if q[4] else 3; o.visible=true
 		else: o.visible=false
 func _su()->void:
 	var s=J.nokta_su; su=MeshInstance3D.new(); var p:=PlaneMesh.new(); p.size=Vector2(s[2]-s[0]+4,s[3]-s[1]+4); su.mesh=p; var m:=ShaderMaterial.new(); m.shader=preload("res://golge/su.gdshader"); su.material_override=m; su.position=Vector3((s[0]+s[2])/2,s[4],(s[1]+s[3])/2); add_child(su)

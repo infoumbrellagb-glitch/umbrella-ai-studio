@@ -1,0 +1,277 @@
+@ g101 | Eve Dönüş | sezon=1 | odul=300 | ara=18
+isinla @ev_yatak | yazi=Adana, Hürriyet Mahallesi
+saat 8 | karart=0
+ara tayfun | metin=Telefon çalıyor | red=Gardaş açmadın. Kahvedeyiz, seni bekliyoruz. Çabuk gel.
+  tayfun(mutlu): Alo, Baran! La gardaş, döndün de haber mi vermiyon sen?
+  baran: Dün gece geldim Tayfun. Anamı uyandırmayım dedim.
+  tayfun: Kalk gel hele kahveye. Kerem burda, Haydar abi burda. Dursun Dayı çayı demledi.
+  ? Geliyorum => Tamam gardaş, elimi yüzümü yıkayıp geliyom. {sadakat tayfun 2}
+  > tayfun(mutlu): Eyvallah! Araban kapının önünde, ben baktım ona, saat gibi.
+  ? Yorgunum, sonra => Yorgunum Tayfun, iki yıllık yol geldim.
+  > tayfun: Yorgunluk kahvede geçer. Hem laf var, telefonda olmaz. Bekliyoruz.
+konus meryem @ev_salon | metin=Aşağı in, annenle konuş
+  meryem(mutlu): Oğlum! Gözlerime inanamadım sabah. İki yıl oldu be yavrum.
+  baran: Geldim ana. Bir daha da gitmem.
+  meryem: Kapının önünde üç gündür aynı araba bekliyor. Tanımadığım adamlar. İçime dert oldu.
+  ? Merak etme => Merak etme ana, ben bakarım ona.
+  > meryem(uzgun): Baban da böyle derdi. Kendine dikkat et oğlum.
+  ? Nasıl adamlar? => Nasıl adamlar ana, yüzlerini gördün mü?
+  > meryem(korkmus): Biri sakallı, gözü hep evin camında. Barbaros tarafından dediler.
+git @ev_kapi | metin=Evden çık | r=2.2
+konus ufuk @ev_arac | ofs=4,0.1 | metin=Kapıdaki gençle konuş
+  ufuk(heyecan): Baran abi! Vallaha sensin. Mahalle senin lafını ediyor iki gündür.
+  baran: Büyümüşsün Ufuk. Top oynuyon mu hâlâ?
+  ufuk: Oynuyom abi. Ama sahaya giremiyoz ki. Çakal'ın adamları para istiyor.
+  baran: Öyle mi? Sen antrenmana git, gerisini bana bırak.
+bin | metin=Arabana bin
+git @kahve_on | metin=Kahvehaneye sür | r=11 | arac=1
+konus tayfun,kerem,haydar,dursun @kahve_masa | otur=kahve_dis | metin=Ekibin yanına git ve konuş | muzik=bagla | kal=tayfun,kerem
+  tayfun(mutlu): İşte geldi! Gel gardaşım, gel bir sarılayım.
+  haydar: Hoş geldin aslanım. Zayıflamışsın.
+  dursun(mutlu): Bırakın çocuğu, önce bir çayını içsin. Baban da çayı böyle açık severdi.
+  kerem(kizgin): Abi lafı dolandırmayak. Barbaros'un Kurt Cevdet'i esnaftan haraç kesiyor. Kendi mahallemizde!
+  haydar: Ercan da iki haftadır ortada yok. Telefonu kapalı.
+  baran: Ercan mı? Benden habersiz su içmezdi o.
+  dursun: Oğlum, bu işin ucu derin. Cevdet babanla bir sofrada oturmuş adam. Aceleye getirme.
+  ? Önce konuşuruz => Önce konuşuruz. Kan akmadan çözülecekse çözeriz. {itibar 4; sadakat haydar 4; sadakat kerem -2; karar g101 sabir}
+  > haydar: Büyümüşsün sen. Doğrusu bu.
+  > kerem(kizgin): Konuşa konuşa mahalle gitti be abi.
+  ? Kimse haraç kesemez => Benim mahallemde kimse haraç kesemez. Anlat, neredeler? {sadakat kerem 6; sadakat dursun -2; karar g101 ofke}
+  > kerem(heyecan): Heh! İşte benim abim!
+  > dursun(uzgun): Aynı baban. Allah sonunu benzetmesin.
+  tayfun(korkmus): La susun hele. Bakkal Hüseyin arıyor. Pazar yerinde adamı sıkıştırmışlar!
+  baran: Kalkın. Gidiyoruz.
+ekip tayfun,kerem
+git @pazar | metin=Pazar yerine git | r=26
+dusman 3 @pazar | silah=yok | can=45 | metin=Haraççıları mahalleden kov | tip=dusman1,dusman2,dusman3
+konus huseyin @bakkal_on | metin=Bakkal Hüseyin'in yanına git
+  huseyin(korkmus): Allah razı olsun Baran. Bıçak gösterdiler evladım, bıçak.
+  baran: Geçti Hüseyin abi. Bir daha gelirlerse beni ara.
+  huseyin: Gelirler. Kurt Cevdet bunu yanına koymaz. Al şunu, dükkânda duruyordu, bende durmasın.
+  tayfun: Oğlum, bu iş büyüyecek. Haberin olsun.
+  baran: Büyüsün. Biz de büyüdük.
+silah tabanca_9mm
+
+@ g102 | Eski Dostlar | sezon=1 | odul=400
+ara haydar | metin=Haydar arıyor
+  haydar: Baran, Ercan'ın eski evine bir bakak. Anahtar bende. Yanına Kerem'i al.
+  baran: Tamam abi. Yola çıkıyom.
+ekip kerem
+git @ev_-140_-140_0_kapi | metin=Ercan'ın evine git | r=6
+konus haydar @ev_-140_-140_0_kapi | ofs=1.5,-1.5 | metin=Haydar ile konuş
+  haydar: Kapı zorlanmış. Benden önce biri gelmiş buraya.
+  kerem(kizgin): Abi içerde ses var. Duydun mu?
+  baran: Arkamda dur. Sessiz.
+dusman 2 @ev_-140_-140_0_salon | silah=yok | can=55 | metin=Eve giren adamları durdur
+topla @ev_-140_-140_0_yatak | esya=canta | al=Defteri al | metin=Ercan'ın odasını ara
+konus haydar,kerem @ev_-140_-140_0_kapi | ofs=2,-2 | metin=Defteri Haydar'a göster
+  baran: Borç defteri. Karşısında hep aynı isim yazıyor. Metin.
+  haydar(uzgun): Tilki Metin. Kaçakçı. Depolar tarafında takılır. Ercan ne işe bulaşmış böyle?
+  kerem: Gidek, ağzından alalım lafı.
+  ? Para teklif ederiz => Metin para konuşur. Parayla gideriz. {karar metin para}
+  > haydar: Akıllıca. Ama güvenme o herife.
+  ? Sıkıştırırız => Parayla değil, gözünün içine bakarak konuşuruz. {karar metin zor; sadakat kerem 3}
+  > kerem(mutlu): Ben zaten bakmayı iyi bilirim abi.
+
+@ g103 | Kahvehanede Buluşma | sezon=1 | odul=450
+saat 18.6 | yazi=Akşamüstü
+ara dursun | metin=Dursun Dayı arıyor
+  dursun: Evladım, kahveye bir misafir gelmiş, seni soruyor. Tek başına. Ama gözü pek bir adam.
+  baran: Kimmiş dayı?
+  dursun: Çakal Rıfat. Gel de büyümeden gitsin.
+git @kahve_on | metin=Kahvehaneye git | r=8
+konus cakal,dursun @kahve_ic | metin=Çakal Rıfat'ın karşısına çık | muzik=gerilim
+  cakal(mutlu): Vay vay vay. Karahan'ın oğlu. Boyun uzamış, aklın kısa kalmış.
+  baran: Lafını söyle, çayını iç, yoluna git.
+  cakal: Cevdet abi selam söyledi. Pazar yerinde üç adamımızı hırpalamışsın. Bunun bir bedeli var.
+  dursun(kizgin): Burası benim dükkânım Rıfat. Burada bedel konuşulmaz.
+  cakal(kizgin): Sen çayını demle ihtiyar.
+  ? Dayıya saygılı ol => Dayıma öyle konuşan bu kapıdan yürüyerek çıkmaz. {sadakat dursun 5; itibar 3}
+  > cakal: Tamam tamam. Sıcak kanlısın. Baban da öyleydi, sonunu gördük.
+  ? Bedeli ne? => Söyle bakalım, bedeli neymiş? {itibar -2}
+  > cakal(mutlu): Bak, konuşunca oluyor. Cuma gününe kadar elli bin.
+  baran: Ercan nerede?
+  cakal(supheli): Ercan mı? Sor bakalım kim sattı kimi. İyi akşamlar mahalle.
+git @meydan | metin=Çakal'ın peşinden dışarı çık | r=7
+dusman 3 @meydan_park | silah=yok,yok,bicak | can=60 | saldir=1 | metin=Pusuya düştün, kendini savun
+konus dursun @kahve_on | metin=Dursun Dayı'nın yanına dön
+  dursun(uzgun): İyi misin evladım? Ben sana her şeyi anlatmadım. Vakti gelince anlatacağım.
+  baran: Neyi anlatmadın dayı?
+  dursun: Babanla Cevdet'i. Ama önce Ercan'ı bulun. O çocuk çok şey biliyor.
+
+@ g104 | Kayıp Arkadaş | sezon=1 | odul=600
+saat 21 | yazi=Depolar Bölgesi, gece
+ekip tayfun,kerem
+arac sedan_e39 @kahve_on
+git @Depo~8_on | metin=Depolar Bölgesi'ne git | r=10
+konus metin @Depo~8_on | metin=Tilki Metin ile konuş
+  metin(mutlu): Ooo, ağalar gelmiş. Mal mı lazım, laf mı?
+  baran: Ercan lazım.
+  metin(supheli): O isim pahalı kardeşim. Hem ağzım kuru.
+  ? Para ver => Al şunu. Şimdi konuş. {para -300; karar metin_dost evet}
+  > metin(mutlu): Hah, dilim çözüldü. Fabrikada tutuyorlar. Terk edilmiş olan. Sayıları beş altı.
+  ? Sıkıştır => Bir daha sormayacağım Metin. {karar metin_dost hayir; sadakat kerem 2}
+  > metin(korkmus): Tamam, tamam! Fabrikada! Terk edilmiş fabrikada tutuyorlar.
+  metin: Şunu da alın. Elin boş gidilmez oraya.
+silah makineli_eski
+git @Terk~Edilmiş~Fabrika_on | metin=Terk edilmiş fabrikaya git | r=18
+dusman 5 @Terk~Edilmiş~Fabrika_ic | silah=tabanca_9mm,yok,tabanca_9mm | can=65 | metin=Fabrikayı temizle
+konus ercan @fabrika | metin=Ercan'ı bul | muzik=dram
+  ercan(korkmus): Baran? Sen misin? Öldüm sandım, öldüm.
+  baran: Kalk gardaş, gidiyoruz. Kim yaptı bunu?
+  ercan(uzgun): Borçlandım Baran. Cevdet'e borçlandım. Sizi satmamı istedi, yapmadım.
+  tayfun(supheli): Yapmadın demek. İyi. İnşallah öyledir.
+  ? Sana inanıyorum => Sana inanıyom Ercan. Sen bizdensin. {sadakat ercan 10; karar ercan inan; sadakat tayfun -2}
+  > ercan(uzgun): Hakkını ödeyemem gardaşım.
+  ? Sonra konuşuruz => Bunun hesabını evde konuşuruz. Yürü. {karar ercan suphe; sadakat tayfun 3}
+  > ercan: Haklısın. Ne desen haklısın.
+ekip ercan
+git @hastane_on | metin=Ercan'ı hastaneye götür | r=10
+konus zeynep,ercan @hastane_danisma | metin=Hemşireyle konuş
+  zeynep(kizgin): İki yıl yoksun, geldiğin gün yaralı getiriyorsun. Hiç değişmemişsin Baran.
+  baran: Sen de değişmemişsin Zeynep. Hâlâ kızınca daha güzel konuşuyon.
+  zeynep(uzgun): Yatırın şuraya. Sen de git. Git de aklım sende kalmasın.
+dagit ercan
+
+@ g105 | Gece Yarısı | sezon=1 | odul=700
+saat 23.8 | yazi=Gece yarısı
+ara elif | metin=Kardeşin Elif arıyor
+  elif(korkmus): Abi! Kapıda adamlar var! Annem korkudan titriyor, çabuk gel!
+  baran(kizgin): Kapıyı kilitle, üst kata çıkın. Işığı kapat. Geliyom!
+git @ev_kapi | metin=Eve yetiş | r=24 | sure=170
+dusman 4 @ev_arac | silah=tabanca_9mm,yok | can=70 | saldir=1 | metin=Evini koru
+konus elif,meryem @ev_salon | metin=Ailenin yanına git | muzik=dram
+  elif(kizgin): Bu mu abi? Dönünce her şey düzelecek dediğin bu mu?
+  meryem(uzgun): Kızım sus. Ağabeyin geldi, buradayız, sağız çok şükür.
+  elif: Ben hukuk okuyorum anne. Bunun sonunu biliyorum. Ya mezar ya mapus.
+  ? Söz veriyorum => Söz veriyom Elif. Bu işi bitirip bırakacam. {sadakat elif 5; karar soz evet}
+  > elif(uzgun): Tutarsın inşallah. Babam da söz vermişti.
+  ? Başka yolu yok => Başka yolu yok Elif. Onlar durmaz, ben de durmam. {sadakat elif -5; karar soz hayir}
+  > elif(kizgin): Her zaman başka bir yol vardır abi.
+mesaj cakal | m=Bu gece bir selamdı. Cuma'yı unutma.
+
+@ g106 | Beklenmedik Misafir | sezon=1 | odul=600
+saat 10 | yazi=Ertesi sabah
+ara dursun | metin=Dursun Dayı arıyor
+  dursun: Baran, meydanda bir polis var. Komiser. Seni görmek ister. Kaçma, konuş.
+konus riza @meydan_park | metin=Komiser Rıza ile konuş
+  riza: Baran Karahan. Babanın gözleri var sende.
+  baran: Babamı tanıyor muydun komiserim?
+  riza(yorgun): Dosyası on dört yıldır masamda. Kapatmadım. Kapatmam da.
+  riza: Dün gece evinin önünde silah sıkılmış. Duydun mu bir şey?
+  ? Duymadım => Uykum ağırdır komiserim. Duymadım. {karar riza yalan; itibar 2}
+  > riza(supheli): Boş kovanlar da mı uyuyordu? Neyse. Gözüm üstünde.
+  ? Cevdet'in adamlarıydı => Kurt Cevdet'in adamlarıydı. Bakkaldan da haraç kesiyorlar. {karar riza dost; itibar -3; sadakat riza 8}
+  > riza: Cesursun. Bunu yazılı vermezsin tabii. Ama kulağımda kalır.
+  riza: Bir tavsiye. Bu akşam sanayiye gitme.
+  baran: Niye?
+  riza: Gitme dedim.
+ara tayfun | metin=Tayfun arıyor
+  tayfun(korkmus): Baran! Nuri Usta'nın dükkânını basmışlar! Ustam içerde!
+git @tamirci_on | metin=Sanayi Sitesi'ne yetiş | r=20 | sure=240
+dusman 4 @tamirci_arac | silah=tabanca_9mm,yok,pompali | can=70 | saldir=1 | metin=Nuri Usta'yı kurtar
+konus nuri @tamirci_ic | metin=Nuri Usta ile konuş
+  nuri(kizgin): Kırk yıllık dükkân be! Kırk yıllık! Neyimi alacaklar, anahtar takımımı mı?
+  baran: Sağsın ya usta. Gerisi yapılır.
+  nuri: Baban da geçen sefer böyle demişti. Arabanı bana getir, zırh gibi yapacam onu.
+
+@ g107 | Mahallede Gerilim | sezon=1 | odul=650
+saat 16 | yazi=Öğleden sonra
+konus haydar,kerem,tayfun @kahve_masa | otur=kahve_dis | metin=Kahvede ekiple buluş
+  haydar: Cuma yarın. Cevdet elli bin istiyor. Vermezsek mahalleyi yakacak.
+  kerem(kizgin): Versek de yakacak. Ben derim ki biz ona gidek.
+  tayfun: Mallarını taşıyan bir araç var. Her akşam bu saatte Çarşı'dan geçiyor. Onu durdursak eli ayağı kesilir.
+  ? Aracı durduralım => Güzel fikir. Aracı durduralım.
+  > tayfun(mutlu): Direksiyonu bana ver demek isterdim ama sen de fena değilsin.
+  ? Kimse yaralanmasın => Durduralım ama şoföre dokunmayın. {itibar 4; sadakat haydar 3}
+  > haydar: Ha şöyle. Ekmek parası peşinde o da.
+ekip tayfun,kerem
+bin | metin=Bir araca bin
+takip | tip=panelvan | hiz=11 | yakin_sure=12 | metin=Panelvanı yakala, dibinden ayrılma
+topla @depo | esya=canta | al=Kasayı aç | metin=Şoförün söylediği depodaki kasayı aç
+para 2500 | ad=Haraç parası
+ara cakal | metin=Çakal Rıfat arıyor
+  cakal(kizgin): Sen kendini ne sanıyon lan? O para senin değildi!
+  baran: Bakkal Hüseyin'indi. Memo Usta'nındı. Yerine gidiyor.
+  cakal: Güzel. O zaman yarın ödeşiriz. Kimi seviyorsan ona sarıl bu gece.
+konus huseyin @bakkal_on | metin=Parayı esnafa geri ver
+  huseyin(mutlu): Bu, bu benim verdiğim para. Allah senden razı olsun oğlum.
+  baran: Herkesin hakkını dağıtırsın Hüseyin abi. Sen bilirsin kimden ne aldılar.
+  huseyin: Bilirim. Defterini tuttum hepsinin.
+
+@ g108 | Yanlış Karar | sezon=1 | odul=700
+saat 20.4 | yazi=Cuma akşamı
+ara ercan | metin=Ercan arıyor
+  ercan(heyecan): Baran, Cevdet'in yerini buldum. İnşaatta, tek başına. Bu gece bitirebiliriz.
+  baran: Nereden biliyon?
+  ercan: İçeriden bir adamım var. Ama çabuk ol, bir saat kalacak.
+konus tayfun,haydar @kahve_on | metin=Ekibe danış
+  haydar(supheli): Bu iş kokuyor. Cevdet tek başına helaya gitmez.
+  tayfun: Ercan'a da güvenmiyom. Dün gece telefonda birine fısıldıyordu.
+  ? Ercan'a güveniyorum => O benim gardaşım. Gidiyoruz. {karar g108 ercan; sadakat haydar -3}
+  > haydar: Sen bilirsin. Ama ben arkadan gelirim.
+  ? Önce keşif yapalım => Gidelim ama önden bakacaz. Haydar abi, sen dışarıda kal. {karar g108 kesif; sadakat haydar 5}
+  > haydar(mutlu): İşte bu. Ben kapıdayım.
+ekip tayfun,haydar
+git @insaat | metin=Toros İnşaat şantiyesine git | r=14
+dusman 6 @insaat | silah=tabanca_9mm,tabanca_9mm,makineli_eski | can=65 | saldir=1 | metin=Tuzak! Şantiyeden sağ çık
+topla @insaat_4 | esya=telefon | al=Telefonu al | metin=Üst kattaki çalan telefonu bul
+ara cevdet | metin=Bilinmeyen numara arıyor
+  cevdet: Karahan. Sesin babana benziyor.
+  baran(kizgin): Yüzüme söyleyemediğin lafı telefonda etme Cevdet.
+  cevdet: Seni oraya kim gönderdi, onu düşün. Ben kimseyi zorlamam. Herkes kendi satar.
+  tayfun(kizgin): Ercan! Kesin Ercan!
+
+@ g109 | İhanet | sezon=1 | odul=800
+saat 23 | yazi=Aynı gece
+mesaj poyraz | m=Abi Ercan hastaneden çıkmış. Mezarlıkta görmüşler.
+git @mezarlik_on | metin=Asri Mezarlık'a git | r=9
+konus ercan @mezar | metin=Ercan'la yüzleş | muzik=dram
+  ercan(uzgun): Geleceğini biliyordum. Burası babanın mezarı Baran. Burada yalan söylenmez.
+  baran(kizgin): Niye Ercan? Bir sofrada büyüdük biz.
+  ercan: Annemi gösterdiler. Fotoğrafını. Ya sen ya o dediler. Sen olsan ne yapardın?
+  baran: Bana gelirdim.
+  ercan(uzgun): Haklısın. Ama artık geç.
+  ? Affet => Git Ercan. Anneni de al, bu şehirden git. Bir daha görmeyim seni. {karar ercan_son affet; itibar 5; sadakat haydar 4; sadakat kerem -4}
+  > ercan(uzgun): Bir gün öderim. Yemin ederim öderim.
+  ? Affetme => Senin yerin artık burası değil. Kimseye gardaşım deme bir daha. {karar ercan_son affetme; itibar -3; sadakat kerem 5}
+  > ercan: Haklısın. Hak ettim.
+  ercan(korkmus): Baran, arkanda! Beni takip etmişler!
+dusman 5 @mezar | silah=tabanca_9mm,makineli_eski | can=70 | saldir=1 | metin=Mezarlıktaki tetikçileri durdur | koru=ercan
+konus ercan @mezar | metin=Ercan'a bak
+  ercan(yorgun): Cevdet yarın gece sanayide olacak. Bu sefer doğru. Bütün parasını oradan çıkaracak.
+  baran: Bu sefer kendim bakarım.
+
+@ g110 | Büyük Hesaplaşma | sezon=1 | odul=2000 | ara=40
+saat 21.5 | yazi=Son gece
+konus haydar,kerem,tayfun,poyraz @kahve_ic | metin=Ekibi topla | muzik=gerilim
+  baran: Bu gece Çakal da, Cevdet de sanayide. Gelmek istemeyen şimdi söylesin. Kimseye darılmam.
+  kerem(mutlu): Abi sen ne diyon? Ben ayakkabımı bile bağladım.
+  haydar: Benim iki çocuğum var. Onlar bu mahallede korkmadan yürüsün diye geliyom.
+  poyraz(korkmus): Ben de geliyom abi. Çantamı hazırladım, sargı bezi, her şey.
+  ? Sen burada kal Poyraz => Sen kal aslanım. Birimiz sağ dönmezse anama sen haber verecen. {sadakat poyraz -2; karar poyraz kal}
+  > poyraz(uzgun): Tamam abi. Ama dönün.
+  ? Yanımdan ayrılma => Gel. Ama yanımdan bir adım ayrılma. {sadakat poyraz 6; karar poyraz gel; ekip poyraz}
+  > poyraz(heyecan): Söz abi!
+ekip tayfun,kerem,haydar
+silah pompali
+esya bandaj | n=3
+git @İtimat~Nakliyat_on | metin=Sanayideki İtimat Nakliyat'a git | r=22
+dusman 6 @İtimat~Nakliyat_on | silah=tabanca_9mm,makineli_eski,pompali | can=70 | metin=Kapıdaki adamları indir
+dusman 5 @İtimat~Nakliyat_ic | reis=cakal | silah=makineli,tabanca_45,tabanca_9mm | can=80 | saldir=1 | metin=Çakal Rıfat'ı durdur
+konus cevdet @İtimat~Nakliyat_arka | metin=Cevdet arkada bekliyor | muzik=dram
+  cevdet: Bravo. Rıfat'ı da gömdün. Baban bu kadar ileri gidememişti.
+  baran(kizgin): Babamı sen mi vurdun?
+  cevdet: Ben mi? Ben sadece kapıyı açtım. İçeri giren başkasıydı.
+  baran: Kim? İsmini söyle!
+  cevdet: O isim ikimizi de yakar evlat. Duydun mu sirenleri?
+  ? Yakasına yapış => Söyle dedim sana! {karar cevdet yakala}
+  > cevdet(mutlu): Vur hadi. Vur da ömrünü mapusta geçir.
+  ? Geri çekil => Bugün yaşıyorsun Cevdet. Bunu unutma. {karar cevdet birak; itibar 4}
+  > cevdet(supheli): Babandan akıllısın. O yüzden daha tehlikelisin.
+kac 3 | metin=Polis geliyor, izini kaybettir
+konus meryem,elif @ev_salon | metin=Eve dön | muzik=dram
+  meryem(uzgun): Üstün başın kan. Senin mi?
+  baran(yorgun): Değil ana. Mahalle bu gece rahat uyur.
+  elif: Peki ya yarın abi?
+  baran: Yarın, babamı kimin öldürdüğünü bulacam.

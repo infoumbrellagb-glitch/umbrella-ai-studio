@@ -15,7 +15,9 @@ run/max_fps=60
 [autoload]
 
 Ayar="*res://betik/ayar.gd"
+Veri="*res://betik/veri.gd"
 Ses="*res://betik/ses.gd"
+Durum="*res://betik/durum.gd"
 
 [audio]
 
@@ -53,6 +55,13 @@ sensors/enable_accelerometer=true
 3d_physics/layer_2="Karakter"
 3d_physics/layer_3="Arac"
 3d_physics/layer_4="Vurus"
+
+[navigation]
+
+3d/default_cell_size=0.25
+3d/default_cell_height=0.1
+3d/merge_rasterizer_cell_scale=1.0
+3d/default_edge_connection_margin=0.4
 
 [physics]
 
