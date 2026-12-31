@@ -119,3 +119,15 @@ func yercekimi(dt:float)->void:
 	if kapsul.disabled: velocity.y=0; return
 	if not is_on_floor(): velocity.y-=YER*dt
 	else: velocity.y=minf(velocity.y,0)
+func kay()->void: # move_and_slide + kaldırım / eşik basamağını çıkma (en çok 32 cm)
+	var v:=Vector3(velocity.x,0,velocity.z)
+	if v.length()>.05 and is_on_floor():
+		var il:=v.normalized()*.14; var g:=global_transform
+		if test_move(g,il,null,.001,true) and not test_move(g,Vector3(0,.32,0)):
+			var y:=g.translated(Vector3(0,.32,0))
+			if not test_move(y,il):
+				var c:=KinematicCollision3D.new(); y=y.translated(il)
+				if test_move(y,Vector3(0,-.34,0),c) and c.get_normal().y>.6:
+					var h:=.32+c.get_travel().y
+					if h>.02: global_position+=Vector3(0,h+.01,0)+il*.35
+	move_and_slide()

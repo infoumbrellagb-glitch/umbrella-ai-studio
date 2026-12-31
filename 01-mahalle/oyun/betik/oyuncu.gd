@@ -99,7 +99,8 @@ func _physics_process(dt:float)->void:
 	elif siper and hz<.2: yon_ver(atan2(siper_n.x,siper_n.z),dt)
 	elif hv.length()>.2: yon_ver(atan2(hv.x,hv.z),dt,11)
 	poz.nisan_h=1.0 if ny and doldur_t<=0 else 0.0; poz.egim=kam.pitch+.02; poz.alt_h=0
-	var oy:=velocity.y; move_and_slide(); if is_on_floor() and oy<-9.5: hasar((-oy-9)*11); 
+	var oy:=velocity.y; kay(); if hv.length()>.3: _omuz(hv,dt)
+	if is_on_floor() and oy<-9.5: hasar((-oy-9)*11); 
 	var y2:=Vector2(velocity.x,velocity.z).length(); hareket_klip(velocity,ny); if y2>.4 and comel<2: _adim(dt,y2)
 	if y2>.5: Durum.s.istatistik.km+=y2*dt/1000
 	poz.bak_nokta=null if ny or gb>0 else kam.global_position+kam.ileri()*20
@@ -186,3 +187,10 @@ func kur_kiyafet()->void:
 	kemik_ek.clear()
 	model_kur(Durum.s.kiyafet)
 	_esya_goster()
+func _omuz(hv:Vector3,dt:float)->void: # kimse oyuncuyu kilitleyemesin: ekip ve yerdekiler engel değil, diğerleri kenara itilir
+	for i in get_slide_collision_count():
+		var k=get_slide_collision(i).get_collider()
+		if not k is Npc: continue
+		if k.olu or k.takim==1: add_collision_exception_with(k); continue
+		var y:Vector3=k.global_position-global_position; y.y=0; var yn:=hv.normalized().cross(Vector3.UP); if yn.dot(y)<0: yn=-yn
+		k.move_and_collide((yn*1.4+hv.normalized()*.5)*dt)

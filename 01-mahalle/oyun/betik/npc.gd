@@ -93,7 +93,7 @@ func _physics_process(dt:float)->void:
 		return
 	velocity.x=lerpf(velocity.x,v.x,1-exp(-8*dt)); velocity.z=lerpf(velocity.z,v.z,1-exp(-8*dt)); yercekimi(dt)
 	if mod!="savas" and v.length()>.2: yon_ver(atan2(v.x,v.z),dt,8)
-	move_and_slide(); hareket_klip(velocity,mod=="savas" and poz.nisan_h>.5); if v.length()>.5 and u<18: _adim(dt,v.length())
+	kay(); hareket_klip(velocity,mod=="savas" and poz.nisan_h>.5); if v.length()>.5 and u<18: _adim(dt,v.length())
 	if global_position.y<-4: global_position=ev_p
 func _yuru(dt:float)->Vector3:
 	if yi>=yol.size(): yol=[]; return Vector3.ZERO
