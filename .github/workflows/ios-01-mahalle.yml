@@ -12,7 +12,10 @@ env:
   GODOT: 4.5.1-stable
 jobs:
   ipa:
-    runs-on: macos-15
+    strategy:
+      fail-fast: false
+      matrix: { mac: [macos-15-intel, macos-15, macos-26] } # hangisi önce boşalırsa
+    runs-on: ${{ matrix.mac }}
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
@@ -26,7 +29,7 @@ jobs:
       - uses: actions/cache@v4
         with:
           path: 01-mahalle/oyun/.godot/imported
-          key: godot-import-${{ env.GODOT }}-${{ hashFiles('01-mahalle/oyun/varliklar/**') }}
+          key: godot-import-${{ env.GODOT }}-${{ matrix.mac }}-${{ hashFiles('01-mahalle/oyun/varliklar/**') }}
           restore-keys: godot-import-${{ env.GODOT }}-
       - name: Varlıkları içe aktar
         working-directory: 01-mahalle/oyun
@@ -57,4 +60,4 @@ jobs:
       - name: Kaynak zip
         run: git archive --format=zip --prefix=01-Mahalle-Source/ -o out/01-Mahalle-Source.zip HEAD:01-mahalle
       - uses: actions/upload-artifact@v4
-        with: { name: 01-Mahalle-iOS, path: out/, compression-level: 0, retention-days: 90 }
+        with: { name: "01-Mahalle-iOS-${{ matrix.mac }}", path: out/, compression-level: 0, retention-days: 90 }
