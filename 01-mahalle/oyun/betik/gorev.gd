@@ -43,6 +43,10 @@ func ilerle()->void:
 			dusmanlar.clear(); var p:Vector3=_yer(b); isaret=p; var n:=int(b.sayi); var Z:=_zorluk()
 			for q in n:
 				var u:=NavigationServer3D.map_get_closest_point(Dunya.ben.get_world_3d().navigation_map,p+Vector3(cos(q*2.4),0,sin(q*2.4))*(2.5+q*1.5)); if absf(u.y-p.y)>1.5: u=p+Vector3(cos(q*2.4),0,sin(q*2.4))*1.5
+				if sl_var(b) and u.distance_to(Oyuncu.ben.global_position)<13: # silahlı düşman oyuncunun dibinde doğmasın
+					for e in 12:
+						var ac:=q*.5+e*TAU/12; var hd:=Oyuncu.ben.global_position+Vector3(cos(ac),0,sin(ac))*(17.0+q*1.5); var w:=NavigationServer3D.map_get_closest_point(Dunya.ben.get_world_3d().navigation_map,hd)
+						if w.distance_to(hd)<1.5 and absf(w.y-u.y)<1.0: u=w; break
 				var sl:Array=b.get("silah",["tabanca_9mm"]); var d:=Nufus.ben.dusman(u,b.get("tip",["dusman1","dusman2","dusman3","dusman4"])[q%b.get("tip",["dusman1","dusman2","dusman3","dusman4"]).size()],sl[q%sl.size()],float(b.get("can",70))*Z); d.mod="bekle" if q%2 else "devriye"; d.devriye=[u,p+Vector3(4,0,2),p+Vector3(-4,0,-2)]; dusmanlar.append(d); yaratilan.append(d)
 			if b.has("reis"):
 				var r:=dusmanlar[0]; _guclendir(r,b.reis)
@@ -73,6 +77,7 @@ func ilerle()->void:
 		"katil":
 			if not Durum.s.sadakat.has(b.kim): Durum.s.sadakat[b.kim]=int(b.get("sadakat",60)); Durum.bildir("%s ekibe katıldı"%Veri.ad(b.kim)); Telefon.mesaj_al(b.kim,b.get("m","Geldim kurban. Kapını çalıyorum."))
 	if b.t in["saat","hava","ekip","dagit","para","silah","esya","mesaj","arac","isinla","bildir","iliski","mapus","katil"]: ilerle()
+static func sl_var(b:Dictionary)->bool: return b.get("saldir",0) and b.get("silah",["x"]).any(func(x): return x!="yok" and x!="bicak")
 func _kosul(k:Array)->bool:
 	if k[0]=="iliski": return Durum.iliski(k[1],k[2])>=int(k[3])
 	return str(Durum.s.karar.get(k[0],""))==str(k[1])
