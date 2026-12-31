@@ -1,0 +1,56 @@
+[gd_resource type="AudioBusLayout" load_steps=7 format=3]
+
+[sub_resource type="AudioEffectReverb" id="r"]
+room_size = 0.35
+damping = 0.7
+wet = 0.12
+dry = 1.0
+hipass = 0.1
+
+[sub_resource type="AudioEffectBandPassFilter" id="bp"]
+cutoff_hz = 1500.0
+resonance = 0.35
+
+[sub_resource type="AudioEffectDistortion" id="ds"]
+mode = 0
+drive = 0.12
+post_gain = 6.0
+
+[sub_resource type="AudioEffectCompressor" id="cm"]
+threshold = -22.0
+ratio = 5.0
+attack_us = 8000.0
+release_ms = 400.0
+sidechain = &"Karakter"
+
+[sub_resource type="AudioEffectLimiter" id="lm"]
+
+[resource]
+bus/0/name = &"Master"
+bus/0/effect/0/effect = SubResource("lm")
+bus/0/effect/0/enabled = true
+bus/1/name = &"Karakter"
+bus/1/send = &"Master"
+bus/2/name = &"Ortam"
+bus/2/send = &"Master"
+bus/2/effect/0/effect = SubResource("cm")
+bus/2/effect/0/enabled = true
+bus/3/name = &"Arac"
+bus/3/send = &"Master"
+bus/4/name = &"Silah"
+bus/4/send = &"Master"
+bus/4/effect/0/effect = SubResource("r")
+bus/4/effect/0/enabled = true
+bus/5/name = &"Muzik"
+bus/5/send = &"Master"
+bus/5/effect/0/effect = SubResource("cm")
+bus/5/effect/0/enabled = true
+bus/6/name = &"Telefon"
+bus/6/send = &"Master"
+bus/6/effect/0/effect = SubResource("bp")
+bus/6/effect/0/enabled = true
+bus/6/effect/1/effect = SubResource("ds")
+bus/6/effect/1/enabled = true
+bus/7/name = &"Kayit"
+bus/7/mute = true
+bus/7/send = &"Master"

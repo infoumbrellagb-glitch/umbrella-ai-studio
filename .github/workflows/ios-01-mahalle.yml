@@ -1,0 +1,58 @@
+name: 01 Mahalle iOS IPA
+on:
+  push:
+    branches: ["claude/tender-babbage-eait7y", main]
+    paths: ["01-mahalle/oyun/**", ".github/workflows/ios-01-mahalle.yml"]
+  workflow_dispatch:
+concurrency: { group: mahalle-ios-${{ github.ref }}, cancel-in-progress: true }
+permissions: { contents: read }
+env:
+  GODOT: 4.5.1-stable
+jobs:
+  ipa:
+    runs-on: macos-15
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Godot indir
+        run: |
+          B=https://github.com/godotengine/godot/releases/download/$GODOT
+          curl -fsSL -o g.zip $B/Godot_v${GODOT}_macos.universal.zip && unzip -q g.zip -d /tmp/godot
+          curl -fsSL -o t.tpz $B/Godot_v${GODOT}_export_templates.tpz && unzip -q -j t.tpz templates/ios.zip templates/version.txt -d /tmp/t
+          D="$HOME/Library/Application Support/Godot/export_templates/${GODOT/-/.}"; mkdir -p "$D"; mv /tmp/t/* "$D/"; rm -f g.zip t.tpz
+          echo "G=/tmp/godot/Godot.app/Contents/MacOS/Godot" >> $GITHUB_ENV
+      - uses: actions/cache@v4
+        with:
+          path: 01-mahalle/oyun/.godot/imported
+          key: godot-import-${{ env.GODOT }}-${{ hashFiles('01-mahalle/oyun/varliklar/**') }}
+          restore-keys: godot-import-${{ env.GODOT }}-
+      - name: Varlıkları içe aktar
+        working-directory: 01-mahalle/oyun
+        run: $G --headless --import 2>&1 | tee /tmp/import.log | tail -20; if grep -E "Parse Error|Compile Error" /tmp/import.log; then exit 1; fi
+      - name: Xcode projesi üret
+        working-directory: 01-mahalle/oyun
+        run: |
+          mkdir -p cikti; $G --headless --export-release iOS cikti/Mahalle.xcodeproj 2>&1 | tail -40
+          ls -la cikti; test -d cikti/Mahalle.xcodeproj
+          P=cikti/Mahalle/Mahalle-Info.plist; B=/usr/libexec/PlistBuddy
+          s(){ $B -c "Delete :$1" $P 2>/dev/null || true; $B -c "Add :$1 $2 $3" $P; }
+          s CFBundleDisplayName string "01 Mahalle"; s CFBundleDevelopmentRegion string tr; s UIFileSharingEnabled bool true; s LSSupportsOpeningDocumentsInPlace bool true; s UIRequiresFullScreen bool true
+          for k in "UISupportedInterfaceOrientations" "UISupportedInterfaceOrientations~ipad"; do $B -c "Delete :$k" $P 2>/dev/null || true; $B -c "Add :$k array" -c "Add :$k:0 string UIInterfaceOrientationLandscapeRight" -c "Add :$k:1 string UIInterfaceOrientationLandscapeLeft" $P; done
+          s CFBundleLocalizations array; $B -c "Add :CFBundleLocalizations:0 string tr" $P; plutil -p $P
+      - name: Derle (imzasız ARM64)
+        working-directory: 01-mahalle/oyun/cikti
+        run: |
+          set -o pipefail
+          xcodebuild -project Mahalle.xcodeproj -scheme Mahalle -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath dd ARCHS=arm64 ONLY_ACTIVE_ARCH=NO CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" build 2>&1 | tee x.log | grep -E "error:|warning: unable|BUILD" || (tail -60 x.log; exit 1)
+          grep -q "BUILD SUCCEEDED" x.log
+      - name: IPA paketle ve doğrula
+        run: |
+          A=$(find 01-mahalle/oyun/cikti/dd/Build/Products/Release-iphoneos -maxdepth 1 -name "*.app" | head -1); mkdir -p out/Payload; cp -R "$A" "out/Payload/"; rm -rf out/Payload/*.app/_CodeSignature
+          (cd out && zip -qry 01-Mahalle.ipa Payload)
+          rm -rf d && mkdir d && unzip -q out/01-Mahalle.ipa -d d; APP=$(ls -d d/Payload/*.app); P="$APP/Info.plist"; E=$(/usr/libexec/PlistBuddy -c "Print CFBundleExecutable" "$P")
+          { echo "# 01-Mahalle.ipa doğrulama"; echo "Paket: $(basename "$APP")"; for k in CFBundleIdentifier CFBundleDisplayName CFBundleShortVersionString MinimumOSVersion NSMicrophoneUsageDescription UISupportedInterfaceOrientations; do echo "$k: $(/usr/libexec/PlistBuddy -c "Print $k" "$P" 2>/dev/null | tr '\n' ' ')"; done; echo "Mimari: $(lipo -archs "$APP/$E")"; file "$APP/$E"; otool -l "$APP/$E" | grep -A4 LC_BUILD_VERSION | head -5; ls -lh "$APP" | tail -n +2; echo "IPA boyutu: $(du -h out/01-Mahalle.ipa | cut -f1)"; } | tee out/IPA-DOGRULAMA.txt
+          test "$(/usr/libexec/PlistBuddy -c 'Print CFBundleIdentifier' "$P")" = com.ferdi.mahalle01; test "$(lipo -archs "$APP/$E")" = arm64; test -f "$APP"/*.pck; rm -rf out/Payload; cat out/IPA-DOGRULAMA.txt >> $GITHUB_STEP_SUMMARY
+      - name: Kaynak zip
+        run: git archive --format=zip --prefix=01-Mahalle-Source/ -o out/01-Mahalle-Source.zip HEAD:01-mahalle
+      - uses: actions/upload-artifact@v4
+        with: { name: 01-Mahalle-iOS, path: out/, compression-level: 0, retention-days: 90 }
