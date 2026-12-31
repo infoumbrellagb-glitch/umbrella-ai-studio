@@ -5,10 +5,12 @@ var aranma:=0; var ar_t:=0.0; var son_gor:=Vector3.ZERO; var siviller:Array[Npc]
 const SV:=["sivil1","sivil2","sivil3","sivil4","kadin1","kadin2","kadin3"]
 # saat aralığı, yer, klip/otur, eşya
 var RUT:={
-"dursun":[[6,24,"kahve_ocak","dur_bak",""],[0,6,"kahve_ic","otur",""]],"meryem":[[6,22,"ev_salon","dur_bak",""],[22,30,"ev_salon","otur_yer",""]],"elif":[[9,17,"meydan_park","telefon","telefon"],[17,33,"ev_ic","dur",""]],
+"mecit":[[6,24,"kahve_ocak","dur_bak",""],[0,6,"kahve_ic","otur",""]],"meryem":[[6,22,"ev_salon","dur_bak",""],[22,30,"ev_salon","otur_yer",""]],"elif":[[9,17,"meydan_park","telefon","telefon"],[17,33,"ev_ic","dur",""]],
 "huseyin":[[7,23,"bakkal_tezgah","dur_bak",""]],"selo":[[9,21,"berber_tezgah","konus1",""]],"memo":[[10,24,"kebap_tezgah","dur_bak",""]],"nuri":[[8,20,"tamirci_ic","dur_bak",""]],"zeynep":[[8,20,"hastane_danisma","dur",""],[20,32,"hastane_ic","dur_bak",""]],"levent":[[8,24,"hastane_oda","dur_bak",""]],
-"riza":[[8,22,"komiser_oda","dur",""]],"okan":[[7,24,"karakol_on","dur_bak",""]],"cemal":[[6,26,"meydan_park","sigara",""]],"sukru":[[9,19,"meydan","konus2",""]],"yusuf":[[10,20,"park","dur_bak",""]],"ufuk":[[10,22,"saha","kos_yok",""]],"halil":[[0,24,"cezaevi_on","dur_bak",""]],"battal":[[0,24,"kogus","dur_bak",""]],"selin":[[10,20,"pazar","telefon","telefon"]],"suat":[[9,19,"karakol_ic","telefon","telefon"]],"metin":[[18,30,"Depo 8_on","sigara",""]],
-"cevdet":[[10,26,"rakip_-280_-140_1_salon","dur",""]],"dozer":[[10,26,"rakip_-280_-140_1_kapi","dur_bak",""]],"nizam":[[9,24,"villa1_ic","dur",""]]}
+"riza":[[8,22,"komiser_oda","dur",""]],"okan":[[7,24,"karakol_on","dur_bak",""]],"cemal":[[6,26,"meydan_park","sigara",""]],"sukru":[[9,19,"meydan","konus2",""]],"yusuf":[[10,20,"park","dur_bak",""]],"kararli":[[10,22,"saha","kos_yok",""]],"emre":[[0,24,"cezaevi_on","dur_bak",""]],"battal":[[0,24,"kogus","dur_bak",""]],"selin":[[10,20,"pazar","telefon","telefon"]],"avukat":[[9,19,"karakol_ic","telefon","telefon"]],"metin":[[18,30,"Depo 8_on","sigara",""]],
+"cevdet":[[10,26,"rakip_-280_-140_1_salon","dur",""]],"dozer":[[10,26,"rakip_-280_-140_1_kapi","dur_bak",""]],"sami":[[9,24,"villa1_ic","dur",""]],
+"tumer":[[9,22,"kahve_masa","dur_bak",""]],"nesih":[[8,20,"mezarlik_on","uzgun",""]],"bengu":[[10,19,"meydan_park","dur_bak",""]],"vedo":[[8,20,"tamirci_arac","dur_bak",""]],"bilo":[[6,16,"meydan","konus1",""]],"cabbar":[[16,24,"kahve_on","dur_bak",""]],"cemo":[[17,26,"kahve_ic","konus2",""]],"salih":[[6,20,"park","otur_yer",""]],"irfo":[[10,24,"saha_on","konus3",""]],"yildirim":[[9,19,"berber_on","dur_bak",""]],"necip":[[0,24,"cezaevi_giris","sigara",""]],"cengo":[[10,24,"park","konus1",""]],"burak":[[10,24,"park","dur_bak",""]],
+"cio":[[9,13,"benzinlik","dur_bak",""]],"ozgur":[[10,16,"berber_on","telefon","telefon"]],"cihat":[[14,22,"saha_on","dur_bak",""]],"anafor":[[9,14,"kebap_on","dur_bak",""]],"berto":[[17,25,"pazar","sigara",""]],"garip":[[9,18,"hastane_on","dur",""]],"sero":[[18,28,"insaat","dur_bak",""]],"azad":[[9,24,"kahve_masa","sigara",""]],"gokhan":[[11,24,"galeri_on","telefon","telefon"]]}
 func _init()->void: ben=self
 func _ready()->void:
 	RX=Dunya.ben.J.RX; RZ=Dunya.ben.J.RZ
@@ -50,8 +52,19 @@ func ekibe_al(id:String,p:=Vector3.INF)->Npc:
 	var v:=ekip_uyesi(id); if v: v.takip(Oyuncu.ben); return v
 	var n:Npc=isimli.get(id); if n and is_instance_valid(n) and not n.olu: isimli.erase(id)
 	else: n=npc(id,p if p!=Vector3.INF else _arkada(18))
-	n.takim=1; n.can_max=140 if id in["haydar","kerem"] else 110; n.can=n.can_max; n.esas_silah={"tayfun":"tabanca_9mm","kerem":"tabanca_45","haydar":"pompali","volkan":"tufek_556","poyraz":"tabanca_9mm"}.get(id,"tabanca_9mm"); n.add_to_group("ekip"); ekip.append(n); n.takip(Oyuncu.ben); if not id in Durum.s.ekip: Durum.s.ekip.append(id)
+	var sv:Dictionary=Veri.kisi.get(id,{}).get("sv",{}); n.takim=1; n.can_max=float(sv.get("can",110)); n.can=n.can_max; n.esas_silah="" if silahsiz else str(sv.get("silah","tabanca_9mm")); n.add_to_group("ekip"); ekip.append(n); n.takip(Oyuncu.ben); if not id in Durum.s.ekip: Durum.s.ekip.append(id)
 	return n
+var silahsiz:=false
+func gecimsiz(id:String)->String: # ekipte arası çok bozuk biri varsa onun kimliği
+	for e in ekip: if is_instance_valid(e) and Durum.iliski(id,e.kimlik)<=-40: return e.kimlik
+	return ""
+func mapus(a:bool,dagit:=true)->void: # cezaevi: ekip dağılır, silahlar emanete, sokak hayatı durur
+	if a==silahsiz: return
+	silahsiz=a; Durum.s.mapus=a; aranma_sifirla()
+	if dagit: for e in ekip.duplicate(): if is_instance_valid(e): ekipten_cikar(e.kimlik)
+	var o:=Oyuncu.ben
+	if a: o.silah_tak(""); o.poz.nisan_h=0
+	Hud.ben.yenile()
 func ekipten_cikar(id:String)->void:
 	var n:=ekip_uyesi(id)
 	if n and n.arac: n.arac.indir(n)
@@ -83,7 +96,7 @@ func _park()->void:
 func _isimliler()->void:
 	var o:=Oyuncu.ben.global_position; var h:=Dunya.ben.saat
 	for id in RUT:
-		if kapali_isim.has(id): continue
+		if kapali_isim.has(id) or (id=="azad" and not Durum.s.sadakat.has(id)): continue # Azad tahliye olana dek mahallede yok
 		var r=null
 		for q in RUT[id]: if (h>=q[0] and h<q[1]) or (h+24>=q[0] and h+24<q[1]): r=q
 		var n=isimli.get(id); if n!=null and not is_instance_valid(n): isimli.erase(id); n=null

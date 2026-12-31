@@ -1,218 +1,4 @@
-@ baran
-selam: Selamünaleyküm, kolay gelsin.
-selam: Ne var ne yok, iyisin ya?
-selam: Hayırdır, ne yapıyon burda?
-selam: Merhaba, gel hele iki laf edek.
-selam: Eyvallah, nasıl gidiyor?
-hal: Nasılsın, keyfin yerinde mi?
-hal: Rengin soluk, bir derdin mi var?
-hal: Eve ekmek götürebiliyon mu, ondan haber ver.
-hal: İyi misin sen, doğruyu söyle.
-hal: Canın sıkkın gibi, anlat bakalım.
-sohbet: Mahallede ne konuşuluyor?
-sohbet: Duyduğun bir şey var mı?
-sohbet: Anlat bakalım, neler oldu?
-sohbet: Var mı yeni bir haber?
-sohbet: Ben yokken neler değişti?
-sohbet: Sen ne düşünüyon bu işlere?
-telefon: Alo, müsait misin?
-telefon: Alo, benim, Baran. Konuşabilir miyiz?
-telefon: Alo, sesimi alıyon mu?
-telefon: Alo, bir şey soracam sana.
-takip: Gel benimle, sana ihtiyacım var.
-takip: Yanımdan ayrılma, gidiyoruz.
-takip: Hadi yürü, yolda anlatırım.
-bekle: Sen burda bekle, birazdan dönerim.
-bekle: Burda kal, gözünü dört aç.
-bekle: Bekle beni, uzun sürmez.
-arac: Bu yolları özlemişim be.
-arac: Camı aç da bir Adana havası girsin.
-yorgun: Bugün de bittik ha.
-gece: Gece vakti bu sokaklar başka oluyor.
-yagmur: Yağmur da bastırdı, siper bulak.
-@ tayfun
-selam: Ooo gardaşım, gel gel!
-selam: Vay Baran'ım, neredeydin la?
-selam: Hoş geldin gardaş, bir çay içek mi?
-selam: He gardaş, emret.
-hal: İyiyim çok şükür. Arabayı yıkadım, keyfim yerinde.
-hal: Vallaha gardaş, cepte para yok ama gönül zengin.
-hal: Dün gece uyuyamadım, motordan ses geliyor gibi geldi.
-hal: Turp gibiyim. Bir de şu Kerem çenesini tutsa.
-sohbet: Nuri Usta'ya yeni bir motor gelmiş. Görsen, bebek gibi.
-sohbet: Kerem dün yine kavga etmiş. Sebep ne biliyon mu? Çayı soğuk gelmiş!
-sohbet: Geçen baraj yoluna çıktım. Boş yol, açık cam. Dünya varmış be.
-sohbet: Çocukken dut çaldığımız bahçe var ya, oraya apartman dikmişler.
-sohbet: Bir araba galericisi açsak diyom. Kardeşler Oto gibi ama dürüst olanından.
-sohbet: Annem senin için mantı yapacakmış. Söyledim, haberin olsun.
-sohbet: Dursun Dayı dün tavlada beni üç kere mars etti. Zar tutuyor o adam, kesin.
-sohbet: Şu köşedeki lamba yine yanmıyor. Muhtara söyledik, dinleyen kim.
-tamam: Tamamdır gardaş, geliyom.
-tamam: Sen iste yeter.
-tamam: Anlaştık, hallederiz.
-red: Yok gardaş, bu aralar aramız iyi değil. Kusura bakma.
-veda: Hadi eyvallah. Kendine dikkat et.
-veda: Görüşürüz gardaşım. Ara beni.
-telefon: Efendim gardaş, söyle.
-telefon: Alo! Ben de seni arayacaktım vallaha.
-arac: La yavaş, amortisörlere yazık!
-arac: Vitesi erken atıyon gardaş, bırak bağırsın biraz.
-arac: Şu müziğin sesini açsak ya biraz.
-gece: Bu saatte sokakta hayırlı insan gezmez, bir biz varız.
-yagmur: Yine yağdı. Ben bu arabayı niye yıkıyom ki?
-hafiza_kaldir: O gün beni yerden kaldırdın ya, unutmam onu.
-hafiza_kotu: Bana o gün dediklerin hâlâ içimde Baran.
-gordum: Baran, sağına bak, geliyorlar!
-yarali: Vuruldum gardaş! Yetiş!
-tesekkur: Sağ ol gardaşım. Canımı kurtardın.
-@ kerem
-selam: Abim! Hoş geldin abi.
-selam: He abi, var mı bir iş?
-selam: Abi gel, sana bir şey anlatacam.
-selam: Selam abi, canım sıkılıyordu ben de.
-hal: İyiyim abi. Yumruk torbası patladı, yenisini arıyom.
-hal: Sinirliyim abi. Sebebi yok, sinirliyim işte.
-hal: Bomba gibiyim. Sabah üç kilometre koştum.
-hal: Karnım aç abi. Aç olunca ben ben olmuyom.
-sohbet: Dün biri bana ters baktı abi. Sonra yere baktı. Akıllı adammış.
-sohbet: Haydar abiyle güreştim. Belim hâlâ ağrıyor ama söyleme ona.
-sohbet: Şu Çakal'ı bir elime geçirsem var ya.
-sohbet: Annem evlen diyor. Kim alır beni abi, bu kafayla?
-sohbet: Spor salonunda çocuklara ders veriyom. Küçücük şey bana kroşe attı, helal olsun.
-sohbet: Memo Usta bana porsiyonu bir buçuk yapıyor. O adam cennetlik.
-sohbet: Okulu bırakmasaydım belki polis olurdum abi. Gülme!
-sohbet: Tayfun arabasını benden çok seviyor. Vallaha kıskanıyom bazen.
-tamam: Geliyom abi, sen de hele.
-tamam: Emrin olur abi.
-tamam: Hadi gidek!
-red: Yok abi. Bana güvenmiyosan ben de gelmem.
-veda: Eyvallah abi. Bir şey olursa ilk beni ara.
-veda: Hadi abi, Allah'a emanet.
-telefon: Alo abi, kim ne yaptı sana? Söyle geliyom!
-telefon: He abi, dinliyom.
-arac: Abi bas gaza, uyuyakaldım!
-arac: Önde ben otursaydım keşke. Arkada midem bulanıyor.
-arac: Şu öndeki sinyal vermedi abi. İneyim mi bir konuşayım?
-gece: Gece olunca elim kaşınıyor abi.
-yagmur: Yağmurda dövüşmek zor oluyor, ayağın kayıyor.
-hafiza_kaldir: Beni yerden kaldırdın abi. Bundan sonra canım senin.
-hafiza_kotu: O gün bana kızdın ya abi. Haklıydın belki ama ağırıma gitti.
-gordum: Geldiler lan! Gelin!
-yarali: Abi! Düştüm abi, bacağım!
-tesekkur: Eyvallah abi. Şimdi görür onlar.
-@ haydar
-selam: Hoş geldin aslanım.
-selam: Gel Baran'ım, otur şöyle.
-selam: Selam yiğidim, iyi gördüm seni.
-hal: Şükür. Belim ağrıyor ama kime ne.
-hal: İyiyim. Küçük oğlan diş çıkarıyor, uyku yok evde.
-hal: Yaş ilerledi Baran. Merdiveni çıkınca nefesim kesiliyor.
-sohbet: Kayınpederim Dursun bana hâlâ hesap soruyor. On iki yıl oldu evleneli!
-sohbet: Bizim oğlan resim yapmış, beni dev gibi çizmiş. Buzdolabına astık.
-sohbet: Hamallık yaparken bir buzdolabını altıncı kata tek başıma çıkardım. Şimdi anlatınca inanmıyorlar.
-sohbet: Kavga dediğin en son çaredir. Ama son çareye geldiysen de tam yapacan.
-sohbet: Kerem iyi çocuk. Bir büyüse, bir sakinleşse.
-sohbet: Mahallede kira iki katına çıktı. Millet nasıl geçinecek, bilmiyom.
-sohbet: Babanı hatırlarım. Kapısından kimse eli boş dönmezdi.
-sohbet: Cuma günü pazardan karpuz aldım. İçi kabak çıktı. Şans işte.
-tamam: Tamam aslanım, arkandayım.
-tamam: Olur. Yürü sen, ben gelirim.
-tamam: Tamamdır Baran'ım.
-red: Sana kırgınım Baran. Şimdi gelmem, bekleme beni.
-veda: Allah'a emanet ol.
-veda: Hadi selametle. Anana selam söyle.
-telefon: Alo, buyur aslanım.
-telefon: Efendim Baran'ım, hayırdır?
-arac: Yavaş sür, çocukların rızkı var bizde.
-arac: Bu koltuklar bana göre yapılmamış.
-arac: Kemerini tak Baran.
-gece: Bu saatte evde olmak lazım. Hanım merak eder.
-yagmur: Toprak kokusu geldi. Bereket bu.
-hafiza_kaldir: Beni o yerden kaldıran el, benim kardeşimin elidir.
-hafiza_kotu: O gün yanlış yaptın. Söyledim, gene söylerim.
-gordum: Baran, siper al! Karşıdalar!
-yarali: Dizimi vurdular. Kaldır beni aslanım.
-tesekkur: Sağ ol koçum. Bir şeyim yok.
-@ volkan
-selam: Baran.
-selam: Geldin demek.
-selam: Selam.
-hal: Aynı.
-hal: Uyumadım. Alıştım artık.
-hal: İyiyim. Sorma fazlasını.
-sohbet: Çatıdan bakınca mahalle küçücük. İnsanın derdi de küçülüyor.
-sohbet: Askerde bir komutanım vardı. Konuşan ölür, derdi. Haklıydı.
-sohbet: Rüzgâr kuzeyden. Yarın yağar.
-sohbet: Köşedeki gri araba iki gündür orada. Plakasını aldım.
-sohbet: Poyraz iyi öğreniyor. Eli titremiyor.
-sohbet: Bir köpek var, her gece kapıma geliyor. Adını Çavuş koydum.
-sohbet: Bazı geceler onun sesini duyuyom. Nişanlımın. Neyse.
-sohbet: Kahvede çok gürültü var. Ben burada iyiyim.
-tamam: Tamam.
-tamam: Yerimi alırım.
-tamam: Anlaşıldı.
-red: Hayır. Sebebini biliyosun.
-veda: Dikkat et.
-veda: Arkana bak yürürken.
-telefon: Dinliyom.
-telefon: Söyle.
-arac: Arkadaki farlar bizi takip ediyor mu? Yok. Döndü.
-arac: Aynaları ayarla. Kör nokta var.
-arac: Sessiz araba iyi arabadır.
-gece: Gece benim saatim.
-yagmur: Yağmur sesi ayak sesini kapatır. İyi de olur, kötü de.
-hafiza_kaldir: Beni orada bırakabilirdin. Bırakmadın.
-hafiza_kotu: Söylediğini unutmadım. Unutmam da.
-gordum: Temas. İki yüz metre. Sen eğil.
-yarali: Vuruldum. Acele et.
-tesekkur: Borcum var sana.
-@ poyraz
-selam: Abi! Baran abi, merhaba!
-selam: Hoş geldin abi, bir isteğin var mı?
-selam: Selam abi, ben de seni bekliyordum.
-hal: İyiyim abi. Bugün iki kere kan aldım, elim hiç titremedi!
-hal: Heyecanlıyım abi. Sebebini bilmiyom, öyle işte.
-hal: Biraz üşüttüm abi. Zeynep abla çorba yaptı.
-sohbet: Zeynep abla bana dikiş atmayı öğretti. Portakala attım, sonra yedim portakalı.
-sohbet: Yurttayken hep bir abim olsun isterdim. Şimdi beş tane var.
-sohbet: Ufuk diyor ki beni de futbola götürecekmiş. Kaleci lazımmış.
-sohbet: Volkan abi bana dün üç kelime konuştu. Rekor!
-sohbet: Abi, sen hiç korkmuyon mu? Ben çok korkuyom ama belli etmiyom.
-sohbet: Kerem abi bana yumruk atmayı öğretiyor. Şimdilik ben yiyorum yumruğu.
-sohbet: Bir gün ambulans şoförü olacam abi. Hem hızlı hem hayırlı.
-sohbet: Dursun Dayı bana ilk maaşımı verdi. Kendime ayakkabı aldım. Bak, bak!
-tamam: Tamam abi, geliyorum!
-tamam: Olur abi, sen nasıl dersen.
-tamam: Hemen abi!
-red: Abi, kusura bakma, bugün gelmek istemiyom.
-veda: Görüşürüz abi. Bir yerin ağrırsa haber ver.
-veda: Hoşça kal abi!
-telefon: Alo, Baran abi, buyur abi!
-telefon: Efendim abi, yaralı mı var?
-arac: Abi emniyet kemeri! Lütfen!
-arac: Bu ne hız abi, kalbim ağzıma geldi!
-arac: Araba kokusu mu bu, limon mu? Güzelmiş.
-gece: Abi gece mezarlığın oradan geçmeyek, olur mu?
-yagmur: Abi ıslanma, hasta olursun.
-hafiza_kaldir: Beni kaldırdığın günü defterime yazdım abi.
-hafiza_kotu: Abi bana kızgın mısın hâlâ?
-gordum: Abi geliyorlar! Çok kişiler!
-yarali: Abi! Abi kan var, benim kanım!
-tesekkur: Teşekkür ederim abi. Bak, titremiyom.
-@ dursun
-selam: Hoş geldin evladım. Çay taze.
-selam: Gel gel, ocak yanıyor.
-hal: Dizler ağrıyor ama ocak sönmedi daha.
-hal: İyiyim. Çay satan aç kalmaz derler.
-sohbet: Bakkal Hüseyin tavlada hile yapıyor. Kırk yıldır yakalayamadım.
-sohbet: Bu masada babanla çok oturduk. Şu çizik onun anahtarından kaldı.
-sohbet: Gençler artık telefona bakıyor. Eskiden birbirimizin yüzüne bakardık.
-sohbet: Ben duyarım, görürüm, söylemem. Kahvecilik budur.
-gece: Kapatmak üzereydim ama sana çay var.
-yagmur: Yağmur yağınca kahve dolar. Allah bereket versin.
-telefon: Alo, Dostlar Kahvehanesi. Ha, sen misin evladım?
-veda: Selametle evladım.
-veda: Bardağı bırak, ben alırım.
+# Aile, esnaf, sakinler
 @ meryem
 selam: Oğlum, geldin mi?
 selam: Yavrum, aç mısın?
@@ -232,20 +18,20 @@ selam: Bakıyorum hâlâ sağsın.
 hal: Final haftası. Beni sorma.
 hal: İyiyim abi. Sen kendine bak.
 sohbet: Ceza hukuku çalışıyorum. Her maddede aklıma sen geliyorsun.
-sohbet: Avukat Suat'ın yanında staja başladım. Adam zeki ama güvenilmez.
+sohbet: Avukat'ın yanında staja başladım. Adam zeki ama güvenilmez.
 sohbet: Annem gece kalkıp kapıyı kontrol ediyor. Haberin olsun.
 telefon: Abi, dersteyim, kısa söyle.
 veda: Dikkat et abi. Lütfen.
 veda: Eve ekmek al gelirken.
 @ zeynep
 selam: Yaralı mısın? Değilsen niye geldin?
-selam: Merhaba Baran.
+selam: Merhaba Savaş.
 hal: Yirmi dört saattir ayaktayım. Nasıl olayım?
 hal: İyiyim. Bugün kimse ölmedi, güzel gün.
-sohbet: Poyraz çok yetenekli. Onu bu işlere sokma, okusun.
+sohbet: Garip çok yetenekli. Onu bu işlere sokma, okusun.
 sohbet: Acile en çok senin mahallenden geliyorlar. Bir düşün bunu.
 sohbet: Hâlâ aynı şarkıyı dinliyor musun? Ben dinleyemiyorum.
-telefon: Alo, acil servis. Baran? Ne oldu?
+telefon: Alo, acil servis. Savaş? Ne oldu?
 veda: Seni burada görmek istemiyorum. Anladın sen onu.
 veda: Kendine iyi bak.
 @ riza
@@ -271,21 +57,21 @@ veda: İyi günler.
 selam: Gel yiğidim, ocak yanıyor!
 hal: Dumandan gözüm yanıyor ama gönlüm hoş.
 sohbet: Kebabın sırrı sabırdır. Bir de kuyruk yağı.
-sohbet: Kerem dün dört porsiyon yedi. Ben saymaktan yoruldum.
+sohbet: Anafor dün dört porsiyon yedi. Ben saymaktan yoruldum.
 telefon: Memo Usta, buyur! Kaç porsiyon?
 veda: Yine beklerim aslanım!
 @ selo
-selam: Baran'ım, gel saçına bir bakayım, ne hâle gelmiş!
+selam: Savaş'ım, gel saçına bir bakayım, ne hâle gelmiş!
 hal: İyiyim canım, çenem yoruldu biraz.
 sohbet: Duydun mu? Muhtar yeni araba almış. Parayı nereden bulduysa.
-sohbet: Kurt Cevdet'in berberi benim arkadaşım. Adam tıraş olurken bile gözünü kapatmıyormuş.
+sohbet: Şu Kurt Cevdet'in berberi benim arkadaşım. Adam tıraş olurken bile gözünü kapatmıyormuş.
 sohbet: Kimseye söyleme ama Hüseyin abi saçını boyatıyor.
 telefon: Berber Selo, buyurun canım!
 veda: Haftaya bekliyorum, unutma!
 @ huseyin
-selam: Hoş geldin Baran. Ekmek taze.
+selam: Hoş geldin Savaş. Ekmek taze.
 hal: Hesap tutmuyor evladım, veresiye çok.
-sohbet: Dursun bana hile yapıyorsun diyor. Ben mi? Estağfurullah.
+sohbet: Mecit Dayı bana hile yapıyorsun diyor. Ben mi? Estağfurullah.
 sohbet: Şekere yine zam geldi. Söylemeye utanıyorum müşteriye.
 telefon: Öz Hürriyet Bakkaliyesi, buyurun.
 veda: Güle güle evladım.
@@ -293,20 +79,9 @@ veda: Güle güle evladım.
 selam: Ne var? Yine mi vurdun arabayı?
 hal: Aksiyim. Hep aksiyim. Sen işine bak.
 sohbet: Motor insan gibidir. Bağırıyorsa derdi vardır.
-sohbet: Tayfun iyi ustaydı. Direksiyona heves etti, bıraktı anahtarı.
+sohbet: Vedo iyi ustaydı. Direksiyona heves etti, bıraktı anahtarı.
 telefon: Nuri. Kısa kes, elim yağlı.
 veda: Yağına baktır bir ara.
-@ suat
-selam: Baran Bey, müvekkilim. Ya da müstakbel müvekkilim diyelim.
-hal: Davalar bol, vicdan az. İdare ediyoruz.
-sohbet: Konuşmadığın her kelime bana para kazandırır. Unutma.
-telefon: Avukat Suat Erdem, dinliyorum.
-veda: Kartım sende var.
-@ halil
-selam: Ziyaret saati bitti kardeşim.
-hal: Yirmi yıldır içerideyim. Ben çıkıyorum akşamları, o kadar.
-sohbet: İçeride adam sesinden tanınır. Kapıdan değil.
-veda: Hadi hayırlı günler.
 @ cevdet
 selam: Karahan'ın oğlu. Cesaretin var.
 hal: Ben hep iyiyim.
@@ -329,22 +104,6 @@ selam: Ne bakıyon?
 hal: Acıktım.
 sohbet: Patron konuşma dedi.
 veda: Yürü git.
-@ nizam
-selam: Buyurun delikanlı. Randevunuz var mıydı?
-hal: Gayet iyiyim. Hava güzel, şehir benim.
-sohbet: Herkes toprağa döner. Ben önceden satın alıyorum, hepsi bu.
-veda: İyi günler dilerim.
-@ ercan
-selam: Baran. Konuşabilir miyiz?
-hal: Geceleri uyuyamıyorum gardaş.
-sohbet: Çocukken köprüden atlardık hatırlıyon mu? Sen hep ilk atlardın.
-telefon: Baran? Bir şey mi oldu?
-veda: Eyvallah gardaş.
-@ ufuk
-selam: Baran abi, naber?
-hal: Bugün iki gol attım abi!
-sohbet: Hoca diyor ki sol ayağım iyiymiş. Bir gün beni televizyonda görecen.
-veda: Ben kaçtım abi!
 @ yusuf
 selam: Aleykümselam evladım.
 hal: Elhamdülillah, iyiyiz.
@@ -359,14 +118,14 @@ sohbet: Baraj yolunda radar var, haberin olsun.
 telefon: Taksici Cemal, neredesin abi?
 veda: Hadi hayırlı işler abi!
 @ sukru
-selam: Merhaba Baran evladım, ikametgâhını yeniletecektin.
+selam: Merhaba Savaş evladım, ikametgâhını yeniletecektin.
 hal: Tansiyonum çıktı gene. Bu mahalle beni bitirecek.
 sohbet: Lambayı belediyeye bildirdim. Üç kere bildirdim!
 veda: Hayırlı günler evladım.
 @ selin
-selam: Baran Karahan, tek bir soru sorabilir miyim?
+selam: Savaş Karahan, tek bir soru sorabilir miyim?
 hal: İyiyim. Peşimde bir araba var ama alıştım.
-sohbet: Nizam Soylu'nun on yedi şirketi var. On altısı boş tabela.
+sohbet: Sami Çetinkor'un on yedi şirketi var. On altısı boş tabela.
 telefon: Selin Aydın. Kaydediyorum, haberin olsun.
 veda: Haberi önce benden duyarsın.
 @ battal

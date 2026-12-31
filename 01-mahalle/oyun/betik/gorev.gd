@@ -18,16 +18,18 @@ func yan_gorev(kim:String)->String:
 	if id!="": return ""
 	for q in Veri.yan_sira:
 		var y=Veri.gorevler[q]
-		if y.veren==kim and not q in Durum.s.biten and Durum.s.biten.size()>=int(y.get("kilit",0)): return q
+		if y.veren==kim and not q in Durum.s.biten and Durum.s.biten.size()>=int(y.get("kilit",0)) and (not y.has("once") or y.once in Durum.s.biten): return q
 	return ""
 func baslat(q:String,adim:=0)->void:
 	if id!="": return
-	id=q; g=Veri.gorevler[q]; i=adim-1; Durum.s.gorev=q; Durum.s.adim=adim; Hud.ben.gorev_basligi(g.ad,("SEZON %d  ·  %s"%[g.sezon,g.sezon_ad]) if g.tur=="ana" else "YAN GÖREV"); kontrol_nok={"p":Oyuncu.ben.global_position}; Durum.kaydet(); ilerle()
+	id=q; g=Veri.gorevler[q]; i=adim-1; if adim>0 and Durum.s.get("mapus",false): Nufus.ben.mapus(true,false)
+	else: Nufus.ben.mapus(false)
+	Durum.s.gorev=q; Durum.s.adim=adim; Hud.ben.gorev_basligi(g.ad,("SEZON %d  ·  %s"%[g.sezon,g.sezon_ad]) if g.tur=="ana" else "YAN GÖREV"); kontrol_nok={"p":Oyuncu.ben.global_position}; Durum.kaydet(); ilerle()
 func ilerle()->void:
 	i+=1; hedefler=[]; isaret=null; bekliyor=false
 	if id=="": return
 	if i>=g.adim.size(): tamam(); return
-	a=g.adim[i]; if a.has("kosul") and str(Durum.s.karar.get(a.kosul[0],""))!=str(a.kosul[1]): ilerle(); return
+	a=g.adim[i]; if a.has("kosul") and not _kosul(a.kosul): ilerle(); return
 	Durum.s.adim=i; adim_basladi.emit(i); var b:Dictionary=a; sayac=float(b.get("sure",0)); var m:String=b.get("metin",""); if m!="": Hud.ben.hedef(m)
 	match b.t:
 		"konus":
@@ -43,11 +45,11 @@ func ilerle()->void:
 				var u:=NavigationServer3D.map_get_closest_point(Dunya.ben.get_world_3d().navigation_map,p+Vector3(cos(q*2.4),0,sin(q*2.4))*(2.5+q*1.5)); if absf(u.y-p.y)>1.5: u=p+Vector3(cos(q*2.4),0,sin(q*2.4))*1.5
 				var sl:Array=b.get("silah",["tabanca_9mm"]); var d:=Nufus.ben.dusman(u,b.get("tip",["dusman1","dusman2","dusman3","dusman4"])[q%b.get("tip",["dusman1","dusman2","dusman3","dusman4"]).size()],sl[q%sl.size()],float(b.get("can",70))*Z); d.mod="bekle" if q%2 else "devriye"; d.devriye=[u,p+Vector3(4,0,2),p+Vector3(-4,0,-2)]; dusmanlar.append(d); yaratilan.append(d)
 			if b.has("reis"):
-				var r:=dusmanlar[0]; r.kimlik=b.reis; r.gorunen=Veri.ad(b.reis); r.model_kur(b.reis); r.can*=2.2; r.can_max=r.can
+				var r:=dusmanlar[0]; _guclendir(r,b.reis)
 			if b.get("saldir",0): for d in dusmanlar: d.saldir(Oyuncu.ben)
 			Ses.muzik_cal("catisma",-7)
 		"dovus":
-			dusmanlar.clear(); var p:Vector3=_yer(b); isaret=p; var d:=Nufus.ben.dusman(p,b.kim,"",float(b.get("can",120))); dusmanlar.append(d); yaratilan.append(d); if b.get("saldir",1): d.saldir(Oyuncu.ben)
+			dusmanlar.clear(); var p:Vector3=_yer(b); isaret=p; var d:=Nufus.ben.dusman(p,b.kim,"",float(b.get("can",120))); dusmanlar.append(d); yaratilan.append(d); _guclendir(d,b.kim,float(b.get("can",0))); if b.get("saldir",1): d.saldir(Oyuncu.ben)
 			Ses.muzik_cal("catisma",-7)
 		"topla":
 			var p:Vector3=_yer(b); isaret=p; var e:=(load("res://varliklar/silah/%s.glb"%b.get("esya","canta")) as PackedScene).instantiate() as Node3D; Dunya.ben.add_child(e); e.global_position=p+Vector3(0,float(b.get("y",.25)),0); e.add_to_group("etkilesim"); e.set_meta("ad",b.get("al","Al")); e.set_meta("gorev",1); yaratilan.append(e)
@@ -66,12 +68,22 @@ func ilerle()->void:
 		"mesaj": Telefon.mesaj_al(b.kim,b.m)
 		"isinla": await Hud.ben.karart(b.get("yazi","")); _isinla(_yer(b)); 
 		"bildir": Durum.bildir(b.m)
-	if b.t in["saat","hava","ekip","dagit","para","silah","esya","mesaj","arac","isinla","bildir"]: ilerle()
+		"iliski": Diyalog.ben._etki(b.e)
+		"mapus": Nufus.ben.mapus(b.v==1)
+		"katil":
+			if not Durum.s.sadakat.has(b.kim): Durum.s.sadakat[b.kim]=int(b.get("sadakat",60)); Durum.bildir("%s ekibe katıldı"%Veri.ad(b.kim)); Telefon.mesaj_al(b.kim,b.get("m","Geldim kurban. Kapını çalıyorum."))
+	if b.t in["saat","hava","ekip","dagit","para","silah","esya","mesaj","arac","isinla","bildir","iliski","mapus","katil"]: ilerle()
+func _kosul(k:Array)->bool:
+	if k[0]=="iliski": return Durum.iliski(k[1],k[2])>=int(k[3])
+	return str(Durum.s.karar.get(k[0],""))==str(k[1])
 func _isinla(p:Vector3)->void:
 	var o:=Oyuncu.ben; if o.arac: o.arac.indir(o)
 	Dunya.ben.hazirla(p); o.global_position=p+Vector3(0,.1,0); o.velocity=Vector3.ZERO
 	for k in Nufus.ben.ekip: if is_instance_valid(k) and k.arac: k.arac.indir(k)
 	for k in Nufus.ben.ekip: if is_instance_valid(k): k.global_position=p+Vector3(randf_range(-2,2),.1,randf_range(-2,2))
+func _guclendir(r:Npc,id:String,cn:=0.0)->void: # adı belli düşman: kendi modeli, canı, silahı
+	var sv:Dictionary=Veri.kisi[id].get("sv",{}); r.kimlik=id; r.gorunen=Veri.ad(id); r.model_kur(id); r.can=cn if cn>0 else float(sv.get("can",180)); r.can_max=r.can
+	var sl:=str(sv.get("silah","")); if cn<=0 and sl!="": r.esas_silah=sl; r.sarj=Veri.silah[sl].sarjor
 func _zorluk()->float: return 1.0+Durum.s.biten.size()*.006
 func _yer(b:Dictionary)->Variant:
 	if not b.has("yer"): return null
@@ -82,7 +94,7 @@ func _acik(p:Vector3,hp:Vector3)->Vector3: # duvar arkasına kişi koyma
 	var u:=Vector3(0,1,0); var r:=PhysicsRayQueryParameters3D.create(p+u,hp+u,1); var h:=Oyuncu.ben.get_world_3d().direct_space_state.intersect_ray(r)
 	return hp if h.is_empty() else p+(hp-p).normalized()*maxf(0.0,p.distance_to(Vector3(h.position.x,p.y,h.position.z))-.5)
 func _cagir(k:String,b:Dictionary)->void: # kişiyi sahne yerine getir
-	if k=="baran" or Nufus.ben.ekip_uyesi(k): return
+	if k=="savas" or Nufus.ben.ekip_uyesi(k): return
 	var p=_yer(b); var n:=Nufus.ben.kisi(k); if p==null: return
 	var ix:int=b.kim.find(k); var hp:Vector3=p+Vector3(cos(ix*1.9+.6),0,sin(ix*1.9+.6))*(1.0+ix*.12); hp=_acik(p,hp); Nufus.ben.kapali_isim[k]=1
 	if n==null: n=Nufus.ben.npc(k,hp); Nufus.ben.isimli[k]=n
@@ -134,14 +146,19 @@ func tekrar()->void: # son kontrol noktası
 	while s>0 and g.adim[s].t not in["konus","git","dusman","takip","dovus","topla","ara","kac","koru"]: s-=1
 	i=s-1; if g.adim[s].t=="konus" and s>0 and a.t=="dusman": i=s
 	ilerle()
-func vazgec()->void: _temizle(); dur=false; Hud.ben.hedef(""); id=""; Durum.s.gorev=""; Oyuncu.ben.dirilt(100); teklif_t=60; Nufus.ben.aranma_sifirla(); _isinla(Dunya.ben.nokta("hastane_on")); Durum.para_ekle(-mini(200,Durum.s.para),"Hastane masrafı")
+func vazgec()->void: Nufus.ben.mapus(false); _temizle(); dur=false; Hud.ben.hedef(""); id=""; Durum.s.gorev=""; Oyuncu.ben.dirilt(100); teklif_t=60; Nufus.ben.aranma_sifirla(); _isinla(Dunya.ben.nokta("hastane_on")); Durum.para_ekle(-mini(200,Durum.s.para),"Hastane masrafı")
 func _temizle()->void:
 	for n in yaratilan: if is_instance_valid(n): n.queue_free()
 	yaratilan.clear(); dusmanlar.clear(); if takip_a.size()>0 and is_instance_valid(takip_a.a): takip_a.a.queue_free()
 	takip_a={}; isaret=null
 func tamam()->void:
 	var q:=id; Durum.s.biten.append(q); Durum.s.istatistik.gorev+=1; Durum.para_ekle(int(g.get("odul",300))); Durum.itibar(int(g.get("itibar",2)))
-	for k in Nufus.ben.ekip: if is_instance_valid(k): Durum.sadakat(k.kimlik,1)
+	var em:=Nufus.ben.ekip.filter(func(k): return is_instance_valid(k) and not k.olu)
+	for k in em:
+		if Durum.s.sadakat.has(k.kimlik): Durum.sadakat(k.kimlik,1)
+		Durum.iliski_ekle("savas",k.kimlik,2)
+		for w in em: if w.kimlik>k.kimlik: Durum.iliski_ekle(k.kimlik,w.kimlik,3) # omuz omuza savaşan yakınlaşır
+	for k in em: if not Durum.s.sadakat.has(k.kimlik): Nufus.ben.ekipten_cikar(k.kimlik) # misafir yoldaşlar evine döner
 	id=""; Durum.s.gorev=""; isaret=null; takip_a={}; Hud.ben.hedef(""); Hud.ben.gorev_tamam(g.ad,int(g.get("odul",300))); Ses.efekt2("gorev_tamam",-3); Ses.muzik_cal("",0,3); Durum.s.hava=Dunya.ben.hava; Durum.kaydet(); teklif_t=float(g.get("ara",25)); bitti.emit(q)
 	for n in yaratilan: if is_instance_valid(n) and n is Npc: n.get_tree().create_timer(40).timeout.connect(func(): if is_instance_valid(n): n.queue_free())
 	yaratilan.clear(); dusmanlar.clear()

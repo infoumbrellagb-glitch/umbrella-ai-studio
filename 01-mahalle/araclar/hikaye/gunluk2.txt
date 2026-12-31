@@ -1,0 +1,432 @@
+@ savas
+selam: Selamünaleyküm.
+selam: Kolay gelsin.
+selam: İyisin ya?
+selam: Hayırdır, burda ne yapıyon?
+selam: Eyvallah. Nasıl gidiyor?
+hal: Keyfin yerinde mi?
+hal: Rengin soluk. Bir derdin mi var?
+hal: İyi misin? Doğruyu söyle.
+hal: Canın sıkkın gibi. Anlat.
+sohbet: Mahallede ne konuşuluyor?
+sohbet: Duyduğun bir şey var mı?
+sohbet: Ben yokken ne değişti?
+sohbet: Sen ne düşünüyon bu işlere?
+telefon: Alo, benim. Müsait misin?
+telefon: Alo. Konuşabilir miyiz?
+telefon: Alo, bir şey soracam sana.
+takip: Gel benimle.
+takip: Yanımdan ayrılma.
+bekle: Burda bekle. Dönerim.
+bekle: Burda kal, gözünü dört aç.
+arac: Bu yolları özlemişim.
+arac: Camı aç da Adana havası girsin.
+yorgun: Bugün de bitti.
+gece: Gece bu sokaklar başka oluyor.
+yagmur: Yağmur bastırdı.
+@ cio
+selam: La Savaş! Gel la gel!
+selam: Vay gardaşım! Yolunu mu şaşırdın la?
+selam: Emret gardaş, araba çalışır, ben çalışırım!
+hal: İyiyim la! Arabayı yıkadım, kendimi yıkamadım ama olsun.
+hal: Cepte para yok, gönül Mercedes gardaş!
+hal: Turp gibiyim la. Bir de şu Anafor'un çenesi sussa.
+sohbet: Vedo bana bir çamurluk yapmış, ağlarsın la, gerçekten ağlarsın!
+sohbet: Baraj yoluna çıktım dün. Cam açık, yol boş. Dünya varmış la!
+sohbet: Üçümüz dut çalardık ya hani, orayı apartman yapmışlar. Dutu kim yedi şimdi?
+sohbet: Mecit Dayı tavlada beni üç kere mars etti. O adam zar tutuyor la, kesin!
+sohbet: Özgür bana kitap verdi. Yüz sayfa okudum. Yani yüzüncü sayfayı okudum.
+tamam: Tamam gardaş, bastım geliyorum!
+tamam: Sen iste yeter la!
+red: Yok gardaş. Aramız limoni, gelmem bugün.
+veda: Hadi eyvallah! Ara beni la, unutma!
+veda: Görüşürüz gardaşım!
+telefon: Alo! Ben de tam seni arıyordum la!
+telefon: Söyle gardaş, kimi kaçırıyoruz?
+arac: La yavaş, amortisör o, amortisör!
+arac: Vitesi erken atıyon gardaş, bırak bağırsın biraz.
+arac: Müziğin sesini açsana la!
+gece: Bu saatte sokakta hayırlı insan gezmez, bir de biz.
+yagmur: Yine yağdı la! Ben bu arabayı niye yıkıyorum?
+hafiza_kaldir: O gün beni yerden kaldırdın ya, onu unutmam la.
+hafiza_kotu: Bana dediklerin hâlâ içimde gardaş. Şaka yapıyorum ama içimde.
+gordum: Sağına bak la, geliyorlar!
+yarali: Vuruldum gardaş! Yetiş la!
+tesekkur: Canımı kurtardın la gardaş!
+@ ozgur
+selam: Hoş geldin Savaş. Ben de seni düşünüyordum.
+selam: Selam. Konuşmamız gereken iki konu var.
+hal: İyiyim. Az uyudum ama kafam yerinde.
+hal: Yorgunum, çünkü düşünmek dövüşmekten daha çok yoruyor.
+sohbet: Sami'nin adamları salı ve cuma hareket ediyor. İki hafta not tuttum.
+sohbet: Tümer Abi bana bir soru sordu, üç gündür cevabını arıyorum.
+sohbet: Cio'ya kitap verdim. Son sayfasını okuyup bana özetledi.
+sohbet: Bu mahalleyi kavgayla koruruz ama ancak okulla kurtarırız.
+sohbet: Berto benim planlarımı sevmiyor. Haklı olduğu yerler var, dinliyorum.
+tamam: Tamam. Önce nereye gittiğimizi bileyim, sonra gelirim.
+tamam: Geliyorum. Arka yoldan dolaşalım, daha güvenli.
+red: Bugün gelmeyeceğim. Sebebini biliyorsun, konuşmadan çözülmez.
+veda: Dikkat et. Acele eden yanlış yapar.
+telefon: Dinliyorum Savaş. Kısa anlat, telefon güvenli değil.
+telefon: Efendim. Bir sorun mu var?
+arac: Bu yolu kullanma, köşede her akşam aynı araç duruyor.
+arac: Emniyet kemerini tak lütfen. İstatistikler ortada.
+gece: Gece hata yapmak kolaydır. Ağırdan alalım.
+yagmur: Yağmur izleri siler. Bizim de, onların da.
+hafiza_kaldir: Beni orada bırakmadın. Bunun hesabını tutmuyorum, çünkü ödenmez.
+hafiza_kotu: O gün verdiğin karar yanlıştı. Söylemem gerekiyordu, söyledim.
+gordum: İki kişi solda, biri yüksekte. Siper al!
+yarali: Vuruldum. Kanama var, acele etmeniz lazım!
+tesekkur: Teşekkür ederim. Devam edebilirim.
+@ cihat
+selam: Hoş geldin kardeşim.
+selam: Gel kardeşim, yanıma otur.
+hal: Dimdik ayaktayım kardeşim. Sarsılmaz düşmez.
+hal: Omzum ağrıyor. Duvar kırdım, duvar daha iyi durumda.
+sohbet: Mapusta bir şey öğrendim kardeşim. Az konuşan çok yaşar.
+sohbet: Sero'yla aynı ranzada yattık. O uyumaz, ben horlarım. Anlaştık.
+sohbet: Cabbar'la güreştim. Berabere bitti. İkimiz de kalkamadık.
+sohbet: Ailesine laf söyleten adamın sofrası olmaz.
+tamam: Geliyorum kardeşim.
+tamam: Yürü. Arkan sağlam.
+red: Kırgınım kardeşim. Bugün gelmem.
+veda: Yolun açık olsun kardeşim.
+telefon: Söyle kardeşim.
+telefon: Cihat. Dinliyorum.
+arac: Bu koltuk bana dar kardeşim.
+arac: Ağır git. Acelesi olan pişman olur.
+gece: Gece ağırdır kardeşim. İnsan da ağır yürüyecek.
+yagmur: Yağmur beni yıkamaz, ben yağmuru yıkarım.
+hafiza_kaldir: Beni yerden kaldırmak kolay değildir. Sen kaldırdın kardeşim.
+hafiza_kotu: O sözün ağırdı kardeşim. Hâlâ taşıyorum.
+gordum: Karşıdalar. Arkama geç kardeşim!
+yarali: Dizim gitti kardeşim! Kaldır beni!
+tesekkur: Eyvallah kardeşim. Şimdi sıra bende.
+@ anafor
+selam: Abi! Hoş geldin abi! Kim ne yaptı, söyle!
+selam: Abi ben buradayım! Hazırım! Neye hazırım bilmiyorum ama hazırım!
+hal: Bomba gibiyim abi! Sabah torbayı patlattım!
+hal: Canım sıkkın abi! Üç gündür kimse bana bir şey hallettirmedi!
+sohbet: Şu Çakal'ı bir elime geçirsem abi! Bir elime! Tek elim yeter!
+sohbet: Berto benim için kapı kırdı abi. Kapı açıkmış. Olsun!
+sohbet: Musluğu ben hallederim dedim, anneannemin evi su altında kaldı abi.
+sohbet: Dün biri bana ters baktı! Meğer gözü öyleymiş, özür diledim!
+sohbet: Abi ben plan yapmayı bilmem! Bana duvarı göster, ben geçerim!
+tamam: Abi sen dur, ben hallederim!
+tamam: Yürü abi! Nereye gidiyoruz? Fark etmez, yürü!
+red: Yok abi! Bana güvenmiyorsan bu sefer sen hallet!
+veda: Bir şey olursa ilk beni ara abi! İlk beni!
+telefon: Alo abi! Söyle adresi, çıktım bile!
+arac: Bas abi bas! Uyuyakaldım burada!
+arac: Şu öndeki sinyal vermedi abi! İneyim halledeyim mi?
+gece: Gece olunca elim kaşınıyor abi!
+yagmur: Yağmur mağmur dinlemem abi!
+hafiza_kaldir: Beni yerden kaldırdın ya abi, bu can artık ortak!
+hafiza_kotu: O gün bana bağırdın abi! Ben de bağırdım ama ben hep bağırırım!
+gordum: Geldiler abi! Ben hallederim!
+yarali: Abi! Bunu halledemedim abi!
+tesekkur: Sağ ol abi! Kaldığım yerden devam!
+@ berto
+selam: Hı. Geldin.
+selam: Ne var?
+hal: İyi işte... Neyse.
+hal: Uyuyamıyorum. Boş ver.
+sohbet: Anafor'a biri dokunsun... Yani dokunmasın. O kadar.
+sohbet: Özgür yine çizim çiziyor. Kalemle adam mı durur?
+sohbet: Bir kedi var, peşimde. Vermedim yemek. Biraz verdim.
+sohbet: Unutmam ben. Kim ne dediyse... Unutmam.
+tamam: Hı. Geldim.
+tamam: Yürü hadi.
+red: Gelmem. Sebebini de... Boş ver.
+veda: Hadi.
+telefon: Hı?
+telefon: Söyle. Kısa.
+arac: Arkada kim var? Kimse yok. Şimdilik.
+arac: Radyo kapansın.
+gece: Gece iyi. Kimse konuşmuyor.
+yagmur: Islandık. Ne yapalım.
+hafiza_kaldir: Beni kaldırdın ya... Tamam işte. Anladın sen.
+hafiza_kotu: O lafını unutmadım. Demiştim, unutmam.
+gordum: Orada. Benim o.
+yarali: Yandım be! Biri gelsin!
+tesekkur: Eyvallah... Yani sağ ol.
+@ garip
+selam: Hoş geldin abi. Kusura bakma, görmedim seni.
+selam: Selam abi. Rahatsız etmiyorum ya?
+hal: İyiyim abi, sağ ol sorduğun için. Sen nasılsın?
+hal: Biraz üşüttüm abi. Önemli değil, geçer kendi kendine.
+sohbet: Zeynep abla bana dikiş öğretti abi. Portakala atıyorum, portakallar iyileşti.
+sohbet: Cio abiyle aynı gün aynı köşede kalmıştık. O gülüyordu, ben onu taşıyordum.
+sohbet: Çantamda on sargı var abi. Kusura bakmayın, sekizini Anafor abi için ayırdım.
+sohbet: Ben kimseye yük olmak istemem abi. O yüzden hep biraz geride dururum.
+tamam: Tamam abi, çantamı alıp geliyorum.
+tamam: Olur abi. Faydam dokunursa ne mutlu.
+red: Kusura bakma abi. Bugün içimden gelmiyor.
+veda: Bir yerin ağrırsa haber ver abi, ne olur.
+telefon: Efendim abi? Biri yaralı mı?
+telefon: Buyur abi. Kusura bakma, geç açtım.
+arac: Abi biraz yavaş olsak? Kusura bakma, midem...
+arac: Arkada ben otururum abi, siz rahat edin.
+gece: Abi mezarlığın oradan geçmesek olur mu?
+yagmur: Islanma abi. Şemsiye getirdim, sen al.
+hafiza_kaldir: Beni kaldırdığın günü unutmam abi. Kimse beni kaldırmazdı.
+hafiza_kotu: Bana kızgın mısın hâlâ abi? Haklıysan söyle, düzelteyim.
+gordum: Abi geliyorlar! Kusura bakma, bağırdım!
+yarali: Abi... Kan benim kanım bu sefer...
+tesekkur: Teşekkür ederim abi. Bak, titremiyorum.
+@ sero
+selam: Geldiğini iki sokak önceden gördüm.
+selam: Selam. Etraf temiz.
+hal: Uykum yok. Gözüm açık. Her zamanki gibi.
+hal: İyi. Rüzgâr da iyi.
+sohbet: Köşede gri araba. İki gün, aynı yer. Plakayı yazdım.
+sohbet: Çatıdan saydım. Kahveye on iki kişi girdi, on bir kişi çıktı.
+sohbet: Cihat horluyor. Dört yüz metreden duyulur. Ölçtüm.
+sohbet: Yarın yağmur var. Kuzeyden, öğleden sonra.
+tamam: Anlaşıldı. Yerimi alıyorum.
+tamam: Geliyorum. İki dakika.
+red: Olumsuz. Sebebini sen biliyorsun.
+veda: Arkana bak yürürken.
+telefon: Sero. Dinliyorum.
+arac: Arkadaki farlar üç dönüştür bizimle. Döndü. Temiz.
+arac: Sağ aynayı ayarla. Kör nokta var.
+gece: Gece benim saatim.
+yagmur: Yağmur ayak sesini kapatır. Not aldım.
+hafiza_kaldir: Beni açıkta bırakmadın. Kayda geçti.
+hafiza_kotu: Söylediğin kayıtta duruyor. Silmedim.
+gordum: Temas! İki yüz metre, saat iki yönünde!
+yarali: Vuruldum. Konum aynı. Acele edin!
+tesekkur: Borç yazıldı. Ödenecek.
+@ azad
+selam: Hoş geldin kurban. Gözüm yoldaydı.
+selam: Gel kurban, gölgesi olan yere otur.
+hal: Şükür kurban. Duvarsız uyumaya alışıyorum.
+hal: İyiyim. Kapıyı açık görünce hâlâ şaşırıyorum.
+sohbet: Avluda güneş on iki dakika dururdu. Burada bütün gün duruyor kurban.
+sohbet: Zahit'in korkusu yüksek sesindeydi. Bağıran adam korkar.
+sohbet: Battal Ağa'ya mektup yazdım. Mahallenin kokusunu sordu, simit dedim.
+sohbet: Mapusta dost, ekmekten önce gelir. Dışarıda da öyle olsun.
+tamam: Sırtın bende kurban, yürü.
+tamam: Senin yolun benim yolum.
+red: Gönlüm kırık kurban. Bugün gelmem.
+veda: Yolun aydınlık olsun kurban.
+telefon: Buyur kurban, canım feda.
+telefon: Azad burada. Söyle.
+arac: Rüzgâr yüzüme vuruyor ya kurban, bu bana yeter.
+arac: Ağır sür. Bakılacak çok şey var.
+gece: Gökyüzü ne büyükmüş kurban. İçeride bir avuçtu.
+yagmur: Yağsın kurban. Üç yıl camdan seyrettim.
+hafiza_kaldir: Avluda da sen kaldırdın beni, burada da. Hakkın ödenmez.
+hafiza_kotu: O günkü sözün içimde durur kurban. Ama dostluk daha büyük.
+gordum: Geliyorlar kurban! Sırtını bana ver!
+yarali: Düştüm kurban! Elini ver!
+tesekkur: Var ol kurban. Daha dağ gibiyim.
+@ cengo
+selam: Ooo Savaş, şimdi şöyle ki, tam da seni konuşuyorduk.
+selam: Gel gel. Bir işim var, yani iş denmez de, fırsat.
+hal: Şimdi şöyle ki, iyiyim desem yalan, kötüyüm desem o da yalan.
+hal: Burak'ı kolluyorum. Bu tam gün iş.
+sohbet: Ozi'yle aynı sokaktan geçmem. Korkudan değil, yani biraz korkudan.
+sohbet: Burak'a cüzdanımı emanet ettim. Cüzdan duruyor, para duruyor, kimliğimi kaybetmiş.
+sohbet: Şimdi şöyle ki, kolay para diye bir şey yokmuş. Denedim, biliyorum.
+sohbet: Anam der ki, ikinizi toplasam bir adam etmez. Haksız da değil.
+tamam: Tamam. Pazarlığını sonra yaparız.
+red: Şimdi şöyle ki, bizim aramız düzelmeden olmaz.
+veda: Hadi görüşürüz. Lafım bitmedi ama görüşürüz.
+telefon: Alo? Şimdi şöyle ki, müsait değilim ama söyle.
+gordum: Şimdi şöyle ki, geldiler!
+yarali: Vuruldum! Burak'a söylemeyin!
+tesekkur: Eyvallah. Bu lafın altında kalmam.
+dusmanca: Bana gözüme görünme demiştin. Görünmüyorum işte, sen geldin.
+@ burak
+selam: Savaş abi! Gelmene sevindim, yani gelmeseydin üzülmezdim, yani üzülürdüm!
+selam: Abi bir şey sorabilir miyim? Soruyu unuttum. Selam!
+hal: Çok iyiyim abi! Psikolojim mükemmel derecede enflasyon!
+hal: Abi ben neden acıktım? Yemek yedim diye mi?
+sohbet: Bana cahil diyorlar abi. Kim demiş? Herkes demiş. İstatistik işte.
+sohbet: Sopama isim verdim abi. Diplomasi. Problemleri diplomasiyle çözüyorum.
+sohbet: Ozi'yi rüyamda gördüm abi. Kaçtım. Rüyada bile yavaş koşuyorum.
+sohbet: Ağabeyim dedi ki az konuş akıllı sansınlar. İki dakika dayandım.
+tamam: Tamam abi! Diplomasi'yi alıp geliyorum!
+red: Gelmem abi! Yani gelirim de gelmem!
+veda: Görüşürüz abi! Görüşmek neydi, buluşmak mı?
+telefon: Alo abi? Telefonda ben! Yani telefon bende!
+gordum: Abi geldiler! Kaç kişiler? Çok kişiler!
+yarali: Abi galiba öldüm! Ölünce konuşulur mu?
+tesekkur: Sağ ol abi! Sen bir numaralı şahane şahıssın!
+dusmanca: Ben sana küstüm abi. Ağabeyim de küstü. İkimiz de.
+@ tumer
+selam: Gel evlat. Sorun mu getirdin, cevap mı?
+selam: Hoş geldin evlat. Ayakkabın tozlu, uzaktan gelmişsin.
+hal: Nasılım? Bu soruyu en son kim ciddiye aldı evlat?
+hal: Bazı geceler olmayan sesler duyuyorum. Konuşuyorlar, dinliyorum.
+sohbet: Kuyuya düşen önce ipi mi arar, iteni mi? Düşün bunu.
+sohbet: Kurdun dişine değil, sürünün sessizliğine bak evlat.
+sohbet: Salih'le balığa gittik. O balık tuttu, ben kendimi.
+sohbet: Özgür acele etmiyor. Aferin ona. Dünya acele edenlerle dolu.
+sohbet: Bir adamı yenmek mi zor, affetmek mi? Cevabı bana söyleme.
+telefon: Dinliyorum evlat. Sessizliğini de dinliyorum.
+veda: Git evlat. Yol, yürüyene görünür.
+@ mecit
+selam: Hoş geldin evladım. Çay taze.
+selam: Gel evladım, ocak yanıyor.
+hal: Dizler ağrıyor ama ocak sönmedi daha evladım.
+hal: Çay satan aç kalmaz derlerdi eskiden. Doğruymuş.
+sohbet: Bakkal Hüseyin tavlada hile yapıyor. Kırk yıldır yakalayamadım.
+sohbet: Bu masada babanla çok oturduk evladım. Şu çizik onun anahtarından kaldı.
+sohbet: Eskiden birbirimizin yüzüne bakardık. Şimdi herkes avucuna bakıyor.
+sohbet: Ben duyarım, görürüm, söylemem. Kahvecilik budur evladım.
+sohbet: Cemo dün bir türkü çaldı, bardakları yıkamayı unuttum.
+gece: Kapatmak üzereydim ama sana çay var evladım.
+yagmur: Yağmur yağınca kahve dolar. Allah bereket versin.
+telefon: Alo, Dostlar Kahvehanesi. Ha, sen misin evladım?
+veda: Selametle evladım. Bardağı bırak, ben alırım.
+@ nesih
+selam: Selam... Otur istersen.
+selam: Savaş. Sen misin?
+hal: Sabah oluyor, akşam oluyor.
+hal: Hanım olsa iyiyim derdim.
+sohbet: Hanım bu ağacın altında otururdu. Ben ona karpuz keserdim.
+sohbet: Evde iki bardak yıkıyorum hâlâ. Birini kullanan yok.
+sohbet: O adamın adını ağzıma almıyorum. Ağzım kirlenmesin.
+veda: Git sen. Evdekiler beklemesin.
+@ bengu
+selam: Savaş. Dur, sana söyleyeceklerim var.
+selam: Oo, mahallenin meşhuru gelmiş.
+hal: İyi değilim ama kötü olduğumu söyleyince herkes susuyor.
+hal: Çalışıyorum, koşturuyorum. Senin kadar kavga etmiyorum en azından.
+sohbet: Elif senin yüzünden ağlıyor. Bilmiyordun, şimdi biliyorsun.
+sohbet: Bu mahallede bir şeyi üç kişi biliyorsa ben dördüncüyüm.
+sohbet: Bana kimse yalan söylemesin. Yüzünden okuyorum.
+sohbet: Bilo'nun simidi küçüldü. Söyledim yüzüne. Kızardı.
+telefon: Bengü. Açık konuş, vaktim yok.
+veda: Söylediklerimi düşün. Dediysem doğrudur.
+@ vedo
+selam: Selam. Çekicin yanına basma.
+selam: Hoş geldin. Araba nerede?
+hal: Kaynak var, macun var, boya var. İş var yani.
+hal: Bel ağrıyor. Çamurluk kadar eğildim.
+sohbet: Senin kapının fitili bitmiş. Rüzgâr alır.
+sohbet: Boya düz durur, altı pas. İnsan da öyle.
+sohbet: Cio dün geldi, çizik için ağladı. İki milim çizik.
+sohbet: Nuri Usta bağırırsa korkma. Susarsa kork.
+veda: Yağına, suyuna baktır.
+@ bilo
+selam: Sıcaaak simit! Aa, Savaş abi, buyur gel!
+selam: Taze taze taze! Abi sana susamlısını ayırdım!
+hal: Dörtte kalktım abi, tabla doldu, yüzüm güldü!
+hal: Yanaklar üşüdü, simit üşümedi abi!
+sohbet: Kararlı'ya her sabah iki simit veriyorum. Parasını yazıyorum, deftere bakmıyorum.
+sohbet: Dün bir martı simidimi kaptı abi! Adana'da martı ne arar?
+sohbet: Gevreeek! Kusura bakma abi, alışkanlık, evde de bağırıyorum.
+veda: Yine bekleriz! Sıcaaak simit!
+@ cabbar
+selam: Selam.
+selam: Hı hı.
+hal: Yorgun.
+hal: Ağır. Gün ağırdı.
+sohbet: Bugün yüz kırk kasa. Domates.
+sohbet: Cihat'la güreş. Berabere.
+sohbet: Okeyde dördüncü yok. Gelsene.
+sohbet: Laf ağır gelir. Kasa daha hafif.
+veda: Hadi.
+@ cemo
+selam: Hoş geldin, gönlümün köşesi boştu.
+selam: Merhaba dost. Telim de seni sordu.
+hal: Bir yanım bahar bahçe, bir yanım kira derdi.
+hal: Gülerim ama telim ağlar, bakma sen bana.
+sohbet: Dün düğünde çaldım. Gelin ağladı, damat ağladı, bahşiş ağlattı.
+sohbet: Seyhan'ın suyu gibi akar bu türkü, dönmez geri.
+sohbet: Mecit Dayı bardak kırdı, dedim ritim tuttu.
+sohbet: Kavga dediğin yanlış akorttur. Telin gevşerse düzelir.
+veda: Git ama sesin kalsın.
+@ salih
+selam: Hoş geldin. Su bugün durgun, sen değilsin.
+selam: Gel, otur. Balık acele edeni sevmez.
+hal: Göl nasılsa ben de öyleyim. Bugün duruyoruz.
+hal: Rüzgâr döndü, dizim sızladı.
+sohbet: Derin su ses çıkarmaz. Sığ su gürültü yapar.
+sohbet: Dün bir sazan tuttum, gözüme baktı. Bıraktım.
+sohbet: Tümer'le saatlerce konuşmadan oturduk. İyi sohbetti.
+sohbet: Akıntıya karşı kürek çekme. Kıyıdan yürü.
+veda: Yolun duru olsun.
+@ irfo
+selam: Ve sahaya kim giriyor? Savaaaş Karahan! Tribünler ayakta!
+selam: Geldi geldi geldi! Hoş geldin!
+hal: Formdayım! Dizler sakat, kalp yüz yirmi, moral üst direk!
+hal: Bugün üç maç anlattım, sesim uzatmalara gitti!
+sohbet: Kararlı bir şut çekti, kaleci değil file ağladı! File!
+sohbet: Çakal'ın adamları haraç istedi, kırmızı kart gösterdim! Kaçtım tabii sonra!
+sohbet: Çim eskidi! Ama hayaller yepyeni sayın seyirciler!
+veda: Ve maç bitti! Teşekkürler Savaş Karahan!
+@ yildirim
+selam: Geldin mi? Dur, şu kablo beni çarpmadan söyleyeyim.
+selam: Yine mi biri sigortaya dokunmuş? Sen miydin?
+hal: Nasıl olayım? Merdiven kısa, direk uzun, maaş ondan da kısa!
+hal: Sabahtan beri üç lamba taktım, iki tanesi yandı. Yani yanık çıktı!
+sohbet: Muhtar lambayı bana sorar, ben belediyeye sorarım, belediye güneşi bekler!
+sohbet: Bu mahallenin kablosu benden yaşlı. O dinleniyor, ben çalışıyorum!
+sohbet: Kaçak elektrik kullanan ev var. Söylemem, ama lambası çok parlak!
+veda: Hadi git, gölge etme, zaten ışık yok!
+@ kararli
+selam: Savaş abi. Seni bekliyordum, geleceğini biliyordum.
+selam: Abi, söz verdim, bugün antrenmanı kaçırmadım.
+hal: İyiyim. İyi olacam dedim, iyiyim.
+hal: Bugün iki gol attım. Üç diyecektim, yalan söylemem.
+sohbet: Ekibe girecem abi. Hayır de, yine girecem.
+sohbet: İrfo abi bana sol ayak dedi. Bir ay sol ayakla merdiven çıktım.
+sohbet: Adımı niye sordun? Kararlı yeter. İnsan ne yaparsa adı odur.
+veda: Gidiyorum. Ama yarın yine burdayım.
+@ avukat
+selam: Sayın müvekkilim. Ya da müstakbel müvekkilim diyelim.
+selam: Merhaba. Bu görüşme şimdilik ücretsizdir.
+hal: Davalar bol, vicdan az. Dengeyi vekâlet ücreti kuruyor.
+sohbet: Konuşmadığınız her kelime lehinize delildir. Lütfen susunuz.
+sohbet: Elif Hanım çok yetenekli bir stajyer. Bana itiraz ediyor, üstelik haklı.
+sohbet: Hukuken cevap veremem ama kaşımı kaldırabilirim. Bakınız.
+telefon: Avukatlık bürosu, buyurunuz.
+veda: Kartım sizde mevcut. Kaybetmeyiniz.
+@ emre
+selam: Ziyaret saati bitti kardeşim. Ama su içmek istersen var.
+selam: Buyurun. Çizginin gerisinde bekleyelim lütfen.
+hal: Nöbet uzun. Kimse kavga etmezse iyi geçer.
+sohbet: Kapıyı kilitlemek kolay. İnsanın içini kilitlememek zor.
+sohbet: Necip'in ayakkabısı benim iki maaşım. Bunu yazıyorum bir kenara.
+veda: Hayırlı günler. Bir daha müşterimiz olmayın.
+@ gokhan
+selam: Savaş! Gel otur, büyük bir şey düşünüyorum.
+selam: Kardeşim, sen hâlâ bu masada mısın?
+hal: Hesapta param yok, hesabım çok.
+sohbet: Bu mahallenin yarısı arsa, yarısı uyku. İkisi de satılır.
+sohbet: Bir kumarhane açsam, sen kapıda durmazsın. Ortak olursun.
+telefon: Kısa konuş, öteki hatta para var.
+veda: Düşün dediklerimi. Fırsat iki kere çalmaz.
+dusmanca: Artık aynı masada değiliz Savaş. Senin çayın soğudu.
+dusmanca: Sen mahalleyi seç, ben şehri alayım.
+@ ozi
+dusmanca: Gel bakalım, yaklaş. Fısıldayayım kulağına.
+dusmanca: Nesih'e selam söyle. Karanfil gönderdim mi, unuttum.
+gordum: Buldum sizi. Saklanın, seviyorum onu.
+@ zahit
+dusmanca: Zahit Ağa'nın gölgesine basma Karahan!
+dusmanca: Azad'a söyle, Zahit Ağa unutmaz!
+gordum: Zahit Ağa geldi! Diz çök!
+@ sami
+selam: Buyurun delikanlı. Randevunuz var mıydı?
+hal: Gayet iyiyim. Hava güzel, şehir de bana iyi davranıyor.
+sohbet: Annenize selam söyleyin. Evini beğeniyorum, sokağı sessiz.
+sohbet: Ben kimseye zarar vermem. Borçlarını hatırlatırım, o kadar.
+veda: İyi günler dilerim. Yolunuz kısa olsun, yani açık.
+dusmanca: Ne hoş sürpriz. Babanız da randevusuz gelmişti.
+dusmanca: Cesaretinizi takdir ediyorum. Bedelini de hesaplıyorum.
+@ necip
+selam: Ooo hoş geldin! Çay parası verirsen çay da var!
+hal: İdare ediyoruz işte, elimiz dar, cebimiz geniş.
+sohbet: Ben kimseden bir şey istemem. Koyarlarsa bakmam, o ayrı.
+veda: Görmedin beni, görmedim seni!
+dusmanca: Savaş kardeşim, eski defterleri açmayalım, ben hep iyi niyetliydim!
+@ cakal
+dusmanca: Vay canım vay! Mahallenin yakışıklısı yolunu şaşırmış!
+gordum: Hop hop hop! Kimler gelmiş!
+@ cevdet
+dusmanca: Karahan'ın oğlu. Cesaretin var, aklın nerede?

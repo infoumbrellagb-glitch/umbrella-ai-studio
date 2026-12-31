@@ -82,3 +82,9 @@ func _hiz()->void: # işlem süresi ölçümü (çizim yok)
 		await kare(60)
 		print("HIZ kare=%.2f ms  process=%.2f physics=%.2f nav=%.2f"%[(Time.get_ticks_usec()-t0)/60000.0,Performance.get_monitor(Performance.TIME_PROCESS)*1000,Performance.get_monitor(Performance.TIME_PHYSICS_PROCESS)*1000,Performance.get_monitor(Performance.TIME_NAVIGATION_PROCESS)*1000])
 	for t in ["_nufus","karakter","arac"]: print(t,get_nodes_in_group(t).size())
+func _film()->void: # -- film <klasör> <sahne>
+	var D=root.get_node("Durum"); D.sifirla(); D.serbest=true
+	change_scene_to_file("res://sahneler/oyun.tscn")
+	await kare(12)
+	sn=load("res://test/film.gd").new(); sn.d=self; root.add_child(sn)
+	await sn.film(OS.get_cmdline_user_args()[2])

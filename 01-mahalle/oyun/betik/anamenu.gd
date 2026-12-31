@@ -26,14 +26,14 @@ func _ready()->void:
 	add_child(kam)
 	kam.current=true
 	var o=dunya.J.oturma.filter(func(q): return q[4]=="kahve_dis")
-	var M:=["dursun","huseyin","sivil2","tayfun","kerem","sivil1","haydar","sivil3"]
+	var M:=["mecit","huseyin","sivil2","cio","anafor","sivil1","cihat","sivil3"]
 	for i in mini(M.size(),o.size()):
 		var k:=_kisi(M[i],Vector3(o[i][0],o[i][1],o[i][2]),o[i][3])
 		k.position.y=o[i][1]-.47*k.olcek
 		k.sabit=["otur_konus","otur","otur_konus2"][i%3]
 		k.oynat(k.sabit,0)
 		if i%2==0: k.eline_al("cay")
-	for q in [["baran",Vector3(-4.6,0,-13.2),1.3,"sigara"],["poyraz",Vector3(-3.4,0,-12.8),-1.6,"konus1"]]: 
+	for q in [["savas",Vector3(-4.6,0,-13.2),1.3,"sigara"],["ozgur",Vector3(-3.4,0,-12.8),-1.6,"konus1"]]: 
 		var k:=_kisi(q[0],q[1],q[2])
 		k.sabit=q[3]
 		k.oynat(q[3],0)

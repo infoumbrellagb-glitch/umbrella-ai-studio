@@ -3,7 +3,7 @@ Biçim:
 @ id | Ad | sezon=1 | odul=300 | veren=huseyin | kilit=3
 adim argüman | anahtar=değer ...
   kisi(duygu): söz
-  ? Seçenek => Baran'ın sözü {sadakat kerem 5; karar k iyi}
+  ? Seçenek => Savaş'ın sözü {sadakat kerem 5; karar k iyi}
   > kisi(duygu): seçenek sonrası söz
 """
 import re,json,glob,os,sys
@@ -11,7 +11,7 @@ K=os.path.dirname(os.path.abspath(__file__)); V=K+'/../oyun/varliklar/veri/'
 SZ={1:'Mahalle',2:'Karanlık Sokaklar',3:'Dört Duvar',4:'Düşman İçimizde',5:'Bedel',6:'Son Mahalle'}
 kisi=json.load(open(V+'karakterler.json')); nok=json.load(open(K+'/../oyun/varliklar/dunya/dunya.json'))['noktalar']; oy=json.load(open(K+'/../oyun/varliklar/dunya/dunya.json'))['oturma']
 rep={}; G={}; ana=[]; yan=[]; hata=[]; DUY={'','mutlu','uzgun','kizgin','korkmus','yorgun','heyecan','supheli'}
-ADIM={'konus','ara','git','bin','dusman','dovus','topla','bekle','koru','saat','hava','ekip','dagit','kac','takip','para','silah','esya','mesaj','arac','isinla','bildir'}
+ADIM={'konus','ara','git','bin','dusman','dovus','topla','bekle','koru','saat','hava','ekip','dagit','kac','takip','para','silah','esya','mesaj','arac','isinla','bildir','iliski','mapus','katil'}
 def soz(k,m,d,onek):
     if k not in kisi: hata.append(f'{onek}: kişi yok {k}')
     if d not in DUY: hata.append(f'{onek}: duygu {d}')
@@ -23,7 +23,9 @@ def etki(s,o):
     for q in s.split(';'):
         p=q.split()
         if not p: continue
-        if p[0] not in('sadakat','itibar','karar','para','silah','esya','ekip'): hata.append(f'{o}: etki {q}')
+        if p[0] not in('sadakat','itibar','karar','para','silah','esya','ekip','iliski'): hata.append(f'{o}: etki {q}')
+        if p[0] in('iliski','sadakat','ekip'):
+            for z in(p[1:3] if p[0]=='iliski' else p[1:2]): z in kisi or hata.append(f'{o}: etki kişi {z}')
         r.append(p)
     return r
 def deger(v):
@@ -39,7 +41,7 @@ def satirlar(L,o):
         if m:
             if sec is None: sec=[]; out.append({'sec':sec})
             c={'m':m[1],'e':etki(m[3] or '',o),'s':[]}
-            if m[2]: c['r']=soz('baran',m[2],'',o)
+            if m[2]: c['r']=soz('savas',m[2],'',o)
             sec.append(c); continue
         if not l.startswith('>'): sec=None
         m=re.match(r'^(>)?\s*(\w+)(?:\((\w+)\))?: (.+)$',l)
@@ -73,11 +75,14 @@ def oku(yol):
             else: ar.append(x)
         t=q[0]
         if t in('konus','ekip','dagit'): a['kim']=ar[0].split(','); [hata.append(f"{g['id']}: kişi {k}") for k in a['kim'] if k not in kisi]
-        elif t in('ara','dovus','mesaj'): a['kim']=ar[0]
+        elif t in('ara','dovus','mesaj'): a['kim']=ar[0]; ar[0] in kisi or hata.append('kişi '+ar[0])
         elif t=='dusman': a['sayi']=int(ar[0])
         elif t in('bekle','koru'): a['sure']=int(ar[0])
         elif t in('saat','hava','para','silah','esya','kac'): a['v']=deger(ar[0]) if ar else 2
         elif t=='arac': a['tip']=ar[0]
+        elif t=='iliski': a['e']=[['iliski']+ar]; [hata.append(f"{g['id']}: kişi {z}") for z in ar[:2] if z not in kisi]
+        elif t=='mapus': a['v']=int(ar[0])
+        elif t=='katil': a['kim']=ar[0]
         for x in p[1:]:
             k,v=x.split('=',1)
             if k in('silah','tip') and t=='dusman': a[k]=[('' if z=='yok' else z) for z in v.split(',')]

@@ -12,7 +12,7 @@ func model_kur(m:String)->void:
 	if kutuphane==null: var a:=(load("res://varliklar/karakter/animasyon.glb") as PackedScene).instantiate(); kutuphane=(a.find_child("AnimationPlayer") as AnimationPlayer).get_animation_library(""); a.free()
 	var eski_silah:=silah_id; if model: silah_tak(""); model.queue_free(); kafa_m.clear()
 	model_ad=m; model=(load("res://varliklar/karakter/%s.glb"%m) as PackedScene).instantiate(); add_child(model); sk=model.find_child("Skeleton3D",true,false); ap=AnimationPlayer.new(); model.add_child(ap); ap.add_animation_library("",kutuphane); ap.playback_default_blend_time=.22
-	olcek=sk.get_bone_rest(sk.find_bone("Kalca")).origin.y/.975; sk.motion_scale=olcek; poz=Poz.new(); sk.add_child(poz); poz.kur(sk)
+	olcek=sk.get_bone_rest(sk.find_bone("Kalca")).origin.y/.975; sk.motion_scale=olcek; poz=Poz.new(); sk.add_child(poz); poz.kur(sk); var ky=Veri.kisi.get(kimlik,Veri.kisi.get(m,{})).get("yur"); if ky is Array: poz.yur=ky; yurume=ky[0]
 	for mi in model.find_children("*","MeshInstance3D",true,false):
 		mi.visibility_range_end=95; mi.lod_bias=.8; mi.layers=3
 		if mi.mesh.get_blend_shape_count()>0: kafa_m.append(mi)
@@ -35,7 +35,7 @@ func _ready()->void:
 	sesci=AudioStreamPlayer3D.new(); sesci.bus="Karakter"; sesci.unit_size=5.0; sesci.max_distance=40; sesci.position.y=1.6; sesci.finished.connect(_ses_bitti); add_child(sesci)
 func oynat(k:String,gecis:=.22,hz:=1.0)->void:
 	if ap==null: return
-	if klip!=k: klip=k; ap.play(k,gecis,hz)
+	if klip!=k: klip=k; ap.play(k,gecis,hz); poz.yg_h=1.0 if k.begins_with("yuru") else (.45 if k.begins_with("kos") else (.7 if k in["dur","dur_bak","konus1","konus2","konus3","tartis1","tartis2","telefon","sigara"] else 0.0))
 	else: ap.speed_scale=1.0; if ap.is_playing(): ap.play(k,-1,hz)
 func bir_kez(k:String,hz:=1.0,kes:=1.0)->float: var u:=kutuphane.get_animation(k).length/hz*kes; tek=u; klip=k; ap.play(k,.12,hz); ap.seek(0,false); return u
 func yon_ver(y:float,dt:float,h:=10.0)->void: yon=lerp_angle(yon,y,1-exp(-h*dt)); rotation.y=yon
@@ -57,7 +57,7 @@ func hareket_klip(v:Vector3,nisanli:bool)->void:
 	elif h<4.6: oynat("kos_hafif" if h<3.5 else "kos",.2,g*h/(3.1 if h<3.5 else 3.8)/olcek)
 	else: oynat("kos",.2,g*h/3.8/olcek)
 func _adim(dt:float,h:float)->void:
-	adim_t-=dt*h; if adim_t<0 and is_on_floor(): adim_t=.78 if h<2.5 else 1.35; Ses.adim(global_position,h,kimlik=="baran")
+	adim_t-=dt*h; if adim_t<0 and is_on_floor(): adim_t=.78 if h<2.5 else 1.35; Ses.adim(global_position,h,kimlik=="savas")
 # ------------------------------------------------------------------ yüz
 func konus(id:String,telefon:=false)->float:
 	var s:=Ses.replik(id); if s==null: konusma_bitti.emit.call_deferred(); return 0.0

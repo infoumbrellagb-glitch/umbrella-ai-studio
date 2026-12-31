@@ -1,967 +1,3356 @@
 {
- "baran": {
-  "ad": "Baran Karahan",
-  "lakap": "Baran",
-  "yas": 26,
-  "gorev": "Oyuncu karakteri",
-  "kisilik": "Sabırlı, az konuşur, lafının arkasında durur.",
-  "gecmis": "Babasını küçük yaşta kaybetti; iki yıl gurbette çalışıp mahalleye döndü. Annesi Meryem ile Hürriyet Mahallesi’nde oturur.",
-  "yetenek": [
-   "Liderlik",
-   "Nişancılık",
-   "Sürüş"
-  ],
-  "ses": [
-   "fettah",
-   0.94,
-   1.0
-  ],
-  "iliski": {
-   "tayfun": "Çocukluk arkadaşı",
-   "meryem": "Annesi",
-   "elif": "Kız kardeşi",
-   "cevdet": "Hasım"
-  },
-  "kiyafetler": [
-   "baran",
-   "baran_2",
-   "baran_3",
-   "baran_4"
-  ],
-  "kadin": false
- },
- "tayfun": {
-  "ad": "Tayfun Yıldırım",
-  "lakap": "Tayfun",
-  "yas": 27,
-  "gorev": "Ekibin şoförü",
-  "kisilik": "Neşeli, lafını esirgemez, arabaya canı gibi bakar.",
-  "gecmis": "Baran’la aynı sokakta büyüdü. Sanayide Nuri Usta’nın yanında yetişti, direksiyonda ondan iyisi yok.",
-  "yetenek": [
-   "Usta sürücü",
-   "Tamir"
-  ],
-  "ses": [
-   "fahrettin",
-   1.04,
-   1.06
-  ],
-  "iliski": {
-   "baran": "Kardeş gibi",
-   "nuri": "Ustası",
-   "kerem": "Takılır durur"
-  },
-  "kiyafetler": [
-   "tayfun",
-   "tayfun_2",
-   "tayfun_3"
-  ],
-  "kadin": false
- },
- "kerem": {
-  "ad": "Kerem Aslan",
-  "lakap": "Deli Kerem",
-  "yas": 24,
-  "gorev": "Ön saf",
-  "kisilik": "Çabuk parlar, çabuk söner; ekibi için gözünü kırpmaz.",
-  "gecmis": "Üç kardeşin en küçüğü. Okulu yarım bıraktı, boks salonunda büyüdü. Öfkesi başına çok iş açtı.",
-  "yetenek": [
-   "Yakın dövüş",
-   "Dayanıklılık"
-  ],
-  "ses": [
-   "fettah",
-   1.1,
-   1.1
-  ],
-  "iliski": {
-   "baran": "Abisi sayar",
-   "cakal": "Eski kavgalı",
-   "haydar": "Antrenman arkadaşı"
-  },
-  "kiyafetler": [
-   "kerem",
-   "kerem_2",
-   "kerem_3"
-  ],
-  "kadin": false
- },
- "haydar": {
-  "ad": "Haydar Demirci",
-  "lakap": "Haydar Abi",
-  "yas": 34,
-  "gorev": "Ekibin ağır abisi",
-  "kisilik": "Sakin, babacan; kızarsa duvar yıkar.",
-  "gecmis": "Hamallıktan gelme. İki çocuk babası. Mahallede kimin başı sıkışsa kapısını ona çalar.",
-  "yetenek": [
-   "Güç",
-   "Ağır silah",
-   "Kapı kırma"
-  ],
-  "ses": [
-   "fettah",
-   0.84,
-   0.94
-  ],
-  "iliski": {
-   "baran": "Koruyup kollar",
-   "dursun": "Kayınpederi"
-  },
-  "kiyafetler": [
-   "haydar",
-   "haydar_2"
-  ],
-  "kadin": false
- },
- "volkan": {
-  "ad": "Volkan Sarı",
-  "lakap": "Sessiz Volkan",
-  "yas": 30,
-  "gorev": "Keskin nişancı",
-  "kisilik": "Konuşmayı sevmez, konuşunca da doğruyu söyler.",
-  "gecmis": "Komando olarak askerliğini yaptı, döndüğünde nişanlısı gitmişti. O günden beri geceleri uyumaz.",
-  "yetenek": [
-   "Keskin nişancı",
-   "Sessiz hareket"
-  ],
-  "ses": [
-   "dfki",
-   0.92,
-   0.96
-  ],
-  "iliski": {
-   "baran": "Güvenir",
-   "poyraz": "Usta-çırak"
-  },
-  "kiyafetler": [
-   "volkan",
-   "volkan_2"
-  ],
-  "kadin": false
- },
- "poyraz": {
-  "ad": "Poyraz Ateş",
-  "lakap": "Çırak",
-  "yas": 19,
-  "gorev": "İlk yardımcı",
-  "kisilik": "Meraklı, saf, cesur olmaya çalışır.",
-  "gecmis": "Yetiştirme yurdunda büyüdü. Zeynep hemşireden ilk yardım öğrendi, ekibin en genci.",
-  "yetenek": [
-   "İlk yardım",
-   "Çeviklik"
-  ],
-  "ses": [
-   "fahrettin",
-   1.16,
-   1.1
-  ],
-  "iliski": {
-   "baran": "Örnek alır",
-   "zeynep": "Ablası sayar"
-  },
-  "kiyafetler": [
-   "poyraz",
-   "poyraz_2"
-  ],
-  "kadin": false
- },
- "dursun": {
-  "ad": "Dursun Kaya",
-  "lakap": "Dursun Dayı",
-  "yas": 64,
-  "gorev": "Kahveci",
-  "kisilik": "Nüktedan, herkesin sırrını bilir, kimseye söylemez.",
-  "gecmis": "Kırk yıldır Dostlar Kahvehanesi’ni işletir. Baran’ın babasının en yakın arkadaşıydı.",
-  "yetenek": [
-   "Mahalle bilgisi"
-  ],
-  "ses": [
-   "dfki",
-   0.86,
-   0.92
-  ],
-  "iliski": {
-   "baran": "Babasının emaneti"
-  },
-  "kiyafetler": [
-   "dursun"
-  ],
-  "kadin": false
- },
- "meryem": {
-  "ad": "Meryem Karahan",
-  "lakap": "Meryem Ana",
-  "yas": 56,
-  "gorev": "Baran’ın annesi",
-  "kisilik": "Dertli ama dik duran bir ana.",
-  "gecmis": "Eşini genç yaşta kaybetti, iki çocuğunu evlere temizliğe giderek büyüttü.",
-  "yetenek": [],
-  "ses": [
-   "kadin",
-   0.94,
-   0.94
-  ],
-  "iliski": {
-   "baran": "Oğlu",
-   "elif": "Kızı"
-  },
-  "kiyafetler": [
-   "meryem"
-  ],
-  "kadin": true
- },
- "elif": {
-  "ad": "Elif Karahan",
-  "lakap": "Elif",
-  "yas": 21,
-  "gorev": "Baran’ın kız kardeşi",
-  "kisilik": "Zeki, inatçı; ağabeyinin yolundan korkar.",
-  "gecmis": "Hukuk okuyor. Baran’ın bu hayattan çıkmasını istiyor.",
-  "yetenek": [
-   "Hukuk"
-  ],
-  "ses": [
-   "kadin",
-   1.08,
-   1.02
-  ],
-  "iliski": {
-   "baran": "Ağabeyi"
-  },
-  "kiyafetler": [
-   "elif"
-  ],
-  "kadin": true
- },
- "zeynep": {
-  "ad": "Zeynep Aksoy",
-  "lakap": "Zeynep Hemşire",
-  "yas": 28,
-  "gorev": "Hemşire",
-  "kisilik": "Merhametli, sözünü sakınmaz.",
-  "gecmis": "Devlet Hastanesi’nde acil hemşiresi. Baran’la yarım kalmış bir hikâyesi var.",
-  "yetenek": [
-   "Tedavi"
-  ],
-  "ses": [
-   "kadin",
-   1.0,
-   1.0
-  ],
-  "iliski": {
-   "baran": "Yarım kalan sevda",
-   "poyraz": "Kardeşi gibi"
-  },
-  "kiyafetler": [
-   "zeynep"
-  ],
-  "kadin": true
- },
- "riza": {
-  "ad": "Rıza Tekin",
-  "lakap": "Komiser Rıza",
-  "yas": 48,
-  "gorev": "Komiser",
-  "kisilik": "Yorgun, dürüst, tecrübeli.",
-  "gecmis": "Yirmi beş yıllık polis. Baran’ın babasının dosyasını hâlâ kapatmadı.",
-  "yetenek": [
-   "Soruşturma"
-  ],
-  "ses": [
-   "dfki",
-   0.95,
-   1.0
-  ],
-  "iliski": {
-   "baran": "Göz hapsinde tutar"
-  },
-  "kiyafetler": [
-   "riza"
-  ],
-  "kadin": false
- },
- "okan": {
-  "ad": "Okan Er",
-  "lakap": "Polis Okan",
-  "yas": 29,
-  "gorev": "Devriye polisi",
-  "kisilik": "Kuralcı, hevesli.",
-  "gecmis": "Tayini yeni çıktı; mahalleyi tanımaya çalışıyor.",
-  "yetenek": [
-   "Silah"
-  ],
-  "ses": [
-   "fettah",
-   1.02,
-   1.04
-  ],
-  "iliski": {},
-  "kiyafetler": [
-   "okan"
-  ],
-  "kadin": false
- },
- "polis2": {
-  "ad": "Murat Sezer",
-  "lakap": "Polis Murat",
-  "yas": 35,
-  "gorev": "Devriye polisi",
-  "kisilik": "Soğukkanlı.",
-  "gecmis": "On yıllık ekip arabası şoförü.",
-  "yetenek": [
-   "Sürüş"
-  ],
-  "ses": [
-   "fahrettin",
-   0.92,
-   1.0
-  ],
-  "iliski": {},
-  "kiyafetler": [
-   "polis2"
-  ],
-  "kadin": false
- },
- "memo": {
-  "ad": "Mehmet Usta",
-  "lakap": "Memo Usta",
-  "yas": 52,
-  "gorev": "Kebapçı",
-  "kisilik": "Gür sesli, cömert.",
-  "gecmis": "Ocağın başında otuz yıl. Veresiye defterini hiç açmadı.",
-  "yetenek": [
-   "Yemek"
-  ],
-  "ses": [
-   "fettah",
-   0.88,
-   1.02
-  ],
-  "iliski": {
-   "baran": "Severek besler"
-  },
-  "kiyafetler": [
-   "memo"
-  ],
-  "kadin": false
- },
- "selo": {
-  "ad": "Selahattin Berber",
-  "lakap": "Berber Selo",
-  "yas": 38,
-  "gorev": "Berber",
-  "kisilik": "Durmadan konuşur, dedikodunun merkezidir.",
-  "gecmis": "Dükkânı dedesinden kaldı.",
-  "yetenek": [
-   "Dedikodu"
-  ],
-  "ses": [
-   "fahrettin",
-   1.1,
-   1.14
-  ],
-  "iliski": {
-   "dursun": "Komşu"
-  },
-  "kiyafetler": [
-   "selo"
-  ],
-  "kadin": false
- },
- "huseyin": {
-  "ad": "Hüseyin Çelik",
-  "lakap": "Bakkal Hüseyin",
-  "yas": 58,
-  "gorev": "Bakkal",
-  "kisilik": "Titiz, hesabını bilir, gönlü geniş.",
-  "gecmis": "Mahallenin ilk bakkalı.",
-  "yetenek": [
-   "Erzak"
-  ],
-  "ses": [
-   "dfki",
-   0.98,
-   1.06
-  ],
-  "iliski": {
-   "dursun": "Tavla rakibi"
-  },
-  "kiyafetler": [
-   "huseyin"
-  ],
-  "kadin": false
- },
- "nuri": {
-  "ad": "Nuri Öztürk",
-  "lakap": "Nuri Usta",
-  "yas": 55,
-  "gorev": "Oto tamircisi",
-  "kisilik": "Aksi ama altın kalpli.",
-  "gecmis": "Tayfun’un ustası. Sesinden motorun derdini anlar.",
-  "yetenek": [
-   "Tamir",
-   "Modifiye"
-  ],
-  "ses": [
-   "fettah",
-   0.86,
-   0.98
-  ],
-  "iliski": {
-   "tayfun": "Çırağı"
-  },
-  "kiyafetler": [
-   "nuri"
-  ],
-  "kadin": false
- },
- "suat": {
-  "ad": "Suat Erdem",
-  "lakap": "Avukat Suat",
-  "yas": 44,
-  "gorev": "Avukat",
-  "kisilik": "Kurnaz, şık, hazırcevap.",
-  "gecmis": "Mahallenin çocuklarını savunur; bedelini de alır.",
-  "yetenek": [
-   "Hukuk"
-  ],
-  "ses": [
-   "dfki",
-   1.02,
-   1.06
-  ],
-  "iliski": {
-   "elif": "Stajyeri"
-  },
-  "kiyafetler": [
-   "suat"
-  ],
-  "kadin": false
- },
- "halil": {
-  "ad": "Halil Güneş",
-  "lakap": "Gardiyan Halil",
-  "yas": 46,
-  "gorev": "Gardiyan",
-  "kisilik": "Sert görünür, vicdanı ağır basar.",
-  "gecmis": "E Tipi’nde yirmi yıldır çalışır.",
-  "yetenek": [],
-  "ses": [
-   "fettah",
-   0.9,
-   0.96
-  ],
-  "iliski": {},
-  "kiyafetler": [
-   "halil"
-  ],
-  "kadin": false
- },
- "cevdet": {
-  "ad": "Cevdet Kurtoğlu",
-  "lakap": "Kurt Cevdet",
-  "yas": 45,
-  "gorev": "Barbaros Mahallesi’nin reisi",
-  "kisilik": "Soğuk, hesapçı, kibirli.",
-  "gecmis": "Yirmi yıl önce Baran’ın babasıyla ortaktı. Ortaklık kanla bitti.",
-  "yetenek": [
-   "Nüfuz"
-  ],
-  "ses": [
-   "dfki",
-   0.86,
-   0.9
-  ],
-  "iliski": {
-   "baran": "Hasım",
-   "cakal": "Sağ kolu"
-  },
-  "kiyafetler": [
-   "cevdet"
-  ],
-  "kadin": false
- },
- "cakal": {
-  "ad": "Rıfat Boz",
-  "lakap": "Çakal Rıfat",
-  "yas": 33,
-  "gorev": "Cevdet’in sağ kolu",
-  "kisilik": "Alaycı, kalleş.",
-  "gecmis": "Karataş Yolu Mahallesi’nde çete topladı.",
-  "yetenek": [
-   "Pusu"
-  ],
-  "ses": [
-   "fahrettin",
-   0.98,
-   1.12
-  ],
-  "iliski": {
-   "cevdet": "Patronu",
-   "kerem": "Kan davalısı"
-  },
-  "kiyafetler": [
-   "cakal"
-  ],
-  "kadin": false
- },
- "sansar": {
-  "ad": "Sinan Kara",
-  "lakap": "Sansar",
-  "yas": 28,
-  "gorev": "Tetikçi",
-  "kisilik": "Sessiz, tekinsiz.",
-  "gecmis": "Geçmişi kimse tarafından bilinmez.",
-  "yetenek": [
-   "Takip"
-  ],
-  "ses": [
-   "dfki",
-   1.06,
-   0.94
-  ],
-  "iliski": {
-   "cevdet": "Tetikçisi"
-  },
-  "kiyafetler": [
-   "sansar"
-  ],
-  "kadin": false
- },
- "metin": {
-  "ad": "Metin Tilki",
-  "lakap": "Tilki Metin",
-  "yas": 40,
-  "gorev": "Kaçakçı",
-  "kisilik": "Tatlı dilli, güvenilmez.",
-  "gecmis": "Kıyıdan mal indirir; kime satacağı parasına bağlı.",
-  "yetenek": [
-   "Silah temini"
-  ],
-  "ses": [
-   "fahrettin",
-   0.9,
-   1.02
-  ],
-  "iliski": {},
-  "kiyafetler": [
-   "metin"
-  ],
-  "kadin": false
- },
- "dozer": {
-  "ad": "Kadir Dağ",
-  "lakap": "Dozer",
-  "yas": 37,
-  "gorev": "Cevdet’in koruması",
-  "kisilik": "Kaba kuvvet.",
-  "gecmis": "Eski güreşçi.",
-  "yetenek": [
-   "Güç"
-  ],
-  "ses": [
-   "fettah",
-   0.78,
-   0.92
-  ],
-  "iliski": {
-   "cevdet": "Koruması"
-  },
-  "kiyafetler": [
-   "dozer"
-  ],
-  "kadin": false
- },
- "nizam": {
-  "ad": "Nizam Soylu",
-  "lakap": "Nizam Bey",
-  "yas": 61,
-  "gorev": "İş insanı, perde arkasındaki isim",
-  "kisilik": "Kibar, acımasız.",
-  "gecmis": "Şehrin yarısı onun; diğer yarısı da borçlu.",
-  "yetenek": [
-   "Para"
-  ],
-  "ses": [
-   "dfki",
-   0.9,
-   0.98
-  ],
-  "iliski": {
-   "cevdet": "Kuklası"
-  },
-  "kiyafetler": [
-   "nizam"
-  ],
-  "kadin": false
- },
- "ercan": {
-  "ad": "Ercan Polat",
-  "lakap": "Ercan",
-  "yas": 28,
-  "gorev": "Eski dost",
-  "kisilik": "Güler yüzlü, gözü yükseklerde.",
-  "gecmis": "Ekibin eski üyesi. Borçları onu yanlış insanlara götürdü.",
-  "yetenek": [
-   "İkna"
-  ],
-  "ses": [
-   "fahrettin",
-   1.0,
-   1.02
-  ],
-  "iliski": {
-   "baran": "Eski dost"
-  },
-  "kiyafetler": [
-   "ercan"
-  ],
-  "kadin": false
- },
- "ufuk": {
-  "ad": "Ufuk Can",
-  "lakap": "Ufuk",
-  "yas": 17,
-  "gorev": "Mahallenin genci",
-  "kisilik": "Hayalperest.",
-  "gecmis": "Futbolcu olmak istiyor, sokağa heves ediyor.",
-  "yetenek": [
-   "Koşu"
-  ],
-  "ses": [
-   "fahrettin",
-   1.2,
-   1.14
-  ],
-  "iliski": {
-   "poyraz": "Arkadaşı"
-  },
-  "kiyafetler": [
-   "ufuk"
-  ],
-  "kadin": false
- },
- "yusuf": {
-  "ad": "Yusuf Hoca",
-  "lakap": "İmam Yusuf",
-  "yas": 50,
-  "gorev": "İmam",
-  "kisilik": "Yumuşak huylu, ferasetli.",
-  "gecmis": "Mahallenin barışını yıllardır o sağlar.",
-  "yetenek": [
-   "Arabuluculuk"
-  ],
-  "ses": [
-   "dfki",
-   0.94,
-   1.0
-  ],
-  "iliski": {
-   "dursun": "Dostu"
-  },
-  "kiyafetler": [
-   "yusuf"
-  ],
-  "kadin": false
- },
- "cemal": {
-  "ad": "Cemal Şen",
-  "lakap": "Taksici Cemal",
-  "yas": 43,
-  "gorev": "Taksici",
-  "kisilik": "Geveze, pratik.",
-  "gecmis": "Adana’nın bütün sokaklarını ezbere bilir.",
-  "yetenek": [
-   "Yol bilgisi"
-  ],
-  "ses": [
-   "fettah",
-   1.0,
-   1.12
-  ],
-  "iliski": {},
-  "kiyafetler": [
-   "cemal"
-  ],
-  "kadin": false
- },
- "sukru": {
-  "ad": "Şükrü Muhtar",
-  "lakap": "Muhtar Şükrü",
-  "yas": 60,
-  "gorev": "Muhtar",
-  "kisilik": "Uzlaştırıcı, biraz evhamlı.",
-  "gecmis": "Dört dönemdir muhtar.",
-  "yetenek": [
-   "Resmî işler"
-  ],
-  "ses": [
-   "dfki",
-   1.0,
-   1.02
-  ],
-  "iliski": {
-   "huseyin": "Bacanağı"
-  },
-  "kiyafetler": [
-   "sukru"
-  ],
-  "kadin": false
- },
- "selin": {
-  "ad": "Selin Aydın",
-  "lakap": "Gazeteci Selin",
-  "yas": 30,
-  "gorev": "Gazeteci",
-  "kisilik": "Cesur, ısrarcı.",
-  "gecmis": "Nizam Bey’in peşinde bir haber kovalıyor.",
-  "yetenek": [
-   "Araştırma"
-  ],
-  "ses": [
-   "kadin",
-   1.04,
-   1.06
-  ],
-  "iliski": {
-   "riza": "Haber kaynağı"
-  },
-  "kiyafetler": [
-   "selin"
-  ],
-  "kadin": true
- },
- "battal": {
-  "ad": "Battal Ağa",
-  "lakap": "Battal",
-  "yas": 51,
-  "gorev": "Koğuş ağası",
-  "kisilik": "Otoriter, adil.",
-  "gecmis": "On sekiz yıldır içeride. Koğuşta onun sözü geçer.",
-  "yetenek": [
-   "Koruma"
-  ],
-  "ses": [
-   "fettah",
-   0.82,
-   0.9
-  ],
-  "iliski": {
-   "baran": "Babasını tanır"
-  },
-  "kiyafetler": [
-   "battal"
-  ],
-  "kadin": false
- },
- "levent": {
-  "ad": "Levent Arı",
-  "lakap": "Doktor Levent",
-  "yas": 42,
-  "gorev": "Doktor",
-  "kisilik": "Titiz, sır tutar.",
-  "gecmis": "Soru sormadan tedavi eder.",
-  "yetenek": [
-   "Ameliyat"
-  ],
-  "ses": [
-   "dfki",
-   1.04,
-   1.02
-  ],
-  "iliski": {
-   "zeynep": "İş arkadaşı"
-  },
-  "kiyafetler": [
-   "levent"
-  ],
-  "kadin": false
- },
- "sivil1": {
-  "ad": "Hasan Koç",
-  "lakap": "Hasan",
-  "yas": 34,
-  "gorev": "Mahalle sakini",
-  "kisilik": "",
-  "gecmis": "",
-  "ses": [
-   "fahrettin",
-   1.0,
-   1.0
-  ],
-  "kiyafetler": [
-   "sivil1"
-  ],
-  "kadin": false
- },
- "sivil2": {
-  "ad": "Ramazan Yavuz",
-  "lakap": "Ramazan",
-  "yas": 45,
-  "gorev": "Mahalle sakini",
-  "kisilik": "",
-  "gecmis": "",
-  "ses": [
-   "dfki",
-   0.92,
-   0.96
-  ],
-  "kiyafetler": [
-   "sivil2"
-  ],
-  "kadin": false
- },
- "sivil3": {
-  "ad": "Emre Doğan",
-  "lakap": "Emre",
-  "yas": 23,
-  "gorev": "Mahalle sakini",
-  "kisilik": "",
-  "gecmis": "",
-  "ses": [
-   "fettah",
-   1.08,
-   1.04
-  ],
-  "kiyafetler": [
-   "sivil3"
-  ],
-  "kadin": false
- },
- "sivil4": {
-  "ad": "İsmail Tan",
-  "lakap": "İsmail",
-  "yas": 52,
-  "gorev": "Mahalle sakini",
-  "kisilik": "",
-  "gecmis": "",
-  "ses": [
-   "fahrettin",
-   1.0,
-   1.0
-  ],
-  "kiyafetler": [
-   "sivil4"
-  ],
-  "kadin": false
- },
- "kadin1": {
-  "ad": "Hatice Korkmaz",
-  "lakap": "Hatice",
-  "yas": 31,
-  "gorev": "Mahalle sakini",
-  "kisilik": "",
-  "gecmis": "",
-  "ses": [
-   "kadin",
-   1.0,
-   1.04
-  ],
-  "kiyafetler": [
-   "kadin1"
-  ],
-  "kadin": true
- },
- "kadin2": {
-  "ad": "Derya Uslu",
-  "lakap": "Derya",
-  "yas": 24,
-  "gorev": "Mahalle sakini",
-  "kisilik": "",
-  "gecmis": "",
-  "ses": [
-   "kadin",
-   1.1,
-   1.06
-  ],
-  "kiyafetler": [
-   "kadin2"
-  ],
-  "kadin": true
- },
- "kadin3": {
-  "ad": "Fadime Yılmaz",
-  "lakap": "Fadime Teyze",
-  "yas": 66,
-  "gorev": "Mahalle sakini",
-  "kisilik": "",
-  "gecmis": "",
-  "ses": [
-   "kadin",
-   0.9,
-   0.92
-  ],
-  "kiyafetler": [
-   "kadin3"
-  ],
-  "kadin": true
- },
- "dusman1": {
-  "ad": "Haraççı",
-  "lakap": "Haraççı",
-  "yas": 0,
-  "gorev": "Rakip çete üyesi",
-  "kisilik": "",
-  "gecmis": "",
-  "ses": [
-   "fettah",
-   0.98,
-   1.06
-  ],
-  "kiyafetler": [
-   "dusman1"
-  ],
-  "kadin": false
- },
- "dusman2": {
-  "ad": "Haraççı",
-  "lakap": "Haraççı",
-  "yas": 0,
-  "gorev": "Rakip çete üyesi",
-  "kisilik": "",
-  "gecmis": "",
-  "ses": [
-   "fahrettin",
-   0.92,
-   1.06
-  ],
-  "kiyafetler": [
-   "dusman2"
-  ],
-  "kadin": false
- },
- "dusman3": {
-  "ad": "Haraççı",
-  "lakap": "Haraççı",
-  "yas": 0,
-  "gorev": "Rakip çete üyesi",
-  "kisilik": "",
-  "gecmis": "",
-  "ses": [
-   "fahrettin",
-   1.08,
-   1.12
-  ],
-  "kiyafetler": [
-   "dusman3"
-  ],
-  "kadin": false
- },
- "dusman4": {
-  "ad": "Haraççı",
-  "lakap": "Haraççı",
-  "yas": 0,
-  "gorev": "Rakip çete üyesi",
-  "kisilik": "",
-  "gecmis": "",
-  "ses": [
-   "dfki",
-   0.94,
-   1.0
-  ],
-  "kiyafetler": [
-   "dusman4"
-  ],
-  "kadin": false
- }
+"savas": {
+"ad": "Savaş Karahan",
+"lakap": "Savaş",
+"yas": 27,
+"gorev": "Oyuncu karakteri, mahallenin lideri",
+"kisilik": "Az konuşur, çok dinler. Karar verince dönmez.",
+"gecmis": "Hürriyet Mahallesi’nde Cio ve Özgür’le büyüdü. İki yıl uzakta kaldıktan sonra mahalleye dönüyor.",
+"ses": [
+"s9",
+1.06,
+1.0,
+1.0
+],
+"yur": [
+"yuru",
+1.0,
+0.9,
+0.8,
+1,
+0,
+0.95,
+5,
+-1,
+0.8
+],
+"kaynak": "d",
+"yetenek": [
+"Liderlik",
+"Nişancılık",
+"Sürüş"
+],
+"tarz": "Kısa ve net cümle kurar.",
+"iliski": {
+"cio": [
+90,
+"Çocukluk dostu",
+"d"
+],
+"ozgur": [
+90,
+"Çocukluk dostu",
+"d"
+],
+"cihat": [
+80,
+"Eski dost",
+"d"
+],
+"anafor": [
+75,
+"Eski dost",
+"d"
+],
+"berto": [
+55,
+"Ekip arkadaşı",
+"d"
+],
+"garip": [
+65,
+"Ekip arkadaşı",
+"d"
+],
+"sero": [
+55,
+"Ekip arkadaşı",
+"d"
+],
+"azad": [
+70,
+"Mapus dostu",
+"k"
+],
+"tumer": [
+75,
+"Akıl hocası",
+"d"
+],
+"cengo": [
+10,
+"Güvenle şüphe arası",
+"d"
+],
+"burak": [
+15,
+"Güvenle şüphe arası",
+"d"
+],
+"ozi": [
+-60,
+"Düşman",
+"k"
+],
+"nesih": [
+50,
+"Acısını paylaşıyor",
+"o"
+],
+"zahit": [
+-90,
+"Cezaevindeki düşman",
+"k"
+],
+"gokhan": [
+45,
+"Eski dost",
+"k"
+],
+"sami": [
+-90,
+"Baş düşman",
+"d"
+],
+"emre": [
+20,
+"Saygı duyar",
+"o"
+],
+"necip": [
+-50,
+"Düşman",
+"d"
+],
+"battal": [
+30,
+"Koğuş hukuku",
+"o"
+],
+"avukat": [
+35,
+"Avukatı",
+"o"
+],
+"mecit": [
+80,
+"Babasının dostu",
+"o"
+],
+"bengu": [
+40,
+"Mahalleden",
+"o"
+],
+"kararli": [
+70,
+"Onu örnek alır",
+"o"
+],
+"vedo": [
+25,
+"Mahalleden",
+"o"
+],
+"bilo": [
+30,
+"Mahalleden",
+"o"
+],
+"cabbar": [
+25,
+"Mahalleden",
+"o"
+],
+"cemo": [
+30,
+"Mahalleden",
+"o"
+],
+"salih": [
+25,
+"Mahalleden",
+"o"
+],
+"irfo": [
+25,
+"Mahalleden",
+"o"
+],
+"yildirim": [
+20,
+"Mahalleden",
+"o"
+],
+"meryem": [
+100,
+"Annesi",
+"o"
+],
+"elif": [
+90,
+"Kız kardeşi",
+"o"
+],
+"zeynep": [
+40,
+"Yarım kalan sevda",
+"o"
+],
+"riza": [
+5,
+"Göz hapsinde",
+"o"
+],
+"cevdet": [
+-85,
+"Hasım",
+"o"
+],
+"cakal": [
+-70,
+"Düşman",
+"o"
+],
+"dozer": [
+-40,
+"Düşman",
+"o"
+],
+"sansar": [
+-60,
+"Düşman",
+"o"
+],
+"metin": [
+-5,
+"Alışveriş",
+"o"
+],
+"huseyin": [
+60,
+"Esnaf",
+"o"
+],
+"memo": [
+55,
+"Esnaf",
+"o"
+],
+"selo": [
+45,
+"Esnaf",
+"o"
+],
+"nuri": [
+55,
+"Esnaf",
+"o"
+],
+"yusuf": [
+50,
+"Mahallenin imamı",
+"o"
+],
+"cemal": [
+30,
+"Taksici",
+"o"
+],
+"sukru": [
+30,
+"Muhtar",
+"o"
+],
+"selin": [
+15,
+"Gazeteci",
+"o"
+],
+"levent": [
+30,
+"Doktor",
+"o"
+]
+},
+"kiyafetler": [
+"savas",
+"savas_2",
+"savas_3",
+"savas_4"
+],
+"kadin": false
+},
+"cio": {
+"ad": "Cio",
+"lakap": "Cio",
+"yas": 27,
+"gorev": "Kurucu üç dosttan biri, ekibin direksiyonu",
+"kisilik": "Şakacı, hazırcevap; dostu için düşünmeden atlar.",
+"gecmis": "Savaş ve Özgür’le aynı sokakta doğdu. Mahalleyi üçü birlikte ayakta tutuyor.",
+"ses": [
+"s8",
+1.05,
+1.1,
+0.97
+],
+"yur": [
+"yuru_rahat",
+1.08,
+1.35,
+1.2,
+-2,
+0,
+1.25,
+8,
+-4,
+1.3
+],
+"kaynak": "d",
+"yetenek": [
+"Usta sürücü",
+"İkna"
+],
+"tarz": "Hızlı konuşur, “la” der, lafı şakaya bağlar.",
+"iliski": {
+"savas": [
+90,
+"Çocukluk dostu",
+"d"
+],
+"ozgur": [
+88,
+"Çocukluk dostu",
+"d"
+],
+"garip": [
+70,
+"Omuz omuza",
+"d"
+],
+"anafor": [
+60,
+"Takılır durur",
+"o"
+],
+"gokhan": [
+30,
+"Eski dost",
+"o"
+],
+"vedo": [
+50,
+"Arabalardan anlaşırlar",
+"o"
+]
+},
+"sv": {
+"silah": "tabanca_9mm",
+"can": 115,
+"guc": 1.1,
+"nisan": 2.2
+},
+"kiyafetler": [
+"cio",
+"cio_2",
+"cio_3"
+],
+"kadin": false
+},
+"ozgur": {
+"ad": "Özgür",
+"lakap": "Özgür",
+"yas": 28,
+"gorev": "Kurucu üç dosttan biri, ekibin aklı",
+"kisilik": "Ölçülü, okumuş; kavgadan önce plan yapar.",
+"gecmis": "Savaş ve Cio’yla kardeş gibi büyüdü. Söz verdiyse tutar.",
+"ses": [
+"fettah",
+1.0,
+0.98,
+1.0
+],
+"yur": [
+"yuru",
+0.95,
+0.6,
+0.6,
+2,
+3,
+0.8,
+3,
+2,
+0.5
+],
+"kaynak": "d",
+"yetenek": [
+"Plan",
+"Nişancılık"
+],
+"tarz": "Tam cümle kurar, sebep söyler, ses yükseltmez.",
+"iliski": {
+"savas": [
+90,
+"Çocukluk dostu",
+"d"
+],
+"cio": [
+88,
+"Çocukluk dostu",
+"d"
+],
+"tumer": [
+65,
+"Fikir danışır",
+"o"
+],
+"berto": [
+-10,
+"Planlarına sabredemez",
+"o"
+],
+"gokhan": [
+25,
+"Eski dost",
+"o"
+],
+"sami": [
+-70,
+"Düşman",
+"d"
+]
+},
+"sv": {
+"silah": "tufek_556",
+"can": 115,
+"guc": 1.0,
+"nisan": 1.8
+},
+"kiyafetler": [
+"ozgur",
+"ozgur_2"
+],
+"kadin": false
+},
+"cihat": {
+"ad": "Cihat Sarsılmaz",
+"lakap": "Cihat",
+"yas": 31,
+"gorev": "Ekibin ağır gücü",
+"kisilik": "Ağırbaşlı, gururlu; ailesine laf söyletmez.",
+"gecmis": "Savaş, Cio ve Özgür’ün eski dostu. Mapusu da kavgayı da görmüş.",
+"ses": [
+"s6",
+0.98,
+0.95,
+1.04
+],
+"yur": [
+"yuru_agir",
+1.0,
+1.3,
+0.7,
+0,
+1,
+0.9,
+13,
+0,
+0.5
+],
+"kaynak": "d",
+"yetenek": [
+"Güç",
+"Ağır silah",
+"Kapı kırma"
+],
+"tarz": "Yavaş ve kalın konuşur, “kardeşim” der.",
+"iliski": {
+"savas": [
+80,
+"Eski dost",
+"d"
+],
+"sero": [
+85,
+"Mapus arkadaşı",
+"d"
+],
+"anafor": [
+60,
+"Eski dost",
+"d"
+],
+"cabbar": [
+45,
+"Güreş arkadaşı",
+"o"
+]
+},
+"sv": {
+"silah": "pompali",
+"can": 150,
+"guc": 1.7,
+"nisan": 2.3
+},
+"kiyafetler": [
+"cihat",
+"cihat_2"
+],
+"kadin": false
+},
+"anafor": {
+"ad": "Anafor",
+"lakap": "Anafor",
+"yas": 25,
+"gorev": "Ön saf",
+"kisilik": "Düşünmeden atılır; “ben hallederim” der, hallede hallede başına iş açar.",
+"gecmis": "Ekibin eski dostlarından. Berto’nun can yoldaşı.",
+"ses": [
+"fahrettin",
+1.12,
+1.12,
+0.98
+],
+"yur": [
+"yuru_ikna",
+1.12,
+1.5,
+1.0,
+-3,
+0,
+1.35,
+14,
+-5,
+1.1
+],
+"kaynak": "d",
+"yetenek": [
+"Yakın dövüş",
+"Dayanıklılık"
+],
+"tarz": "Bağırarak konuşur, “abi ben hallederim” der.",
+"iliski": {
+"savas": [
+75,
+"Eski dost",
+"d"
+],
+"berto": [
+95,
+"Can yoldaşı",
+"d"
+],
+"cihat": [
+60,
+"Eski dost",
+"d"
+],
+"cio": [
+60,
+"Takılır durur",
+"o"
+],
+"cakal": [
+-75,
+"Eski kavgalı",
+"o"
+]
+},
+"sv": {
+"silah": "tabanca_45",
+"can": 140,
+"guc": 1.6,
+"nisan": 2.6
+},
+"kiyafetler": [
+"anafor",
+"anafor_2",
+"anafor_3"
+],
+"kadin": false
+},
+"berto": {
+"ad": "Berto",
+"lakap": "Berto",
+"yas": 26,
+"gorev": "Anafor’un can yoldaşı",
+"kisilik": "İçine atar, kin tutar; kızınca kimseyi dinlemez.",
+"gecmis": "Anafor’la aynı evde kaldı. Ona dokunana dünyayı dar eder.",
+"ses": [
+"s7",
+1.06,
+1.03,
+0.96
+],
+"yur": [
+"yuru_ikna",
+0.92,
+0.7,
+0.5,
+5,
+7,
+0.6,
+6,
+9,
+0.4
+],
+"kaynak": "d",
+"yetenek": [
+"Sessiz hareket",
+"Bıçak"
+],
+"tarz": "Homurdanır, cümleyi yarım bırakır.",
+"iliski": {
+"savas": [
+55,
+"Ekip arkadaşı",
+"d"
+],
+"anafor": [
+95,
+"Can yoldaşı",
+"d"
+],
+"ozgur": [
+-10,
+"Planlarına sabredemez",
+"o"
+]
+},
+"sv": {
+"silah": "makineli_eski",
+"can": 120,
+"guc": 1.4,
+"nisan": 2.2
+},
+"kiyafetler": [
+"berto",
+"berto_2"
+],
+"kadin": false
+},
+"garip": {
+"ad": "Garip",
+"lakap": "Garip",
+"yas": 24,
+"gorev": "İlk yardım ve kollama",
+"kisilik": "Sessiz, fedakâr; kendini hep en sona koyar.",
+"gecmis": "Ekiple omuz omuza. Zeynep Hemşire’den yara sarmayı öğrendi.",
+"ses": [
+"s5",
+0.95,
+0.97,
+0.97
+],
+"yur": [
+"yuru_cekingen",
+0.95,
+0.4,
+0.6,
+3,
+5,
+0.6,
+1,
+7,
+0.5
+],
+"kaynak": "d",
+"yetenek": [
+"İlk yardım",
+"Çeviklik"
+],
+"tarz": "Çekingen konuşur, “kusura bakma” der.",
+"iliski": {
+"savas": [
+65,
+"Ekip arkadaşı",
+"d"
+],
+"cio": [
+70,
+"Omuz omuza",
+"d"
+],
+"zeynep": [
+60,
+"Ablası sayar",
+"o"
+]
+},
+"sv": {
+"silah": "tabanca_9mm",
+"can": 110,
+"guc": 0.9,
+"nisan": 2.4
+},
+"kiyafetler": [
+"garip",
+"garip_2"
+],
+"kadin": false
+},
+"sero": {
+"ad": "Sero",
+"lakap": "Sero",
+"yas": 30,
+"gorev": "Gözcü ve keskin nişancı",
+"kisilik": "Gözünden bir şey kaçmaz, lafı uzatmaz.",
+"gecmis": "Cihat’ın yanından ayrılmaz; mapusa da onunla girdi.",
+"ses": [
+"dfki",
+0.98,
+0.96,
+1.02
+],
+"yur": [
+"yuru_cekingen",
+1.05,
+0.8,
+0.4,
+0,
+0,
+0.75,
+4,
+-3,
+0.3
+],
+"kaynak": "d",
+"yetenek": [
+"Keskin nişancı",
+"Sessiz hareket"
+],
+"tarz": "Rapor verir gibi konuşur; yer ve sayı söyler.",
+"iliski": {
+"savas": [
+55,
+"Ekip arkadaşı",
+"d"
+],
+"cihat": [
+85,
+"Mapus arkadaşı",
+"d"
+]
+},
+"sv": {
+"silah": "tufek_556",
+"can": 115,
+"guc": 1.1,
+"nisan": 1.5
+},
+"kiyafetler": [
+"sero",
+"sero_2"
+],
+"kadin": false
+},
+"azad": {
+"ad": "Azad",
+"lakap": "Azad",
+"yas": 29,
+"gorev": "Savaş’ın mapustaki dostu",
+"kisilik": "Sakin, mert; sırtını dayadığın duvar gibi.",
+"gecmis": "Savaş’la cezaevinde omuz omuza verdi. Zahit ikisinin de düşmanı.",
+"ses": [
+"s6",
+1.1,
+1.0,
+0.98
+],
+"yur": [
+"yuru",
+0.9,
+1.1,
+0.9,
+-1,
+0,
+1.05,
+10,
+-2,
+0.6
+],
+"kaynak": "k",
+"yetenek": [
+"Dayanıklılık",
+"Yakın dövüş",
+"Nişancılık"
+],
+"tarz": "Ağır ağır, güven vererek konuşur; “kurban” der.",
+"iliski": {
+"savas": [
+70,
+"Mapus dostu",
+"k"
+],
+"zahit": [
+-95,
+"Cezaevindeki düşman",
+"k"
+],
+"battal": [
+50,
+"Koğuş hukuku",
+"o"
+]
+},
+"sv": {
+"silah": "tufek_762",
+"can": 140,
+"guc": 1.5,
+"nisan": 1.8
+},
+"kiyafetler": [
+"azad",
+"azad_2"
+],
+"kadin": false
+},
+"cengo": {
+"ad": "Cengo",
+"lakap": "Cengo",
+"yas": 29,
+"gorev": "Mahalleli, Burak’ın ağabeyi",
+"kisilik": "Kurnazlık peşinde ama vicdanı var; sonunda doğruyu söyler.",
+"gecmis": "Kardeşi Burak’la birlikte iş kovalar. Ozi’yle aralarında kan davası gibi bir hesap var.",
+"ses": [
+"s8",
+0.94,
+1.02,
+1.03
+],
+"yur": [
+"yuru_rahat",
+0.92,
+1.2,
+1.5,
+-3,
+0,
+1.1,
+11,
+-2,
+0.9
+],
+"kaynak": "k",
+"yetenek": [
+"Pazarlık",
+"Sürüş"
+],
+"tarz": "Lafı dolandırır, “şimdi şöyle ki” der.",
+"iliski": {
+"burak": [
+95,
+"Kardeşi",
+"d"
+],
+"savas": [
+10,
+"Güvenle şüphe arası",
+"d"
+],
+"ozi": [
+-90,
+"Çatışıyorlar",
+"k"
+],
+"sami": [
+20,
+"Bir ara iş tuttular",
+"d"
+]
+},
+"sv": {
+"silah": "tabanca_9mm",
+"can": 120,
+"guc": 1.2,
+"nisan": 2.5
+},
+"kiyafetler": [
+"cengo"
+],
+"kadin": false
+},
+"burak": {
+"ad": "Cahil Burak",
+"lakap": "Cahil Burak",
+"yas": 23,
+"gorev": "Mahalleli, Cengo’nun kardeşi",
+"kisilik": "Lakabını kendi de sever; çabuk kanar, çabuk pişman olur.",
+"gecmis": "Ağabeyi Cengo ne derse onu yapar. Ozi’yle kavgalı.",
+"ses": [
+"s5",
+1.1,
+1.14,
+0.92
+],
+"yur": [
+"yuru_rahat",
+1.18,
+1.6,
+1.4,
+-1,
+4,
+1.5,
+7,
+5,
+1.6
+],
+"kaynak": "k",
+"yetenek": [
+"Yakın dövüş"
+],
+"tarz": "Kelimeleri yanlış kullanır, soru sorar.",
+"iliski": {
+"cengo": [
+95,
+"Kardeşi",
+"d"
+],
+"savas": [
+15,
+"Güvenle şüphe arası",
+"d"
+],
+"ozi": [
+-90,
+"Çatışıyorlar",
+"k"
+],
+"sami": [
+20,
+"Bir ara iş tuttular",
+"d"
+]
+},
+"sv": {
+"silah": "sopa",
+"can": 120,
+"guc": 1.3,
+"nisan": 3.0
+},
+"kiyafetler": [
+"burak"
+],
+"kadin": false
+},
+"tumer": {
+"ad": "Tümer",
+"lakap": "Tümer Abi",
+"yas": 41,
+"gorev": "Ekibin akıl hocası",
+"kisilik": "Görmüş geçirmiş; soruya soruyla cevap verir.",
+"gecmis": "Çocukların yolunu yıllardır o gösterir. Kimsenin bilmediği bir yorgunluğu var.",
+"ses": [
+"dfki",
+0.88,
+0.93,
+1.04
+],
+"yur": [
+"yuru_yorgun",
+1.05,
+0.7,
+0.5,
+2,
+4,
+0.7,
+5,
+3,
+0.4
+],
+"kaynak": "d",
+"yetenek": [
+"Akıl",
+"Mahalle bilgisi"
+],
+"tarz": "Atasözü gibi konuşur, “evlat” der.",
+"iliski": {
+"ozgur": [
+65,
+"Fikir danışır",
+"o"
+],
+"savas": [
+75,
+"Akıl hocası",
+"d"
+],
+"mecit": [
+60,
+"Eski ahbap",
+"o"
+],
+"salih": [
+45,
+"Balık arkadaşı",
+"o"
+]
+},
+"kiyafetler": [
+"tumer"
+],
+"kadin": false
+},
+"mecit": {
+"ad": "Mecit Dayı",
+"lakap": "Mecit Dayı",
+"yas": 64,
+"gorev": "Kahveci",
+"kisilik": "Nüktedan; herkesin sırrını bilir, kimseye söylemez.",
+"gecmis": "Dostlar Kahvehanesi’ni kırk yıldır o işletir. Savaş’ın babasını tanırdı.",
+"ses": [
+"dfki",
+0.84,
+0.9,
+1.0
+],
+"yur": [
+"yuru_yorgun",
+0.86,
+0.5,
+0.9,
+6,
+12,
+0.55,
+2,
+-6,
+0.3
+],
+"kaynak": "o",
+"yetenek": [
+"Mahalle bilgisi"
+],
+"tarz": "“Evladım” der, eskiyi anlatır.",
+"iliski": {
+"savas": [
+80,
+"Babasının dostu",
+"o"
+],
+"tumer": [
+60,
+"Eski ahbap",
+"o"
+],
+"huseyin": [
+50,
+"Tavla rakibi",
+"o"
+],
+"cemo": [
+55,
+"Kahvede çalar",
+"o"
+]
+},
+"kiyafetler": [
+"mecit"
+],
+"kadin": false
+},
+"nesih": {
+"ad": "Nesih",
+"lakap": "Nesih",
+"yas": 38,
+"gorev": "Mahalleli, acılı bir eş",
+"kisilik": "Eskiden neşeliydi; şimdi gözü tek bir isimde.",
+"gecmis": "Eşini Ozi öldürdü. O günden beri iki kelimeyi zor bir araya getiriyor.",
+"ses": [
+"fettah",
+0.9,
+0.9,
+1.02
+],
+"yur": [
+"yuru_yorgun",
+0.95,
+0.3,
+0.4,
+4,
+9,
+0.45,
+1,
+13,
+0.2
+],
+"kaynak": "k",
+"yetenek": [],
+"tarz": "Uzun susar, eşinden “hanım” diye söz eder.",
+"iliski": {
+"ozi": [
+-100,
+"Nesih’in eşini öldürdü",
+"k"
+],
+"savas": [
+50,
+"Acısını paylaşıyor",
+"o"
+]
+},
+"sv": {
+"silah": "cifte",
+"can": 120,
+"guc": 1.1,
+"nisan": 2.4
+},
+"kiyafetler": [
+"nesih"
+],
+"kadin": false
+},
+"bengu": {
+"ad": "Bengü",
+"lakap": "Bengü",
+"yas": 26,
+"gorev": "Mahalleli",
+"kisilik": "Açık sözlü; bildiğini saklamak zorunda kalınca sertleşir.",
+"gecmis": "Mahallenin kızı. Herkesin duymak istemediği şeyleri o söyler.",
+"ses": [
+"s1",
+1.0,
+1.04,
+1.0
+],
+"yur": [
+"yuru_kadin",
+1.1,
+0.9,
+1.3,
+-1,
+0,
+1.1,
+4,
+-2,
+1.0
+],
+"kaynak": "o",
+"yetenek": [
+"Haber alma"
+],
+"tarz": "Hızlı ve açık konuşur, lafı ağzında dolandırmaz.",
+"iliski": {
+"savas": [
+40,
+"Mahalleden",
+"o"
+],
+"elif": [
+65,
+"Arkadaşı",
+"o"
+]
+},
+"kiyafetler": [
+"bengu"
+],
+"kadin": true
+},
+"vedo": {
+"ad": "Vedo",
+"lakap": "Vedo",
+"yas": 28,
+"gorev": "Sanayide kaportacı",
+"kisilik": "Elinden iş gelir, lafı kısa keser.",
+"gecmis": "Nuri Usta’nın yanındaki atölyede kaporta düzeltir.",
+"ses": [
+"fahrettin",
+0.95,
+0.93,
+1.02
+],
+"yur": [
+"yuru_agir",
+1.15,
+0.9,
+1.0,
+1,
+2,
+1.0,
+9,
+1,
+0.7
+],
+"kaynak": "o",
+"yetenek": [
+"Kaporta"
+],
+"tarz": "Teknik terim kullanır, kısa konuşur.",
+"iliski": {
+"nuri": [
+65,
+"Ustası sayar",
+"o"
+],
+"cio": [
+50,
+"Arabalardan anlaşırlar",
+"o"
+],
+"savas": [
+25,
+"Mahalleden",
+"o"
+]
+},
+"kiyafetler": [
+"vedo"
+],
+"kadin": false
+},
+"bilo": {
+"ad": "Bilo",
+"lakap": "Bilo",
+"yas": 22,
+"gorev": "Simitçi",
+"kisilik": "Güler yüzlü, tablası gibi dolu.",
+"gecmis": "Sabah dörtte kalkar, meydanda simit satar.",
+"ses": [
+"s5",
+1.02,
+1.08,
+1.05
+],
+"yur": [
+"yuru_rahat",
+1.2,
+0.8,
+1.7,
+1,
+0,
+1.2,
+3,
+-3,
+1.8
+],
+"kaynak": "o",
+"yetenek": [
+"Erken kalkmak"
+],
+"tarz": "Satıcı ağzıyla, uzatarak konuşur.",
+"iliski": {
+"kararli": [
+50,
+"Kahvaltı ortağı",
+"o"
+],
+"savas": [
+30,
+"Mahalleden",
+"o"
+]
+},
+"kiyafetler": [
+"bilo"
+],
+"kadin": false
+},
+"cabbar": {
+"ad": "Cabbar",
+"lakap": "Cabbar",
+"yas": 36,
+"gorev": "Hal hamalı",
+"kisilik": "Az konuşur, çok taşır.",
+"gecmis": "Sabahları halde kasa indirir, akşamları kahvede okey oynar.",
+"ses": [
+"s6",
+0.9,
+0.98,
+1.08
+],
+"yur": [
+"yuru_agir",
+0.9,
+1.6,
+1.1,
+3,
+3,
+0.8,
+16,
+2,
+0.6
+],
+"kaynak": "o",
+"yetenek": [
+"Güç"
+],
+"tarz": "Tek kelimeyle cevap verir.",
+"iliski": {
+"cihat": [
+45,
+"Güreş arkadaşı",
+"o"
+],
+"savas": [
+25,
+"Mahalleden",
+"o"
+]
+},
+"kiyafetler": [
+"cabbar"
+],
+"kadin": false
+},
+"cemo": {
+"ad": "Cemo",
+"lakap": "Cemo",
+"yas": 33,
+"gorev": "Saz çalan mahalleli",
+"kisilik": "Gönül adamı, dertli ama güler.",
+"gecmis": "Düğünlerde bağlama çalar; mahallenin bütün türkülerini bilir.",
+"ses": [
+"fettah",
+1.07,
+0.96,
+0.96
+],
+"yur": [
+"yuru",
+0.88,
+1.0,
+1.4,
+-2,
+1,
+0.95,
+6,
+-5,
+1.2
+],
+"kaynak": "o",
+"yetenek": [
+"Bağlama"
+],
+"tarz": "Türkü sözü gibi konuşur.",
+"iliski": {
+"mecit": [
+55,
+"Kahvede çalar",
+"o"
+],
+"savas": [
+30,
+"Mahalleden",
+"o"
+]
+},
+"kiyafetler": [
+"cemo"
+],
+"kadin": false
+},
+"salih": {
+"ad": "Salih",
+"lakap": "Salih",
+"yas": 45,
+"gorev": "Baraj balıkçısı",
+"kisilik": "Sabırlı; balık gibi sessiz, su gibi sakin.",
+"gecmis": "Seyhan’da kayığı var. Şehirden sıkılan onun yanına gider.",
+"ses": [
+"fahrettin",
+0.84,
+0.92,
+1.0
+],
+"yur": [
+"yuru_yorgun",
+1.1,
+1.1,
+1.2,
+-1,
+2,
+0.85,
+8,
+-1,
+0.6
+],
+"kaynak": "o",
+"yetenek": [
+"Su yolları"
+],
+"tarz": "Havadan ve sudan örnek verir.",
+"iliski": {
+"tumer": [
+45,
+"Balık arkadaşı",
+"o"
+],
+"savas": [
+25,
+"Mahalleden",
+"o"
+]
+},
+"kiyafetler": [
+"salih"
+],
+"kadin": false
+},
+"irfo": {
+"ad": "İrfo",
+"lakap": "İrfo",
+"yas": 34,
+"gorev": "Halı saha işletmecisi",
+"kisilik": "Her maçın hakemi, her tartışmanın spikeri.",
+"gecmis": "Halı sahayı babasından devraldı. Gençleri sokaktan sahaya çeker.",
+"ses": [
+"s8",
+1.14,
+1.16,
+1.0
+],
+"yur": [
+"yuru_ikna",
+1.22,
+1.0,
+1.1,
+-2,
+0,
+1.4,
+6,
+-3,
+1.7
+],
+"kaynak": "o",
+"yetenek": [
+"Koşu"
+],
+"tarz": "Spiker gibi bağırarak anlatır.",
+"iliski": {
+"kararli": [
+55,
+"Sahada çalıştırır",
+"o"
+],
+"savas": [
+25,
+"Mahalleden",
+"o"
+]
+},
+"kiyafetler": [
+"irfo"
+],
+"kadin": false
+},
+"yildirim": {
+"ad": "Yıldırım",
+"lakap": "Yıldırım",
+"yas": 40,
+"gorev": "Elektrikçi",
+"kisilik": "Her şeye söylenir ama her şeyi tamir eder.",
+"gecmis": "Mahallenin yanmayan lambalarından o sorumlu, ya da o öyle diyor.",
+"ses": [
+"dfki",
+1.08,
+1.1,
+0.95
+],
+"yur": [
+"yuru_hizli",
+0.8,
+0.6,
+0.4,
+5,
+3,
+0.9,
+3,
+1,
+0.8
+],
+"kaynak": "o",
+"yetenek": [
+"Elektrik"
+],
+"tarz": "Söylenerek, art arda şikâyet eder.",
+"iliski": {
+"sukru": [
+-15,
+"Lamba kavgası",
+"o"
+],
+"savas": [
+20,
+"Mahalleden",
+"o"
+]
+},
+"kiyafetler": [
+"yildirim"
+],
+"kadin": false
+},
+"kararli": {
+"ad": "Kararlı Çocuk",
+"lakap": "Kararlı Çocuk",
+"yas": 17,
+"gorev": "Mahallenin genci",
+"kisilik": "Aklına koyduğunu yapar; yaşından büyük konuşur.",
+"gecmis": "Adını soran olursa “Kararlı” der. Ekibe girmek ister, herkes onu uzak tutmaya çalışır.",
+"ses": [
+"s5",
+1.22,
+1.05,
+0.86
+],
+"yur": [
+"yuru_ikna",
+1.05,
+0.8,
+0.6,
+-4,
+0,
+1.15,
+9,
+-6,
+1.0
+],
+"kaynak": "o",
+"yetenek": [
+"Koşu"
+],
+"tarz": "Kararlı cümleler: “Yapacam dedim, yapacam.”",
+"iliski": {
+"savas": [
+70,
+"Onu örnek alır",
+"o"
+],
+"irfo": [
+55,
+"Sahada çalıştırır",
+"o"
+],
+"bilo": [
+50,
+"Kahvaltı ortağı",
+"o"
+]
+},
+"kiyafetler": [
+"kararli"
+],
+"kadin": false
+},
+"avukat": {
+"ad": "Avukat",
+"lakap": "Avukat",
+"yas": 44,
+"gorev": "Avukat",
+"kisilik": "Kurnaz, şık, hazırcevap.",
+"gecmis": "Mahallenin çocuklarını savunur; bedelini de alır.",
+"ses": [
+"s7",
+0.98,
+1.08,
+1.02
+],
+"yur": [
+"yuru",
+1.12,
+0.5,
+0.3,
+-1,
+0,
+0.7,
+2,
+-4,
+0.4
+],
+"kaynak": "d",
+"yetenek": [
+"Hukuk"
+],
+"tarz": "Resmî konuşur, “müvekkilim” der.",
+"iliski": {
+"savas": [
+35,
+"Avukatı",
+"o"
+],
+"elif": [
+25,
+"Stajyeri",
+"o"
+]
+},
+"kiyafetler": [
+"avukat"
+],
+"kadin": false
+},
+"emre": {
+"ad": "Gardiyan Emre",
+"lakap": "Gardiyan Emre",
+"yas": 34,
+"gorev": "Gardiyan",
+"kisilik": "Kurala uyar, vicdanını evde bırakmaz.",
+"gecmis": "E Tipi’nde çalışıyor. Mahkûma da insan gibi davranır.",
+"ses": [
+"fettah",
+0.94,
+1.04,
+0.98
+],
+"yur": [
+"yuru",
+1.05,
+0.4,
+0.2,
+-2,
+0,
+0.65,
+6,
+-2,
+0.4
+],
+"kaynak": "o",
+"yetenek": [],
+"tarz": "Talimat verir gibi ama yumuşak konuşur.",
+"iliski": {
+"necip": [
+-40,
+"Yaptıklarını biliyor",
+"o"
+],
+"savas": [
+20,
+"Saygı duyar",
+"o"
+]
+},
+"kiyafetler": [
+"emre"
+],
+"kadin": false
+},
+"gokhan": {
+"ad": "Gökhan",
+"lakap": "Gökhan",
+"yas": 30,
+"gorev": "Eski dost, sonradan düşman",
+"kisilik": "Hırslı, tatlı dilli; mahalleyi küçümser.",
+"gecmis": "Savaş’la aynı sofrada büyüdü. Kumarhane hayali onu mahalleye sırt çevirmeye götürüyor.",
+"ses": [
+"s7",
+1.12,
+1.05,
+1.0
+],
+"yur": [
+"yuru_rahat",
+1.0,
+1.1,
+0.7,
+-4,
+0,
+0.9,
+7,
+-7,
+0.7
+],
+"kaynak": "k",
+"yetenek": [
+"İkna",
+"Para"
+],
+"tarz": "Büyük laflar eder, hesap yapar.",
+"iliski": {
+"savas": [
+45,
+"Eski dost",
+"k"
+],
+"cio": [
+30,
+"Eski dost",
+"o"
+],
+"ozgur": [
+25,
+"Eski dost",
+"o"
+],
+"sami": [
+20,
+"Para konuşuyorlar",
+"o"
+]
+},
+"sv": {
+"silah": "tabanca_nikel",
+"can": 120,
+"guc": 1.2,
+"nisan": 2.0
+},
+"kiyafetler": [
+"gokhan",
+"gokhan_2"
+],
+"kadin": false
+},
+"ozi": {
+"ad": "Ozi",
+"lakap": "Ozi",
+"yas": 32,
+"gorev": "Düşman",
+"kisilik": "Soğukkanlı ve acımasız; pişmanlık bilmez.",
+"gecmis": "Nesih’in eşini öldürdü. Burak ve Cengo’yla çatışma hâlinde.",
+"ses": [
+"s9",
+0.92,
+1.02,
+1.06
+],
+"yur": [
+"yuru_ikna",
+0.88,
+1.7,
+0.6,
+-3,
+2,
+1.1,
+17,
+-8,
+0.7
+],
+"kaynak": "k",
+"yetenek": [
+"Pusu",
+"Yakın dövüş"
+],
+"tarz": "Fısıltıya yakın, alay ederek konuşur.",
+"iliski": {
+"cengo": [
+-90,
+"Çatışıyorlar",
+"k"
+],
+"burak": [
+-90,
+"Çatışıyorlar",
+"k"
+],
+"nesih": [
+-100,
+"Nesih’in eşini öldürdü",
+"k"
+],
+"savas": [
+-60,
+"Düşman",
+"k"
+]
+},
+"sv": {
+"silah": "makineli",
+"can": 190,
+"guc": 1.8,
+"nisan": 1.9
+},
+"kiyafetler": [
+"ozi"
+],
+"kadin": false
+},
+"zahit": {
+"ad": "Zahit Ağa",
+"lakap": "Zahit",
+"yas": 49,
+"gorev": "Cezaevindeki düşman",
+"kisilik": "Koğuşu kendi malı sanır; saygıyı korkuyla karıştırır.",
+"gecmis": "Savaş ve Azad’ın cezaevindeki düşmanı. Adamları her koridorda.",
+"ses": [
+"s6",
+0.84,
+0.92,
+1.1
+],
+"yur": [
+"yuru_agir",
+0.82,
+1.4,
+0.5,
+-5,
+0,
+0.7,
+15,
+-7,
+0.3
+],
+"kaynak": "k",
+"yetenek": [
+"Nüfuz",
+"Güç"
+],
+"tarz": "Emir verir, kendinden “Zahit Ağa” diye söz eder.",
+"iliski": {
+"savas": [
+-90,
+"Cezaevindeki düşman",
+"k"
+],
+"azad": [
+-95,
+"Cezaevindeki düşman",
+"k"
+],
+"necip": [
+55,
+"Göz yumar",
+"o"
+],
+"battal": [
+-55,
+"Zorbalığından bıktı",
+"o"
+]
+},
+"sv": {
+"silah": "bicak",
+"can": 230,
+"guc": 1.8,
+"nisan": 3.0
+},
+"kiyafetler": [
+"zahit"
+],
+"kadin": false
+},
+"sami": {
+"ad": "Sami Çetinkor",
+"lakap": "Sami Çetinkor",
+"yas": 61,
+"gorev": "Baş düşman",
+"kisilik": "Kibar, acımasız; parayla almadığını korkuyla alır.",
+"gecmis": "Şehrin yarısı onun, öteki yarısı ona borçlu.",
+"ses": [
+"dfki",
+0.92,
+0.94,
+1.06
+],
+"yur": [
+"yuru",
+0.8,
+0.4,
+0.2,
+-3,
+1,
+0.45,
+3,
+-6,
+0.2
+],
+"kaynak": "d",
+"yetenek": [
+"Para",
+"Nüfuz"
+],
+"tarz": "Nazik, resmî, tehdidi iltifat gibi söyler.",
+"iliski": {
+"gokhan": [
+20,
+"Para konuşuyorlar",
+"o"
+],
+"savas": [
+-90,
+"Baş düşman",
+"d"
+],
+"ozgur": [
+-70,
+"Düşman",
+"d"
+],
+"necip": [
+70,
+"Parayla çalıştırıyor",
+"d"
+],
+"cengo": [
+20,
+"Bir ara iş tuttular",
+"d"
+],
+"burak": [
+20,
+"Bir ara iş tuttular",
+"d"
+],
+"cevdet": [
+60,
+"Sahadaki eli",
+"o"
+],
+"sansar": [
+65,
+"Tetikçisi",
+"o"
+],
+"riza": [
+-45,
+"Peşinde",
+"o"
+],
+"selin": [
+-50,
+"Haberini kovalıyor",
+"o"
+]
+},
+"sv": {
+"silah": "tabanca_nikel",
+"can": 160,
+"guc": 1.0,
+"nisan": 2.2
+},
+"kiyafetler": [
+"sami"
+],
+"kadin": false
+},
+"necip": {
+"ad": "Gardiyan Necip",
+"lakap": "Gardiyan Necip",
+"yas": 43,
+"gorev": "Sami’ye çalışan gardiyan",
+"kisilik": "Çıkarcı; cebi dolunca gözü kör olur.",
+"gecmis": "Sami’nin parasını içeri taşır.",
+"ses": [
+"fahrettin",
+0.97,
+1.08,
+1.07
+],
+"yur": [
+"yuru_rahat",
+0.86,
+0.9,
+1.2,
+1,
+5,
+0.8,
+10,
+4,
+0.6
+],
+"kaynak": "d",
+"yetenek": [],
+"tarz": "Yılışık konuşur, pazarlık eder.",
+"iliski": {
+"sami": [
+70,
+"Parayla çalıştırıyor",
+"d"
+],
+"zahit": [
+55,
+"Göz yumar",
+"o"
+],
+"emre": [
+-40,
+"Yaptıklarını biliyor",
+"o"
+],
+"savas": [
+-50,
+"Düşman",
+"d"
+]
+},
+"sv": {
+"silah": "sopa",
+"can": 130,
+"guc": 1.2,
+"nisan": 3.0
+},
+"kiyafetler": [
+"necip"
+],
+"kadin": false
+},
+"cevdet": {
+"ad": "Kurt Cevdet",
+"lakap": "Kurt Cevdet",
+"yas": 45,
+"gorev": "Sami’nin Barbaros’taki reisi",
+"kisilik": "Soğuk, hesapçı, kibirli.",
+"gecmis": "Savaş’ın babasıyla ortaktı. Şimdi Sami Çetinkor’un sahadaki eli.",
+"ses": [
+"s7",
+0.88,
+0.92,
+1.06
+],
+"yur": [
+"yuru",
+0.84,
+0.8,
+0.4,
+-2,
+0,
+0.6,
+8,
+-3,
+0.3
+],
+"kaynak": "o",
+"yetenek": [
+"Nüfuz"
+],
+"tarz": "Alçak sesle, tane tane konuşur.",
+"iliski": {
+"sami": [
+60,
+"Sahadaki eli",
+"o"
+],
+"savas": [
+-85,
+"Hasım",
+"o"
+],
+"cakal": [
+55,
+"Patronu",
+"o"
+],
+"dozer": [
+70,
+"Korur",
+"o"
+]
+},
+"sv": {
+"silah": "tabanca_45",
+"can": 220,
+"guc": 1.3,
+"nisan": 2.0
+},
+"kiyafetler": [
+"cevdet"
+],
+"kadin": false
+},
+"cakal": {
+"ad": "Çakal Rıfat",
+"lakap": "Çakal Rıfat",
+"yas": 33,
+"gorev": "Cevdet’in sağ kolu",
+"kisilik": "Alaycı, kalleş.",
+"gecmis": "Karataş Yolu Mahallesi’nde çete topladı.",
+"ses": [
+"fahrettin",
+1.03,
+1.15,
+0.94
+],
+"yur": [
+"yuru_rahat",
+1.1,
+1.8,
+0.9,
+-5,
+0,
+1.45,
+12,
+-9,
+1.2
+],
+"kaynak": "o",
+"yetenek": [
+"Pusu"
+],
+"tarz": "Sırıtarak, laf sokarak konuşur.",
+"iliski": {
+"savas": [
+-70,
+"Düşman",
+"o"
+],
+"cevdet": [
+55,
+"Patronu",
+"o"
+],
+"anafor": [
+-75,
+"Eski kavgalı",
+"o"
+]
+},
+"sv": {
+"silah": "makineli",
+"can": 190,
+"guc": 1.3,
+"nisan": 2.0
+},
+"kiyafetler": [
+"cakal"
+],
+"kadin": false
+},
+"sansar": {
+"ad": "Sansar",
+"lakap": "Sansar",
+"yas": 28,
+"gorev": "Sami’nin tetikçisi",
+"kisilik": "Sessiz, tekinsiz.",
+"gecmis": "Geçmişini kimse bilmez.",
+"ses": [
+"s9",
+1.16,
+0.92,
+0.94
+],
+"yur": [
+"yuru_cekingen",
+0.88,
+0.2,
+0.2,
+2,
+2,
+0.35,
+2,
+8,
+0.1
+],
+"kaynak": "o",
+"yetenek": [
+"Takip"
+],
+"tarz": "Fısıldar.",
+"iliski": {
+"sami": [
+65,
+"Tetikçisi",
+"o"
+],
+"savas": [
+-60,
+"Düşman",
+"o"
+]
+},
+"sv": {
+"silah": "keskin_yari",
+"can": 170,
+"guc": 1.2,
+"nisan": 1.2
+},
+"kiyafetler": [
+"sansar"
+],
+"kadin": false
+},
+"metin": {
+"ad": "Tilki Metin",
+"lakap": "Tilki Metin",
+"yas": 40,
+"gorev": "Kaçakçı",
+"kisilik": "Tatlı dilli, güvenilmez.",
+"gecmis": "Kıyıdan mal indirir; kime satacağı parasına bağlı.",
+"ses": [
+"s8",
+0.88,
+1.06,
+0.95
+],
+"yur": [
+"yuru_rahat",
+0.95,
+1.3,
+2.0,
+0,
+6,
+1.2,
+5,
+-2,
+1.0
+],
+"kaynak": "o",
+"yetenek": [
+"Silah temini"
+],
+"tarz": "Esnaf ağzıyla kandırır.",
+"iliski": {
+"savas": [
+-5,
+"Alışveriş",
+"o"
+]
+},
+"kiyafetler": [
+"metin"
+],
+"kadin": false
+},
+"dozer": {
+"ad": "Dozer",
+"lakap": "Dozer",
+"yas": 37,
+"gorev": "Cevdet’in koruması",
+"kisilik": "Kaba kuvvet.",
+"gecmis": "Eski güreşçi.",
+"ses": [
+"fettah",
+0.76,
+0.88,
+1.12
+],
+"yur": [
+"yuru_agir",
+0.95,
+2.0,
+1.0,
+2,
+4,
+0.75,
+20,
+3,
+0.5
+],
+"kaynak": "o",
+"yetenek": [
+"Güç"
+],
+"tarz": "İki kelimeyi geçmez.",
+"iliski": {
+"cevdet": [
+70,
+"Korur",
+"o"
+],
+"savas": [
+-40,
+"Düşman",
+"o"
+]
+},
+"sv": {
+"silah": "pompali",
+"can": 260,
+"guc": 2.0,
+"nisan": 2.8
+},
+"kiyafetler": [
+"dozer"
+],
+"kadin": false
+},
+"meryem": {
+"ad": "Meryem Karahan",
+"lakap": "Meryem Ana",
+"yas": 56,
+"gorev": "Savaş’ın annesi",
+"kisilik": "Dertli ama dik duran bir ana.",
+"gecmis": "Eşini genç yaşta kaybetti, iki çocuğunu tek başına büyüttü.",
+"ses": [
+"s4",
+0.92,
+0.93,
+0.98
+],
+"yur": [
+"yuru_kadin",
+0.82,
+0.5,
+1.0,
+3,
+6,
+0.6,
+2,
+2,
+0.4
+],
+"kaynak": "o",
+"yetenek": [],
+"tarz": "“Yavrum” der, dua eder.",
+"iliski": {
+"savas": [
+100,
+"Annesi",
+"o"
+],
+"elif": [
+100,
+"Kızı",
+"o"
+]
+},
+"kiyafetler": [
+"meryem"
+],
+"kadin": true
+},
+"elif": {
+"ad": "Elif Karahan",
+"lakap": "Elif",
+"yas": 21,
+"gorev": "Savaş’ın kız kardeşi",
+"kisilik": "Zeki, inatçı; ağabeyinin yolundan korkar.",
+"gecmis": "Hukuk okuyor. Savaş’ın bu hayattan çıkmasını istiyor.",
+"ses": [
+"s3",
+1.0,
+1.06,
+1.0
+],
+"yur": [
+"yuru_kadin",
+1.16,
+0.6,
+0.9,
+0,
+0,
+1.0,
+3,
+0,
+1.1
+],
+"kaynak": "o",
+"yetenek": [
+"Hukuk"
+],
+"tarz": "Düzgün Türkçeyle tartışır.",
+"iliski": {
+"bengu": [
+65,
+"Arkadaşı",
+"o"
+],
+"savas": [
+90,
+"Kız kardeşi",
+"o"
+],
+"meryem": [
+100,
+"Kızı",
+"o"
+],
+"avukat": [
+25,
+"Stajyeri",
+"o"
+]
+},
+"kiyafetler": [
+"elif"
+],
+"kadin": true
+},
+"zeynep": {
+"ad": "Zeynep Aksoy",
+"lakap": "Zeynep Hemşire",
+"yas": 28,
+"gorev": "Hemşire",
+"kisilik": "Merhametli, sözünü sakınmaz.",
+"gecmis": "Devlet Hastanesi’nde acil hemşiresi. Savaş’la yarım kalmış bir hikâyesi var.",
+"ses": [
+"s2",
+1.05,
+1.0,
+1.02
+],
+"yur": [
+"yuru_kadin",
+1.05,
+0.7,
+1.1,
+1,
+0,
+0.9,
+3,
+-1,
+0.7
+],
+"kaynak": "o",
+"yetenek": [
+"Tedavi"
+],
+"tarz": "Sitemli ve net konuşur.",
+"iliski": {
+"savas": [
+40,
+"Yarım kalan sevda",
+"o"
+],
+"garip": [
+60,
+"Ablası sayar",
+"o"
+],
+"levent": [
+45,
+"İş arkadaşı",
+"o"
+]
+},
+"kiyafetler": [
+"zeynep"
+],
+"kadin": true
+},
+"riza": {
+"ad": "Rıza Tekin",
+"lakap": "Komiser Rıza",
+"yas": 48,
+"gorev": "Komiser",
+"kisilik": "Yorgun, dürüst, tecrübeli.",
+"gecmis": "Yirmi beş yıllık polis. Savaş’ın babasının dosyasını hâlâ kapatmadı.",
+"ses": [
+"s9",
+0.98,
+0.96,
+1.03
+],
+"yur": [
+"yuru_yorgun",
+1.18,
+0.6,
+0.4,
+0,
+3,
+0.65,
+6,
+0,
+0.4
+],
+"kaynak": "o",
+"yetenek": [
+"Soruşturma"
+],
+"tarz": "İma eder, sonunu söylemez.",
+"iliski": {
+"selin": [
+35,
+"Haber kaynağı",
+"o"
+],
+"savas": [
+5,
+"Göz hapsinde",
+"o"
+],
+"sami": [
+-45,
+"Peşinde",
+"o"
+]
+},
+"kiyafetler": [
+"riza"
+],
+"kadin": false
+},
+"okan": {
+"ad": "Okan Er",
+"lakap": "Polis Okan",
+"yas": 29,
+"gorev": "Devriye polisi",
+"kisilik": "Kuralcı, hevesli.",
+"gecmis": "Tayini yeni çıktı; mahalleyi tanımaya çalışıyor.",
+"ses": [
+"fettah",
+1.12,
+1.08,
+0.95
+],
+"yur": [
+"yuru",
+1.1,
+0.7,
+0.3,
+-3,
+0,
+1.0,
+8,
+-3,
+0.7
+],
+"kaynak": "o",
+"yetenek": [
+"Silah"
+],
+"tarz": "Kitap gibi konuşur.",
+"iliski": {},
+"kiyafetler": [
+"okan"
+],
+"kadin": false
+},
+"polis2": {
+"ad": "Murat Sezer",
+"lakap": "Polis Murat",
+"yas": 35,
+"gorev": "Devriye polisi",
+"kisilik": "Soğukkanlı.",
+"gecmis": "On yıllık ekip arabası şoförü.",
+"ses": [
+"fahrettin",
+0.94,
+1.0,
+1.02
+],
+"yur": [
+"yuru",
+0.96,
+0.9,
+0.6,
+0,
+1,
+0.85,
+10,
+0,
+0.5
+],
+"kaynak": "o",
+"yetenek": [
+"Sürüş"
+],
+"tarz": "Kısa komut verir.",
+"iliski": {},
+"kiyafetler": [
+"polis2"
+],
+"kadin": false
+},
+"memo": {
+"ad": "Memo Usta",
+"lakap": "Memo Usta",
+"yas": 52,
+"gorev": "Kebapçı",
+"kisilik": "Gür sesli, cömert.",
+"gecmis": "Ocağın başında otuz yıl. Veresiye defterini hiç açmadı.",
+"ses": [
+"s6",
+1.03,
+1.06,
+1.12
+],
+"yur": [
+"yuru_agir",
+1.1,
+1.0,
+1.8,
+-4,
+0,
+0.9,
+14,
+-2,
+0.8
+],
+"kaynak": "o",
+"yetenek": [
+"Yemek"
+],
+"tarz": "Buyur eder, yemekle avutur.",
+"iliski": {
+"savas": [
+55,
+"Esnaf",
+"o"
+]
+},
+"kiyafetler": [
+"memo"
+],
+"kadin": false
+},
+"selo": {
+"ad": "Berber Selo",
+"lakap": "Berber Selo",
+"yas": 38,
+"gorev": "Berber",
+"kisilik": "Durmadan konuşur, dedikodunun merkezidir.",
+"gecmis": "Dükkânı dedesinden kaldı.",
+"ses": [
+"s5",
+1.16,
+1.18,
+1.0
+],
+"yur": [
+"yuru_ikna",
+0.98,
+0.6,
+1.8,
+0,
+0,
+1.3,
+4,
+-1,
+1.4
+],
+"kaynak": "o",
+"yetenek": [
+"Dedikodu"
+],
+"tarz": "“Canım” der, nefes almadan anlatır.",
+"iliski": {
+"savas": [
+45,
+"Esnaf",
+"o"
+]
+},
+"kiyafetler": [
+"selo"
+],
+"kadin": false
+},
+"huseyin": {
+"ad": "Hüseyin Çelik",
+"lakap": "Bakkal Hüseyin",
+"yas": 58,
+"gorev": "Bakkal",
+"kisilik": "Titiz, hesabını bilir, gönlü geniş.",
+"gecmis": "Mahallenin ilk bakkalı.",
+"ses": [
+"dfki",
+1.0,
+1.04,
+0.97
+],
+"yur": [
+"yuru_yorgun",
+0.92,
+0.4,
+0.6,
+3,
+8,
+0.6,
+3,
+4,
+0.3
+],
+"kaynak": "o",
+"yetenek": [
+"Erzak"
+],
+"tarz": "Fiyattan, veresiyeden söz eder.",
+"iliski": {
+"mecit": [
+50,
+"Tavla rakibi",
+"o"
+],
+"savas": [
+60,
+"Esnaf",
+"o"
+]
+},
+"kiyafetler": [
+"huseyin"
+],
+"kadin": false
+},
+"nuri": {
+"ad": "Nuri Öztürk",
+"lakap": "Nuri Usta",
+"yas": 55,
+"gorev": "Oto tamircisi",
+"kisilik": "Aksi ama altın kalpli.",
+"gecmis": "Kırk yıllık usta. Sesinden motorun derdini anlar.",
+"ses": [
+"fettah",
+0.84,
+1.0,
+1.06
+],
+"yur": [
+"yuru_agir",
+1.02,
+0.7,
+0.6,
+6,
+8,
+0.75,
+7,
+3,
+0.4
+],
+"kaynak": "o",
+"yetenek": [
+"Tamir",
+"Modifiye"
+],
+"tarz": "Azarlar gibi sever.",
+"iliski": {
+"vedo": [
+65,
+"Ustası sayar",
+"o"
+],
+"savas": [
+55,
+"Esnaf",
+"o"
+]
+},
+"kiyafetler": [
+"nuri"
+],
+"kadin": false
+},
+"yusuf": {
+"ad": "İmam Yusuf",
+"lakap": "İmam Yusuf",
+"yas": 50,
+"gorev": "İmam",
+"kisilik": "Yumuşak huylu, ferasetli.",
+"gecmis": "Mahallenin barışını yıllardır o sağlar.",
+"ses": [
+"dfki",
+0.94,
+0.92,
+0.99
+],
+"yur": [
+"yuru",
+0.78,
+0.2,
+0.2,
+1,
+2,
+0.4,
+1,
+3,
+0.2
+],
+"kaynak": "o",
+"yetenek": [
+"Arabuluculuk"
+],
+"tarz": "Öğüt verir, dua eder.",
+"iliski": {
+"savas": [
+50,
+"Mahallenin imamı",
+"o"
+]
+},
+"kiyafetler": [
+"yusuf"
+],
+"kadin": false
+},
+"cemal": {
+"ad": "Cemal Şen",
+"lakap": "Taksici Cemal",
+"yas": 43,
+"gorev": "Taksici",
+"kisilik": "Geveze, pratik.",
+"gecmis": "Adana’nın bütün sokaklarını ezbere bilir.",
+"ses": [
+"fettah",
+1.03,
+1.16,
+1.05
+],
+"yur": [
+"yuru_rahat",
+0.9,
+0.8,
+1.6,
+2,
+5,
+0.95,
+8,
+0,
+0.9
+],
+"kaynak": "o",
+"yetenek": [
+"Yol bilgisi"
+],
+"tarz": "Yol ve müşteri anlatır.",
+"iliski": {
+"savas": [
+30,
+"Taksici",
+"o"
+]
+},
+"kiyafetler": [
+"cemal"
+],
+"kadin": false
+},
+"sukru": {
+"ad": "Muhtar Şükrü",
+"lakap": "Muhtar Şükrü",
+"yas": 60,
+"gorev": "Muhtar",
+"kisilik": "Uzlaştırıcı, biraz evhamlı.",
+"gecmis": "Dört dönemdir muhtar.",
+"ses": [
+"s8",
+0.82,
+1.0,
+1.0
+],
+"yur": [
+"yuru_yorgun",
+1.0,
+0.3,
+0.5,
+1,
+5,
+0.5,
+4,
+1,
+0.5
+],
+"kaynak": "o",
+"yetenek": [
+"Resmî işler"
+],
+"tarz": "Belge, dilekçe, tansiyon.",
+"iliski": {
+"yildirim": [
+-15,
+"Lamba kavgası",
+"o"
+],
+"savas": [
+30,
+"Muhtar",
+"o"
+]
+},
+"kiyafetler": [
+"sukru"
+],
+"kadin": false
+},
+"selin": {
+"ad": "Selin Aydın",
+"lakap": "Gazeteci Selin",
+"yas": 30,
+"gorev": "Gazeteci",
+"kisilik": "Cesur, ısrarcı.",
+"gecmis": "Sami Çetinkor’un peşinde bir haber kovalıyor.",
+"ses": [
+"s0",
+1.0,
+1.1,
+0.99
+],
+"yur": [
+"yuru_kadin",
+1.2,
+1.0,
+1.5,
+-2,
+0,
+1.2,
+5,
+-3,
+0.9
+],
+"kaynak": "o",
+"yetenek": [
+"Araştırma"
+],
+"tarz": "Soru üstüne soru sorar.",
+"iliski": {
+"riza": [
+35,
+"Haber kaynağı",
+"o"
+],
+"sami": [
+-50,
+"Haberini kovalıyor",
+"o"
+],
+"savas": [
+15,
+"Gazeteci",
+"o"
+]
+},
+"kiyafetler": [
+"selin"
+],
+"kadin": true
+},
+"battal": {
+"ad": "Battal Ağa",
+"lakap": "Battal Ağa",
+"yas": 51,
+"gorev": "Koğuşun eskisi",
+"kisilik": "Otoriter, adil.",
+"gecmis": "On sekiz yıldır içeride. Zahit’in zorbalığından bıktı.",
+"ses": [
+"s9",
+0.86,
+0.88,
+1.1
+],
+"yur": [
+"yuru_agir",
+0.88,
+0.9,
+0.4,
+1,
+4,
+0.6,
+11,
+1,
+0.3
+],
+"kaynak": "o",
+"yetenek": [
+"Koruma"
+],
+"tarz": "“Yeğenim” der, ağır konuşur.",
+"iliski": {
+"azad": [
+50,
+"Koğuş hukuku",
+"o"
+],
+"zahit": [
+-55,
+"Zorbalığından bıktı",
+"o"
+],
+"savas": [
+30,
+"Koğuş hukuku",
+"o"
+]
+},
+"kiyafetler": [
+"battal"
+],
+"kadin": false
+},
+"levent": {
+"ad": "Levent Arı",
+"lakap": "Doktor Levent",
+"yas": 42,
+"gorev": "Doktor",
+"kisilik": "Titiz, sır tutar.",
+"gecmis": "Soru sormadan tedavi eder.",
+"ses": [
+"s7",
+1.04,
+1.0,
+0.94
+],
+"yur": [
+"yuru",
+1.06,
+0.3,
+0.3,
+0,
+0,
+0.75,
+2,
+2,
+0.4
+],
+"kaynak": "o",
+"yetenek": [
+"Ameliyat"
+],
+"tarz": "Tıbbi ve mesafeli konuşur.",
+"iliski": {
+"zeynep": [
+45,
+"İş arkadaşı",
+"o"
+],
+"savas": [
+30,
+"Doktor",
+"o"
+]
+},
+"kiyafetler": [
+"levent"
+],
+"kadin": false
+},
+"sivil1": {
+"ad": "Hasan Koç",
+"lakap": "Hasan",
+"yas": 34,
+"gorev": "Mahalle sakini",
+"kisilik": "",
+"gecmis": "",
+"ses": [
+"fahrettin",
+1.0,
+1.0,
+1.0
+],
+"yur": [
+"yuru",
+1.0,
+0.7,
+0.8,
+1,
+2,
+0.9,
+4,
+1,
+0.7
+],
+"kaynak": "o",
+"yetenek": [],
+"tarz": "",
+"iliski": {},
+"kiyafetler": [
+"sivil1"
+],
+"kadin": false
+},
+"sivil2": {
+"ad": "Ramazan Yavuz",
+"lakap": "Ramazan",
+"yas": 62,
+"gorev": "Mahalle sakini",
+"kisilik": "",
+"gecmis": "",
+"ses": [
+"dfki",
+0.9,
+0.94,
+1.03
+],
+"yur": [
+"yuru_yorgun",
+0.98,
+0.3,
+0.5,
+4,
+10,
+0.5,
+1,
+2,
+0.3
+],
+"kaynak": "o",
+"yetenek": [],
+"tarz": "",
+"iliski": {},
+"kiyafetler": [
+"sivil2"
+],
+"kadin": false
+},
+"sivil3": {
+"ad": "Emre Doğan",
+"lakap": "Emre",
+"yas": 23,
+"gorev": "Mahalle sakini",
+"kisilik": "",
+"gecmis": "",
+"ses": [
+"s5",
+1.06,
+1.08,
+0.96
+],
+"yur": [
+"yuru_rahat",
+1.14,
+1.1,
+1.0,
+-1,
+1,
+1.2,
+6,
+3,
+1.2
+],
+"kaynak": "o",
+"yetenek": [],
+"tarz": "",
+"iliski": {},
+"kiyafetler": [
+"sivil3"
+],
+"kadin": false
+},
+"sivil4": {
+"ad": "İsmail Tan",
+"lakap": "İsmail",
+"yas": 52,
+"gorev": "Mahalle sakini",
+"kisilik": "",
+"gecmis": "",
+"ses": [
+"s8",
+0.96,
+0.98,
+1.0
+],
+"yur": [
+"yuru",
+0.9,
+0.6,
+1.3,
+-2,
+2,
+0.8,
+9,
+0,
+0.6
+],
+"kaynak": "o",
+"yetenek": [],
+"tarz": "",
+"iliski": {},
+"kiyafetler": [
+"sivil4"
+],
+"kadin": false
+},
+"kadin1": {
+"ad": "Hatice Korkmaz",
+"lakap": "Hatice",
+"yas": 31,
+"gorev": "Mahalle sakini",
+"kisilik": "",
+"gecmis": "",
+"ses": [
+"s0",
+0.94,
+1.02,
+1.03
+],
+"yur": [
+"yuru_kadin",
+1.0,
+0.6,
+1.0,
+1,
+1,
+0.8,
+3,
+1,
+0.6
+],
+"kaynak": "o",
+"yetenek": [],
+"tarz": "",
+"iliski": {},
+"kiyafetler": [
+"kadin1"
+],
+"kadin": true
+},
+"kadin2": {
+"ad": "Derya Uslu",
+"lakap": "Derya",
+"yas": 24,
+"gorev": "Mahalle sakini",
+"kisilik": "",
+"gecmis": "",
+"ses": [
+"s1",
+1.08,
+1.08,
+0.96
+],
+"yur": [
+"yuru_kadin",
+1.14,
+0.8,
+1.4,
+-1,
+0,
+1.1,
+4,
+0,
+1.2
+],
+"kaynak": "o",
+"yetenek": [],
+"tarz": "",
+"iliski": {},
+"kiyafetler": [
+"kadin2"
+],
+"kadin": true
+},
+"kadin3": {
+"ad": "Fadime Yılmaz",
+"lakap": "Fadime Teyze",
+"yas": 66,
+"gorev": "Mahalle sakini",
+"kisilik": "",
+"gecmis": "",
+"ses": [
+"s4",
+0.86,
+0.9,
+1.02
+],
+"yur": [
+"yuru_kadin",
+0.76,
+0.3,
+0.7,
+5,
+10,
+0.45,
+1,
+4,
+0.2
+],
+"kaynak": "o",
+"yetenek": [],
+"tarz": "",
+"iliski": {},
+"kiyafetler": [
+"kadin3"
+],
+"kadin": true
+},
+"dusman1": {
+"ad": "Haraççı",
+"lakap": "Haraççı",
+"yas": 30,
+"gorev": "Rakip çete üyesi",
+"kisilik": "",
+"gecmis": "",
+"ses": [
+"fettah",
+0.98,
+1.06,
+1.0
+],
+"yur": [
+"yuru_ikna",
+1.0,
+1.2,
+0.6,
+-2,
+0,
+1.1,
+11,
+-2,
+0.8
+],
+"kaynak": "o",
+"yetenek": [],
+"tarz": "",
+"iliski": {},
+"kiyafetler": [
+"dusman1"
+],
+"kadin": false
+},
+"dusman2": {
+"ad": "Haraççı",
+"lakap": "Haraççı",
+"yas": 30,
+"gorev": "Rakip çete üyesi",
+"kisilik": "",
+"gecmis": "",
+"ses": [
+"fahrettin",
+0.9,
+1.06,
+1.05
+],
+"yur": [
+"yuru_agir",
+1.0,
+1.3,
+0.8,
+1,
+2,
+0.9,
+14,
+1,
+0.6
+],
+"kaynak": "o",
+"yetenek": [],
+"tarz": "",
+"iliski": {},
+"kiyafetler": [
+"dusman2"
+],
+"kadin": false
+},
+"dusman3": {
+"ad": "Haraççı",
+"lakap": "Haraççı",
+"yas": 30,
+"gorev": "Rakip çete üyesi",
+"kisilik": "",
+"gecmis": "",
+"ses": [
+"s7",
+1.08,
+1.12,
+0.95
+],
+"yur": [
+"yuru_rahat",
+1.12,
+1.4,
+1.0,
+-3,
+1,
+1.3,
+9,
+-4,
+1.2
+],
+"kaynak": "o",
+"yetenek": [],
+"tarz": "",
+"iliski": {},
+"kiyafetler": [
+"dusman3"
+],
+"kadin": false
+},
+"dusman4": {
+"ad": "Haraççı",
+"lakap": "Haraççı",
+"yas": 30,
+"gorev": "Rakip çete üyesi",
+"kisilik": "",
+"gecmis": "",
+"ses": [
+"dfki",
+0.94,
+1.0,
+1.0
+],
+"yur": [
+"yuru_agir",
+0.92,
+0.9,
+0.5,
+0,
+0,
+0.7,
+12,
+-2,
+0.4
+],
+"kaynak": "o",
+"yetenek": [],
+"tarz": "",
+"iliski": {},
+"kiyafetler": [
+"dusman4"
+],
+"kadin": false
+}
 }

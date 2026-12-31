@@ -2,7 +2,7 @@ class_name Oyuncu extends Karakter
 static var ben:Oyuncu
 signal silah_degisti; signal etkilesim_degisti
 var kontrol:=true; var girdi:=Vector2.ZERO; var kos:=false; var oto_kos:=false; var ates:=false; var nisanli:=false; var siper:=false; var siper_n:=Vector3.ZERO; var ates_t:=0.0; var doldur_t:=0.0; var mermi_i:=0; var kullan_t:=0.0; var kullan_id:=""; var duruyor:=0.0; var etkilesim:Array=[]; var et_sayac:=0.0; var saglik_t:=0.0; var son_hasar:=0.0; var dus_hiz:=0.0; var yarali_t:=0.0; var iz_konum:=Vector3.ZERO; var komb:=0; var otur_yer=null; var hedef_isabet:=0.0; var hedef_oldu:=0.0
-func _init()->void: ben=self; kimlik="baran"; takim=1; gorunen="Baran"
+func _init()->void: ben=self; kimlik="savas"; takim=1; gorunen="Savaş"
 func _ready()->void: super(); add_to_group("karakter"); add_to_group("oyuncu"); collision_mask=1|2|4; vuruldum.connect(func(_a,_b): son_hasar=6.0; Kamera.ben.sars(.25); Hud.ben.hasar_goster())
 func kur()->void: model_kur(Durum.s.kiyafet); can=Durum.s.can; zirh=Durum.s.zirh; can_max=100; _esya_goster()
 func _esya_goster()->void:
@@ -14,6 +14,7 @@ func _esya_goster()->void:
 func tur()->String: return Veri.silah[silah_id].tur if silah_id!="" else ""
 func kusan(y:int)->void: # yuva seç; aynıysa bırak
 	if arac or doldur_t>0 or not kontrol: return
+	if Nufus.ben.silahsiz: Durum.bildir("Silahın emanette. Cezaevinde yumruğunla varsın."); return
 	var id:String=Durum.s.yuvalar[y]; if id==silah_id: id=""
 	silah_tak(id); Ses.efekt2("kusan",-8); silah_degisti.emit()
 func sarjor()->int: return int(Durum.s.silahlar.get(silah_id,0))

@@ -1,0 +1,44 @@
+@ y101 | Nesih'in Acısı | veren=nesih | kilit=3 | odul=500
+konus nesih @mezarlik_on | metin=Mezarlıkta Nesih'le konuş | muzik=dram
+  nesih(uzgun): Hanım burada yatıyor. Karanfil severdi. Her gün getiriyorum.
+  savas: Başın sağ olsun Nesih abi. Kim yaptı?
+  nesih(kizgin): Ozi. Ben evde yoktum. Keşke... Keşke olsaydım.
+  ? Hesabını soracağız => Bu hesap artık benim de hesabım. {iliski savas nesih 20; iliski savas ozi -15; karar nesih hesap}
+  > nesih(yorgun): Ben kan istemiyorum Savaş. Adını duyunca titremesinler istiyorum, o kadar.
+  ? Komisere gidelim => Rıza komisere gidelim. Mahkeme görsün. {iliski savas nesih 10; iliski savas riza 10; karar nesih adalet}
+  > nesih: Delil dediler. Bıçağı dediler. Bul onu, giderim.
+git @Depo~7_on | metin=Ozi'nin adamlarının takıldığı depoya git | r=12
+dusman 4 @Depo~7_on | silah=tabanca_9mm,yok,bicak | can=65 | metin=Ozi'nin adamlarını dağıt
+topla @Depo~7_ic | esya=canta | al=Çantayı al | metin=Depoda Ozi'ye ait bir iz ara
+ara ozi | metin=Çantadaki telefon çalıyor
+  ozi: Kokuyu aldın demek. Kadın da böyle meraklıydı.
+  savas(kizgin): Saklandığın delikten çık Ozi.
+  ozi(mutlu): Çıkacağım. Önce iki kardeşim var, Cengo'yla Burak. Onların sırası.
+konus nesih @mezarlik_on | metin=Bulduklarını Nesih'e götür
+  nesih(uzgun): Bu onun yüzüğü. Bu hanımın yüzüğü Savaş.
+  savas: Yanında kalsın abi.
+  nesih(yorgun): Bu gece ilk defa uyurum belki. Allah razı olsun.
+iliski savas nesih 15
+
+@ y102 | Diplomasi | veren=cengo | kilit=8 | once=y101 | odul=900
+konus cengo,burak @park | metin=Parkta Cengo ve Burak'la konuş
+  cengo(korkmus): Şimdi şöyle ki, Ozi haber yollamış. Bu gece parka gelecekmiş. Bizim için.
+  burak(kizgin): Gelsin! Ben ona gösterecem! Yani sen göster abi, ben arkadan bakayım!
+  savas: Niye taktı size?
+  cengo(uzgun): Nesih'in evinde onu gören biziz. Sustuk. Susmak da bir suçmuş Savaş.
+  ? Artık susmayacaksınız => Bu iş bitince Nesih'e her şeyi anlatacaksınız. {karar kardesler_nesih anlat; iliski savas cengo 10}
+  > burak(uzgun): Anlatırız abi. Ben her gece rüyamda görüyom zaten.
+  ? Şimdi sırası değil => Önce sağ kalalım. Arkama geçin. {karar kardesler_nesih sus}
+  > cengo: Sağ kalırsak konuşuruz, doğru.
+ekip cengo,burak
+dusman 4 @park | silah=tabanca_9mm,yok,makineli_eski | can=70 | saldir=1 | metin=Kardeşleri koru | koru=cengo,burak
+dusman 3 @park | reis=ozi | silah=makineli,tabanca_9mm | can=85 | saldir=1 | metin=Ozi geldi | koru=cengo,burak
+konus cengo,burak,nesih @park | metin=Nesih geldi, onunla konuş | muzik=dram
+  nesih(yorgun): Bitti mi Savaş?
+  savas: Bitti abi.
+  burak(uzgun): Nesih abi, biz o gün gördük. Korktuk, sustuk. Vur bana, hak ettim.
+  nesih(uzgun): Vurmam. Hanım seni severdi, Burak. Kırıntını toplardı arkandan. Gelin, beraber gidelim yanına.
+iliski nesih cengo 40
+iliski nesih burak 45
+iliski savas nesih 15
+dagit cengo,burak

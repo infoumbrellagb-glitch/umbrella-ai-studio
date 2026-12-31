@@ -4,7 +4,7 @@ var mod:="bekle"; var hedef_p:=Vector3.ZERO; var hedef_k:Karakter; var yol:Packe
 var gorus_t:=0.0; var ates_t:=1.0; var seri:=0; var strafe:=0.0; var sarj:=0; var dold_t:=0.0; var son_gorulen:=Vector3.ZERO; var gordu:=false; var uyari:=0.0; var siper_p=null; var isabet_o:=.3; var kork_t:=0.0; var otur_y=null; var sohbet_t:=0.0; var ruh:="sakin"; var bas_t:=0.0; var uzak_a:=false; var esas_silah:=""; var bolge_yc:=999.0; var ev_p:=Vector3.ZERO; var konusmada:=false; var gan:=[]; var arac_hedef:Arac; var ilgi:Karakter; var kaldir_t:=0.0; var devriye:Array=[]
 func kur(id:String,m:String="")->Npc: kimlik=id; gorunen=Veri.sakin_adi(id); model_ad=m if m!="" else str(Durum.s.kisi_kiyafet.get(id,id)); return self
 func _ready()->void:
-	super(); add_to_group("karakter"); model_kur(model_ad); collision_mask=1|2|4; yurume={"haydar":"yuru_agir","dozer":"yuru_agir","dursun":"yuru_yorgun","huseyin":"yuru_yorgun","sivil2":"yuru_yorgun","kadin3":"yuru_yorgun","tayfun":"yuru_rahat","kerem":"yuru_ikna","cakal":"yuru_rahat","ercan":"yuru_rahat","sansar":"yuru_cekingen","ufuk":"yuru_rahat","volkan":"yuru_cekingen"}.get(kimlik,"yuru_kadin" if Veri.kisi.get(kimlik,{}).get("kadin",false) else ["yuru","yuru_rahat"].pick_random()); ap.seek(randf()*3); vuruldum.connect(_vuruldu)
+	super(); add_to_group("karakter"); model_kur(model_ad); collision_mask=1|2|4; ap.seek(randf()*3); vuruldum.connect(_vuruldu)
 func konusulur()->bool: return not olu and not yarali and takim!=2 and not konusmada and mod not in["kac","savas"]
 func yerlestir(p:Vector3,y:=0.0)->Npc: global_position=p; yon=y; rotation.y=y; ev_p=p; velocity=Vector3.ZERO; return self
 func otur(o:Array,k:="")->void: mod="sabit"; otur_y=o; global_position=Vector3(o[0],o[1]-.47*olcek,o[2]); yon=o[3]; rotation.y=yon; sabit=k if k!="" else ["otur","otur_konus","otur_konus2" if false else "otur"].pick_random(); oynat(sabit,.4); kapsul.set_deferred("disabled",true)
@@ -108,7 +108,7 @@ func _yuru(dt:float)->Vector3:
 			else: global_position+=Vector3(randf_range(-.4,.4),.05,randf_range(-.4,.4))
 			_yol(hedef_p)
 		son_p=global_position; takili=0
-	return d.normalized()*hiz_k
+	return d.normalized()*hiz_k*(float(poz.yur[1]) if hiz_k<1.6 and poz.yur.size()>1 else 1.0)
 func _sonraki_gez()->void: _yol(Nufus.ben.kaldirim_noktasi(global_position)); hiz_k=randf_range(1.0,1.4)
 func _takip(dt:float)->Vector3:
 	if hedef_k==null or not is_instance_valid(hedef_k): mod="bekle"; return Vector3.ZERO
@@ -167,7 +167,7 @@ func _savas(dt:float)->Vector3:
 		hiz_k=4.7; return _yuru(dt)
 	if yk:
 		if u<1.5: 
-			ates_t-=dt; if ates_t<=0 and tek<=0: ates_t=randf_range(.9,1.7); bir_kez("yumruk" if randf()<.7 else "tekme",2.0,.8); get_tree().create_timer(.28).timeout.connect(func(): if not olu and is_instance_valid(self): Silahli.yakin(self,1.7,(9.0 if silah_id=="" else 17.0)*(1.6 if kimlik in["dozer","haydar","kerem"] else 1.0)))
+			ates_t-=dt; if ates_t<=0 and tek<=0: ates_t=randf_range(.9,1.7); bir_kez("yumruk" if randf()<.7 else "tekme",2.0,.8); get_tree().create_timer(.28).timeout.connect(func(): if not olu and is_instance_valid(self): Silahli.yakin(self,1.7,(9.0 if silah_id=="" else 17.0)*float(Veri.kisi.get(kimlik,{}).get("sv",{}).get("guc",1.0))))
 			return Vector3.ZERO
 		yol_t-=dt; if yol_t<=0 or yol.size()==0: _yol(hp)
 		hiz_k=4.4; return _yuru(dt)
@@ -177,7 +177,7 @@ func _savas(dt:float)->Vector3:
 	if gordu and dold_t<=0 and ates_t<=0 and poz.nisan>.8:
 		if sarj<=0: dold_t=v.doldur; Ses.efekt("doldur",global_position,-4,"Silah"); siper_p=null
 		else:
-			sarj-=1; seri+=1; var zor:=(2.6 if takim==2 else (1.7 if kimlik=="volkan" else 2.4))*(1+hedef_k.velocity.length()*.16)*(1.35 if hedef_k.comel>0 else 1.0)+u*.02
+			sarj-=1; seri+=1; var zor:=float(Veri.kisi.get(kimlik,{}).get("sv",{}).get("nisan",2.6 if takim==2 else 2.4))*_dost_etki()*(1+hedef_k.velocity.length()*.16)*(1.35 if hedef_k.comel>0 else 1.0)+u*.02
 			Silahli.ates_et(self,hedef_k.global_position+Vector3(0,(1.1 if hedef_k.comel==0 else .55)*hedef_k.olcek,0),zor); ates_t=60.0/v.rpm; if seri>=(randi_range(3,6) if v.oto else 1): seri=0; ates_t=randf_range(.7,1.7) if v.oto else randf_range(.55,1.3)
 	if not gordu:
 		yol_t-=dt; if yol_t<=0 or yol.size()==0: _yol(son_gorulen if gordu or randf()<.5 else hp)
@@ -192,6 +192,14 @@ func _savas(dt:float)->Vector3:
 		if siper_p!=null: _yol(siper_p)
 	if siper_p!=null and yol.size()>0: hiz_k=2.6; return _yuru(dt)
 	return Vector3.ZERO
+func _dost_etki()->float: # yanında yakın dostu olan iyi, arası bozuk olan kötü nişan alır; hasmına karşı bilenir
+	if takim!=1: return 1.0
+	var c:=1.0
+	for e in Nufus.ben.ekip:
+		if e!=self and is_instance_valid(e) and not e.olu and e.global_position.distance_to(global_position)<14: var p:=Durum.iliski(kimlik,e.kimlik); if p>=70: c-=.10
+		elif e!=self and is_instance_valid(e) and Durum.iliski(kimlik,e.kimlik)<=-15: c+=.12
+	if hedef_k and is_instance_valid(hedef_k) and Durum.iliski(kimlik,hedef_k.kimlik)<=-50: c-=.12
+	return clampf(c,.65,1.4)
 func _siper_bul(teh:Vector3)->Variant:
 	var sp:=get_world_3d().direct_space_state
 	for i in 8:

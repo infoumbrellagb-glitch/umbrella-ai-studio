@@ -3,7 +3,7 @@ class_name Ekranlar extends CanvasLayer
 static var ben:Ekranlar
 static var isaret=null # oyuncunun haritada koyduğu işaret
 const MULK:=[["ev_tayfun_ust","Yukarı Hürriyet'te Daire",85000,"ev","ev_0_140_1_kapi"],["villa2","Villa",650000,"ev","villa2_on"],["garaj0","Tek Araçlık Garaj",18000,"garaj","garaj0_on"],["garaj1","Köşe Garaj",24000,"garaj","garaj1_on"],["garaj2","Geniş Garaj",38000,"garaj","garaj2_on"]]
-const HIKAYE:=["baran","tayfun","kerem","haydar","volkan","poyraz","dursun","meryem","elif","zeynep","riza","okan","polis2","memo","selo","huseyin","nuri","suat","halil","cevdet","cakal","sansar","metin","dozer","nizam","ercan","ufuk","yusuf","cemal","sukru","selin","battal","levent"]
+const HIKAYE:=["savas","cio","ozgur","cihat","cengo","burak","tumer","anafor","berto","vedo","bilo","garip","nesih","cabbar","cemo","azad","ozi","zahit","sero","salih","gokhan","irfo","yildirim","kararli","sami","avukat","mecit","bengu","necip","emre","meryem","elif","zeynep","riza","okan","polis2","memo","selo","huseyin","nuri","yusuf","cemal","sukru","selin","levent","battal","cevdet","cakal","sansar","metin","dozer"]
 var kok:Control
 var govde:Control
 var acik:=""
@@ -320,7 +320,7 @@ func _process(d:float)->void:
 		v3_kam.look_at(m)
 		if v3_model is Karakter: v3_model._yuz(d)
 # ------------------------------------------------ karakterler
-var k_sec:="baran"
+var k_sec:="savas"
 var k_sekme:="Bilgi"
 func _karakterler()->void:
 	_cerceve("Karakterler")
@@ -339,12 +339,12 @@ func _karakterler()->void:
 	orta.add_child(_vitrin("kisi"))
 	var K:Dictionary=Veri.kisi[k_sec]
 	var kiy:Array=K.kiyafetler
-	var gy:String=str(Durum.s.kiyafet if k_sec=="baran" else Durum.s.kisi_kiyafet.get(k_sec,k_sec))
+	var gy:String=str(Durum.s.kiyafet if k_sec=="savas" else Durum.s.kisi_kiyafet.get(k_sec,k_sec))
 	var m:=Karakter.new()
 	m.kimlik=k_sec
 	v3.add_child(m)
 	m.model_kur(gy)
-	m.oynat("dur_bak" if k_sec!="baran" else "dur",0)
+	m.oynat("dur_bak" if k_sec!="savas" else "dur",0)
 	v3_model=m
 	for mi in m.model.find_children("*","MeshInstance3D",true,false): mi.visibility_range_end=0
 	var z:=HSlider.new()
@@ -370,12 +370,15 @@ func _karakterler()->void:
 	match k_sekme:
 		"Bilgi":
 			r.add_child(UI.paragraf(K.kisilik,23,UI.KIRIK))
+			if str(K.get("kaynak","o"))=="o": r.add_child(UI.paragraf("Bu kişinin hikâyesi oyuna özgüdür.",17))
+			if str(K.get("tarz",""))!="": r.add_child(UI.paragraf("Konuşması: "+K.tarz,20))
 			if K.yetenek.size()>0: r.add_child(UI.paragraf("Yetenekler: "+", ".join(K.yetenek)))
 			var e:=Nufus.ben.ekip_uyesi(k_sec) if Nufus.ben and is_instance_valid(Nufus.ben) else null
-			var c:=Oyuncu.ben.can if k_sec=="baran" and not menu_kipi else (e.can if e else 100.0)
+			var c:=Oyuncu.ben.can if k_sec=="savas" and not menu_kipi else (e.can if e else 100.0)
 			_olcu(r,"Sağlık",c)
+			if k_sec!="savas": _olcu(r,"İlişki",(Durum.iliski("savas",k_sec)+100)/2.0)
 			if Durum.s.sadakat.has(k_sec): _olcu(r,"Sadakat",Durum.s.sadakat[k_sec])
-			if k_sec=="baran": _olcu(r,"İtibar",clampf((Durum.s.itibar+100)/2.0,0,100))
+			if k_sec=="savas": _olcu(r,"İtibar",clampf((Durum.s.itibar+100)/2.0,0,100))
 		"Geçmiş":
 			r.add_child(UI.paragraf(K.gecmis,23,UI.KIRIK))
 			for h in Durum.s.hafiza.get(k_sec,[]): r.add_child(UI.paragraf("• "+{"kaldirdin":"Yaralıyken onu yerden kaldırdın.","karar_iyi":"Verdiğin bir kararı takdir etti.","karar_kotu":"Verdiğin bir karara gücendi."}.get(h,h)))
@@ -383,17 +386,27 @@ func _karakterler()->void:
 			var il=K.iliski
 			if il==null or il.is_empty(): r.add_child(UI.paragraf("Bilinen bir yakını yok."))
 			else:
-				for q in il: r.add_child(UI.paragraf("%s: %s"%[Veri.ad(q),il[q]],23,UI.KIRIK))
+				var ids:Array=il.keys()
+				ids.sort_custom(func(x,y): return absi(Durum.iliski(k_sec,x))>absi(Durum.iliski(k_sec,y)))
+				for q in ids:
+					var p:=Durum.iliski(k_sec,q)
+					var hb:=UI.hk(8)
+					var e1:=UI.etiket(Veri.ad(q),21,UI.KIRIK)
+					e1.size_flags_horizontal=Control.SIZE_EXPAND_FILL
+					hb.add_child(e1)
+					hb.add_child(UI.etiket(Durum.iliski_adi(p),20,Color(.95,.42,.36) if p<=-15 else (Color(.55,.85,.5) if p>=40 else UI.KEHRIBAR)))
+					r.add_child(hb)
+					if p==int(il[q][0]): r.add_child(UI.paragraf(il[q][1],18))
 	r.add_child(UI.etiket("Kıyafet",26,UI.KEHRIBAR,"700"))
 	var gr:=GridContainer.new()
 	gr.columns=2
 	gr.add_theme_constant_override("h_separation",8)
 	gr.add_theme_constant_override("v_separation",8)
 	for i in kiy.size():
-		var sahip:bool=k_sec!="baran" or kiy[i] in Durum.s.kiyafetler
+		var sahip:bool=k_sec!="savas" or kiy[i] in Durum.s.kiyafetler
 		var ad:String=["Günlük","Sokak","Ağır","Eski günler"][i] if kiy.size()>1 else "Günlük"
 		var b:=UI.dugme(ad if sahip else ad+" (Pazar)",func():
-			if k_sec=="baran":
+			if k_sec=="savas":
 				Durum.s.kiyafet=kiy[i]
 				if not menu_kipi: Oyuncu.ben.kur_kiyafet()
 			else:
@@ -542,7 +555,7 @@ func _gorevler()->void:
 	var n:Dictionary={}
 	for q in Veri.yan_sira:
 		var g:Dictionary=Veri.gorevler[q]
-		if q in Durum.s.biten or n.has(g.veren) or Durum.s.biten.size()<int(g.get("kilit",0)): continue
+		if q in Durum.s.biten or n.has(g.veren) or Durum.s.biten.size()<int(g.get("kilit",0)) or (g.has("once") and not g.once in Durum.s.biten): continue
 		n[g.veren]=1
 		var b:=UI.dugme("%s\n%s"%[g.ad,Veri.ad(g.veren)],func():
 			var p=_kisi_yeri(g.veren)
@@ -765,13 +778,13 @@ func _basarisizlik()->void:
 		Gorev.ben.vazgec(),23))
 # ------------------------------------------------ dükkânlar
 static func dukkan(id:String)->String:
-	return {"huseyin":"Alışveriş yap","memo":"Yemek söyle","dursun":"Bir şeyler iste","selo":"Tıraş ol","nuri":"Garaja bak","levent":"Muayene ol","zeynep":"Muayene ol","selin":"","metin":"Mallara bak","cemal":"Taksiye bin"}.get(id,"")
+	return {"huseyin":"Alışveriş yap","memo":"Yemek söyle","mecit":"Bir şeyler iste","selo":"Tıraş ol","nuri":"Garaja bak","levent":"Muayene ol","zeynep":"Muayene ol","selin":"","metin":"Mallara bak","cemal":"Taksiye bin"}.get(id,"")
 var d_kim:=""
 func dukkan_ac(id:String)->void:
 	d_kim=id
 	ac({"nuri":"garaj","cemal":"taksi"}.get(id,"dukkan"))
 func _dukkan()->void:
-	_cerceve({"huseyin":"Öz Hürriyet Bakkaliyesi","memo":"Memo Usta Kebap","dursun":"Dostlar Kahvehanesi","selo":"Berber Selo","levent":"Muayene","zeynep":"Muayene","metin":"Metin'in Deposu","pazar":"Pazar: Giyim","galeri":"Kardeşler Oto Galeri","benzin":"Çukurova Petrol"}.get(d_kim,"Dükkân"))
+	_cerceve({"huseyin":"Öz Hürriyet Bakkaliyesi","memo":"Memo Usta Kebap","mecit":"Dostlar Kahvehanesi","selo":"Berber Selo","levent":"Muayene","zeynep":"Muayene","metin":"Metin'in Deposu","pazar":"Pazar: Giyim","galeri":"Kardeşler Oto Galeri","benzin":"Çukurova Petrol"}.get(d_kim,"Dükkân"))
 	var l:=_sutun()
 	var al:=func(ad:String,f:int,uy:Callable,kapali:=false):
 		var b:=UI.dugme("%s    %s"%[ad,Veri.para(f)],func():
@@ -789,7 +802,7 @@ func _dukkan()->void:
 		"memo":
 			al.call("Adana kebap, burada",Veri.esya.kebap[2],func(): o.can=minf(o.can_max,o.can+45); Ses.efekt2("ye",-4),o.can>=o.can_max)
 			al.call("Paket yaptır",Veri.esya.kebap[2]+20,func(): Durum.esya_ekle("kebap"))
-		"dursun":
+		"mecit":
 			al.call("Çay",10,func(): o.can=minf(o.can_max,o.can+4); Ses.efekt2("bardak",-4))
 			al.call("Ekibe çay ısmarla",60,func():
 				for e in Nufus.ben.ekip: if is_instance_valid(e): Durum.sadakat(e.kimlik,1)
@@ -799,7 +812,7 @@ func _dukkan()->void:
 		"selo":
 			al.call("Sakal tıraşı",150,func(): Durum.itibar(1); Durum.bildir("Sıhhatler olsun."))
 			al.call("Saç sakal, komple",300,func():
-				var k:Array=Veri.kisi.baran.kiyafetler
+				var k:Array=Veri.kisi.savas.kiyafetler
 				Durum.itibar(2)
 				for q in k: if q in Durum.s.kiyafetler and q!=Durum.s.kiyafet: Durum.s.kiyafet=q; break
 				o.kur_kiyafet())
@@ -810,7 +823,7 @@ func _dukkan()->void:
 			for m in Veri.mermi_fiyat: al.call("%s ×%d"%[Veri.mermi_fiyat[m][0],Veri.mermi_fiyat[m][1]],Veri.mermi_fiyat[m][2],func(): Durum.mermi_ekle(m,Veri.mermi_fiyat[m][1]))
 			for id in ["yelek","kask","canta","susturucu","durbun"]: al.call(Veri.esya[id][0],Veri.esya[id][2],func(): Durum.esya_ekle(id))
 		"pazar":
-			var k:Array=Veri.kisi.baran.kiyafetler
+			var k:Array=Veri.kisi.savas.kiyafetler
 			for i in range(1,k.size()): al.call(["","Sokak takımı","Ağır takım","Eski günler"][i],[0,1200,3500,900][i],func():
 				Durum.s.kiyafetler.append(k[i])
 				Durum.s.kiyafet=k[i]

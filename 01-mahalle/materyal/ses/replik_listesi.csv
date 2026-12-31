@@ -1,0 +1,808 @@
+﻿Klasör;Dosya adı;Karakter;Duygu;Söz;Kayıt geldi mi
+anafor;g101_21.wav;Anafor;kizgin;Abi lafı dolandırmayalım! Kurt Cevdet esnaftan haraç kesiyor! Kendi mahallemizde abi!;hayır
+anafor;g101_28.wav;Anafor;kizgin;Plan yapa yapa mahalle gitti be abi!;hayır
+anafor;g101_30.wav;Anafor;heyecan;Heh! Abi sen otur, ben hallederim!;hayır
+anafor;g102_42.wav;Anafor;kizgin;Abi içeride ses var! Sen dur, ben hallederim!;hayır
+anafor;g102_46.wav;Anafor;;Gidelim, alalım ağzından lafı!;hayır
+anafor;g102_50.wav;Anafor;mutlu;Bak abi, ben bakarım! Bakmak benim işim!;hayır
+anafor;g107_118.wav;Anafor;;Berto haklı abi! Mallarını taşıyan araç her akşam Çarşı'dan geçiyor. Ben hallederim!;hayır
+anafor;g110_164.wav;Anafor;mutlu;Abi sen ne diyon? Ben hallederim bile demiyom, yürü!;hayır
+anafor;gn_anafor_selam_0.wav;Anafor;;Abi! Hoş geldin abi! Kim ne yaptı, söyle!;hayır
+anafor;gn_anafor_selam_1.wav;Anafor;;Abi ben buradayım! Hazırım! Neye hazırım bilmiyorum ama hazırım!;hayır
+anafor;gn_anafor_hal_0.wav;Anafor;;Bomba gibiyim abi! Sabah torbayı patlattım!;hayır
+anafor;gn_anafor_hal_1.wav;Anafor;;Canım sıkkın abi! Üç gündür kimse bana bir şey hallettirmedi!;hayır
+anafor;gn_anafor_sohbet_0.wav;Anafor;;Şu Çakal'ı bir elime geçirsem abi! Bir elime! Tek elim yeter!;hayır
+anafor;gn_anafor_sohbet_1.wav;Anafor;;Berto benim için kapı kırdı abi. Kapı açıkmış. Olsun!;hayır
+anafor;gn_anafor_sohbet_2.wav;Anafor;;Musluğu ben hallederim dedim, anneannemin evi su altında kaldı abi.;hayır
+anafor;gn_anafor_sohbet_3.wav;Anafor;;Dün biri bana ters baktı! Meğer gözü öyleymiş, özür diledim!;hayır
+anafor;gn_anafor_sohbet_4.wav;Anafor;;Abi ben plan yapmayı bilmem! Bana duvarı göster, ben geçerim!;hayır
+anafor;gn_anafor_tamam_0.wav;Anafor;;Abi sen dur, ben hallederim!;hayır
+anafor;gn_anafor_tamam_1.wav;Anafor;;Yürü abi! Nereye gidiyoruz? Fark etmez, yürü!;hayır
+anafor;gn_anafor_red_0.wav;Anafor;;Yok abi! Bana güvenmiyorsan bu sefer sen hallet!;hayır
+anafor;gn_anafor_veda_0.wav;Anafor;;Bir şey olursa ilk beni ara abi! İlk beni!;hayır
+anafor;gn_anafor_telefon_0.wav;Anafor;;Alo abi! Söyle adresi, çıktım bile!;hayır
+anafor;gn_anafor_arac_0.wav;Anafor;;Bas abi bas! Uyuyakaldım burada!;hayır
+anafor;gn_anafor_arac_1.wav;Anafor;;Şu öndeki sinyal vermedi abi! İneyim halledeyim mi?;hayır
+anafor;gn_anafor_gece_0.wav;Anafor;;Gece olunca elim kaşınıyor abi!;hayır
+anafor;gn_anafor_yagmur_0.wav;Anafor;;Yağmur mağmur dinlemem abi!;hayır
+anafor;gn_anafor_hafiza_kaldir_0.wav;Anafor;;Beni yerden kaldırdın ya abi, bu can artık ortak!;hayır
+anafor;gn_anafor_hafiza_kotu_0.wav;Anafor;;O gün bana bağırdın abi! Ben de bağırdım ama ben hep bağırırım!;hayır
+anafor;gn_anafor_gordum_0.wav;Anafor;;Geldiler abi! Ben hallederim!;hayır
+anafor;gn_anafor_yarali_0.wav;Anafor;;Abi! Bunu halledemedim abi!;hayır
+anafor;gn_anafor_tesekkur_0.wav;Anafor;;Sağ ol abi! Kaldığım yerden devam!;hayır
+avukat;g112_212.wav;Avukat;;Sayın müvekkilim. Size bir iyi, bir kötü haberim var. İyisi, delil yok. Bu akşam çıkıyorsunuz.;hayır
+avukat;g112_214.wav;Avukat;;Sami Çetinkor da bunu biliyor. İçeri para girmiş. Kime gittiğini hukuken söyleyemem, ama gardiyanların ayakkabısına bakın derim.;hayır
+avukat;gn_avukat_selam_0.wav;Avukat;;Sayın müvekkilim. Ya da müstakbel müvekkilim diyelim.;hayır
+avukat;gn_avukat_selam_1.wav;Avukat;;Merhaba. Bu görüşme şimdilik ücretsizdir.;hayır
+avukat;gn_avukat_hal_0.wav;Avukat;;Davalar bol, vicdan az. Dengeyi vekâlet ücreti kuruyor.;hayır
+avukat;gn_avukat_sohbet_0.wav;Avukat;;Konuşmadığınız her kelime lehinize delildir. Lütfen susunuz.;hayır
+avukat;gn_avukat_sohbet_1.wav;Avukat;;Elif Hanım çok yetenekli bir stajyer. Bana itiraz ediyor, üstelik haklı.;hayır
+avukat;gn_avukat_sohbet_2.wav;Avukat;;Hukuken cevap veremem ama kaşımı kaldırabilirim. Bakınız.;hayır
+avukat;gn_avukat_telefon_0.wav;Avukat;;Avukatlık bürosu, buyurunuz.;hayır
+avukat;gn_avukat_veda_0.wav;Avukat;;Kartım sizde mevcut. Kaybetmeyiniz.;hayır
+azad;g111_195.wav;Azad;;Savaş Karahan sensin. Namın senden önce geldi kurban.;hayır
+azad;g111_197.wav;Azad;;Azad. Zahit'e boyun eğmeyen iki kişiden biri. Öteki de sen olacaksın, gözünden belli.;hayır
+azad;g111_199.wav;Azad;mutlu;Daya kurban. Bu sırt seni yere düşürmez.;hayır
+azad;g111_201.wav;Azad;;Doğrusunu yaparsın. Beni avluda tanırsın.;hayır
+azad;g111_203.wav;Azad;kizgin;Selam insana verilir Zahit.;hayır
+azad;g111_209.wav;Azad;yorgun;Dedim ya kurban, avluda tanırsın diye.;hayır
+azad;g112_222.wav;Azad;;Biliyorum kurban. Bu gece Zahit'in gecesi. Ben buradayım.;hayır
+azad;g112_225.wav;Azad;yorgun;Bitti kurban. Avluda ilk defa güneş var.;hayır
+azad;g112_227.wav;Azad;mutlu;Senin kapın. Adresi biliyorum: Hürriyet Mahallesi, dost sokağı.;hayır
+azad;gn_azad_selam_0.wav;Azad;;Hoş geldin kurban. Gözüm yoldaydı.;hayır
+azad;gn_azad_selam_1.wav;Azad;;Gel kurban, gölgesi olan yere otur.;hayır
+azad;gn_azad_hal_0.wav;Azad;;Şükür kurban. Duvarsız uyumaya alışıyorum.;hayır
+azad;gn_azad_hal_1.wav;Azad;;İyiyim. Kapıyı açık görünce hâlâ şaşırıyorum.;hayır
+azad;gn_azad_sohbet_0.wav;Azad;;Avluda güneş on iki dakika dururdu. Burada bütün gün duruyor kurban.;hayır
+azad;gn_azad_sohbet_1.wav;Azad;;Zahit'in korkusu yüksek sesindeydi. Bağıran adam korkar.;hayır
+azad;gn_azad_sohbet_2.wav;Azad;;Battal Ağa'ya mektup yazdım. Mahallenin kokusunu sordu, simit dedim.;hayır
+azad;gn_azad_sohbet_3.wav;Azad;;Mapusta dost, ekmekten önce gelir. Dışarıda da öyle olsun.;hayır
+azad;gn_azad_tamam_0.wav;Azad;;Sırtın bende kurban, yürü.;hayır
+azad;gn_azad_tamam_1.wav;Azad;;Senin yolun benim yolum.;hayır
+azad;gn_azad_red_0.wav;Azad;;Gönlüm kırık kurban. Bugün gelmem.;hayır
+azad;gn_azad_veda_0.wav;Azad;;Yolun aydınlık olsun kurban.;hayır
+azad;gn_azad_telefon_0.wav;Azad;;Buyur kurban, canım feda.;hayır
+azad;gn_azad_telefon_1.wav;Azad;;Azad burada. Söyle.;hayır
+azad;gn_azad_arac_0.wav;Azad;;Rüzgâr yüzüme vuruyor ya kurban, bu bana yeter.;hayır
+azad;gn_azad_arac_1.wav;Azad;;Ağır sür. Bakılacak çok şey var.;hayır
+azad;gn_azad_gece_0.wav;Azad;;Gökyüzü ne büyükmüş kurban. İçeride bir avuçtu.;hayır
+azad;gn_azad_yagmur_0.wav;Azad;;Yağsın kurban. Üç yıl camdan seyrettim.;hayır
+azad;gn_azad_hafiza_kaldir_0.wav;Azad;;Avluda da sen kaldırdın beni, burada da. Hakkın ödenmez.;hayır
+azad;gn_azad_hafiza_kotu_0.wav;Azad;;O günkü sözün içimde durur kurban. Ama dostluk daha büyük.;hayır
+azad;gn_azad_gordum_0.wav;Azad;;Geliyorlar kurban! Sırtını bana ver!;hayır
+azad;gn_azad_yarali_0.wav;Azad;;Düştüm kurban! Elini ver!;hayır
+azad;gn_azad_tesekkur_0.wav;Azad;;Var ol kurban. Daha dağ gibiyim.;hayır
+battal;g111_192.wav;Battal Ağa;;Otur yeğenim. Ben Battal. Babanı da misafir ettik burada, adam gibi adamdı.;hayır
+battal;g111_194.wav;Battal Ağa;supheli;Boş. Ama koridorun öbür ucu Zahit Ağa'nın. Oraya selam vermeden geçme derler. Ben vermem.;hayır
+battal;g112_223.wav;Battal Ağa;;On sekiz yıldır bu adamı seyrettim. Bu gece seyretmeyeceğim. Kapıyı ben tutarım yeğenim.;hayır
+battal;gn_battal_selam_0.wav;Battal Ağa;;Otur yeğenim. Koğuşta ayakta durulmaz.;hayır
+battal;gn_battal_hal_0.wav;Battal Ağa;;On sekiz yıl. Saymayı bıraktım.;hayır
+battal;gn_battal_sohbet_0.wav;Battal Ağa;;İçeride üç şey önemlidir. Çay, tespih, bir de söz.;hayır
+battal;gn_battal_veda_0.wav;Battal Ağa;;Allah kurtarsın.;hayır
+bengu;gn_bengu_selam_0.wav;Bengü;;Savaş. Dur, sana söyleyeceklerim var.;hayır
+bengu;gn_bengu_selam_1.wav;Bengü;;Oo, mahallenin meşhuru gelmiş.;hayır
+bengu;gn_bengu_hal_0.wav;Bengü;;İyi değilim ama kötü olduğumu söyleyince herkes susuyor.;hayır
+bengu;gn_bengu_hal_1.wav;Bengü;;Çalışıyorum, koşturuyorum. Senin kadar kavga etmiyorum en azından.;hayır
+bengu;gn_bengu_sohbet_0.wav;Bengü;;Elif senin yüzünden ağlıyor. Bilmiyordun, şimdi biliyorsun.;hayır
+bengu;gn_bengu_sohbet_1.wav;Bengü;;Bu mahallede bir şeyi üç kişi biliyorsa ben dördüncüyüm.;hayır
+bengu;gn_bengu_sohbet_2.wav;Bengü;;Bana kimse yalan söylemesin. Yüzünden okuyorum.;hayır
+bengu;gn_bengu_sohbet_3.wav;Bengü;;Bilo'nun simidi küçüldü. Söyledim yüzüne. Kızardı.;hayır
+bengu;gn_bengu_telefon_0.wav;Bengü;;Bengü. Açık konuş, vaktim yok.;hayır
+bengu;gn_bengu_veda_0.wav;Bengü;;Söylediklerimi düşün. Dediysem doğrudur.;hayır
+berto;g107_117.wav;Berto;kizgin;Verelim diyen varsa... Neyse. Vermeyelim işte.;hayır
+berto;g107_120.wav;Berto;;Heh. Sonunda.;hayır
+berto;gn_berto_selam_0.wav;Berto;;Hı. Geldin.;hayır
+berto;gn_berto_selam_1.wav;Berto;;Ne var?;hayır
+berto;gn_berto_hal_0.wav;Berto;;İyi işte... Neyse.;hayır
+berto;gn_berto_hal_1.wav;Berto;;Uyuyamıyorum. Boş ver.;hayır
+berto;gn_berto_sohbet_0.wav;Berto;;Anafor'a biri dokunsun... Yani dokunmasın. O kadar.;hayır
+berto;gn_berto_sohbet_1.wav;Berto;;Özgür yine çizim çiziyor. Kalemle adam mı durur?;hayır
+berto;gn_berto_sohbet_2.wav;Berto;;Bir kedi var, peşimde. Vermedim yemek. Biraz verdim.;hayır
+berto;gn_berto_sohbet_3.wav;Berto;;Unutmam ben. Kim ne dediyse... Unutmam.;hayır
+berto;gn_berto_tamam_0.wav;Berto;;Hı. Geldim.;hayır
+berto;gn_berto_tamam_1.wav;Berto;;Yürü hadi.;hayır
+berto;gn_berto_red_0.wav;Berto;;Gelmem. Sebebini de... Boş ver.;hayır
+berto;gn_berto_veda_0.wav;Berto;;Hadi.;hayır
+berto;gn_berto_telefon_0.wav;Berto;;Hı?;hayır
+berto;gn_berto_telefon_1.wav;Berto;;Söyle. Kısa.;hayır
+berto;gn_berto_arac_0.wav;Berto;;Arkada kim var? Kimse yok. Şimdilik.;hayır
+berto;gn_berto_arac_1.wav;Berto;;Radyo kapansın.;hayır
+berto;gn_berto_gece_0.wav;Berto;;Gece iyi. Kimse konuşmuyor.;hayır
+berto;gn_berto_yagmur_0.wav;Berto;;Islandık. Ne yapalım.;hayır
+berto;gn_berto_hafiza_kaldir_0.wav;Berto;;Beni kaldırdın ya... Tamam işte. Anladın sen.;hayır
+berto;gn_berto_hafiza_kotu_0.wav;Berto;;O lafını unutmadım. Demiştim, unutmam.;hayır
+berto;gn_berto_gordum_0.wav;Berto;;Orada. Benim o.;hayır
+berto;gn_berto_yarali_0.wav;Berto;;Yandım be! Biri gelsin!;hayır
+berto;gn_berto_tesekkur_0.wav;Berto;;Eyvallah... Yani sağ ol.;hayır
+bilo;gn_bilo_selam_0.wav;Bilo;;Sıcaaak simit! Aa, Savaş abi, buyur gel!;hayır
+bilo;gn_bilo_selam_1.wav;Bilo;;Taze taze taze! Abi sana susamlısını ayırdım!;hayır
+bilo;gn_bilo_hal_0.wav;Bilo;;Dörtte kalktım abi, tabla doldu, yüzüm güldü!;hayır
+bilo;gn_bilo_hal_1.wav;Bilo;;Yanaklar üşüdü, simit üşümedi abi!;hayır
+bilo;gn_bilo_sohbet_0.wav;Bilo;;Kararlı'ya her sabah iki simit veriyorum. Parasını yazıyorum, deftere bakmıyorum.;hayır
+bilo;gn_bilo_sohbet_1.wav;Bilo;;Dün bir martı simidimi kaptı abi! Adana'da martı ne arar?;hayır
+bilo;gn_bilo_sohbet_2.wav;Bilo;;Gevreeek! Kusura bakma abi, alışkanlık, evde de bağırıyorum.;hayır
+bilo;gn_bilo_veda_0.wav;Bilo;;Yine bekleriz! Sıcaaak simit!;hayır
+burak;g108_133.wav;Cahil Burak;korkmus;Abi Sami bize para verdi! Seni gözetleyin dedi! Biz gözetlemedik ama, valla biraz gözetledik!;hayır
+burak;g108_137.wav;Cahil Burak;mutlu;Abi ben ağlıyom ama sevinçten, yanlış anlama!;hayır
+burak;g110_172.wav;Cahil Burak;heyecan;Sopamı da getirdim abi! Adı Diplomasi! Diplomasi yapacam onlara!;hayır
+burak;y102_246.wav;Cahil Burak;kizgin;Gelsin! Ben ona gösterecem! Yani sen göster abi, ben arkadan bakayım!;hayır
+burak;y102_250.wav;Cahil Burak;uzgun;Anlatırız abi. Ben her gece rüyamda görüyom zaten.;hayır
+burak;y102_255.wav;Cahil Burak;uzgun;Nesih abi, biz o gün gördük. Korktuk, sustuk. Vur bana, hak ettim.;hayır
+burak;gn_burak_selam_0.wav;Cahil Burak;;Savaş abi! Gelmene sevindim, yani gelmeseydin üzülmezdim, yani üzülürdüm!;hayır
+burak;gn_burak_selam_1.wav;Cahil Burak;;Abi bir şey sorabilir miyim? Soruyu unuttum. Selam!;hayır
+burak;gn_burak_hal_0.wav;Cahil Burak;;Çok iyiyim abi! Psikolojim mükemmel derecede enflasyon!;hayır
+burak;gn_burak_hal_1.wav;Cahil Burak;;Abi ben neden acıktım? Yemek yedim diye mi?;hayır
+burak;gn_burak_sohbet_0.wav;Cahil Burak;;Bana cahil diyorlar abi. Kim demiş? Herkes demiş. İstatistik işte.;hayır
+burak;gn_burak_sohbet_1.wav;Cahil Burak;;Sopama isim verdim abi. Diplomasi. Problemleri diplomasiyle çözüyorum.;hayır
+burak;gn_burak_sohbet_2.wav;Cahil Burak;;Ozi'yi rüyamda gördüm abi. Kaçtım. Rüyada bile yavaş koşuyorum.;hayır
+burak;gn_burak_sohbet_3.wav;Cahil Burak;;Ağabeyim dedi ki az konuş akıllı sansınlar. İki dakika dayandım.;hayır
+burak;gn_burak_tamam_0.wav;Cahil Burak;;Tamam abi! Diplomasi'yi alıp geliyorum!;hayır
+burak;gn_burak_red_0.wav;Cahil Burak;;Gelmem abi! Yani gelirim de gelmem!;hayır
+burak;gn_burak_veda_0.wav;Cahil Burak;;Görüşürüz abi! Görüşmek neydi, buluşmak mı?;hayır
+burak;gn_burak_telefon_0.wav;Cahil Burak;;Alo abi? Telefonda ben! Yani telefon bende!;hayır
+burak;gn_burak_gordum_0.wav;Cahil Burak;;Abi geldiler! Kaç kişiler? Çok kişiler!;hayır
+burak;gn_burak_yarali_0.wav;Cahil Burak;;Abi galiba öldüm! Ölünce konuşulur mu?;hayır
+burak;gn_burak_tesekkur_0.wav;Cahil Burak;;Sağ ol abi! Sen bir numaralı şahane şahıssın!;hayır
+burak;gn_burak_dusmanca_0.wav;Cahil Burak;;Ben sana küstüm abi. Ağabeyim de küstü. İkimiz de.;hayır
+cabbar;gn_cabbar_selam_0.wav;Cabbar;;Selam.;hayır
+cabbar;gn_cabbar_selam_1.wav;Cabbar;;Hı hı.;hayır
+cabbar;gn_cabbar_hal_0.wav;Cabbar;;Yorgun.;hayır
+cabbar;gn_cabbar_hal_1.wav;Cabbar;;Ağır. Gün ağırdı.;hayır
+cabbar;gn_cabbar_sohbet_0.wav;Cabbar;;Bugün yüz kırk kasa. Domates.;hayır
+cabbar;gn_cabbar_sohbet_1.wav;Cabbar;;Cihat'la güreş. Berabere.;hayır
+cabbar;gn_cabbar_sohbet_2.wav;Cabbar;;Okeyde dördüncü yok. Gelsene.;hayır
+cabbar;gn_cabbar_sohbet_3.wav;Cabbar;;Laf ağır gelir. Kasa daha hafif.;hayır
+cabbar;gn_cabbar_veda_0.wav;Cabbar;;Hadi.;hayır
+cakal;g103_54.wav;Çakal Rıfat;mutlu;Vay vay vay! Karahan'ın oğlu! Boyun uzamış, aklın kısa kalmış.;hayır
+cakal;g103_56.wav;Çakal Rıfat;;Cevdet abi selam söyledi. Pazarda üç adamımızı hırpalamışsın. Bunun bir bedeli var canım.;hayır
+cakal;g103_58.wav;Çakal Rıfat;kizgin;Sen çayını demle ihtiyar.;hayır
+cakal;g103_60.wav;Çakal Rıfat;;Tamam tamam. Kanın sıcak. Babanın da öyleydi, sonunu gördük.;hayır
+cakal;g103_62.wav;Çakal Rıfat;mutlu;Bak, konuşunca oluyor. Cuma gününe kadar elli bin.;hayır
+cakal;g103_64.wav;Çakal Rıfat;supheli;Gökhan mı? Sen onu bana değil, ona sor. İyi akşamlar mahalle.;hayır
+cakal;g107_123.wav;Çakal Rıfat;kizgin;Sen kendini ne sanıyon lan? O para senin değildi!;hayır
+cakal;g107_125.wav;Çakal Rıfat;;Güzel. O zaman yarın ödeşiriz. Kimi seviyorsan ona sarıl bu gece.;hayır
+cakal;gn_cakal_dusmanca_0.wav;Çakal Rıfat;;Vay canım vay! Mahallenin yakışıklısı yolunu şaşırmış!;hayır
+cakal;gn_cakal_gordum_0.wav;Çakal Rıfat;;Hop hop hop! Kimler gelmiş!;hayır
+cemal;gn_cemal_selam_0.wav;Cemal Şen;;Taksi mi lazım abi? Atla!;hayır
+cemal;gn_cemal_hal_0.wav;Cemal Şen;;Trafikten bıktım ama başka iş bilmiyom.;hayır
+cemal;gn_cemal_sohbet_0.wav;Cemal Şen;;Dün bir müşteri bindi, köprüye kadar ağladı. İndi, bahşiş bıraktı.;hayır
+cemal;gn_cemal_sohbet_1.wav;Cemal Şen;;Baraj yolunda radar var, haberin olsun.;hayır
+cemal;gn_cemal_telefon_0.wav;Cemal Şen;;Taksici Cemal, neredesin abi?;hayır
+cemal;gn_cemal_veda_0.wav;Cemal Şen;;Hadi hayırlı işler abi!;hayır
+cemo;gn_cemo_selam_0.wav;Cemo;;Hoş geldin, gönlümün köşesi boştu.;hayır
+cemo;gn_cemo_selam_1.wav;Cemo;;Merhaba dost. Telim de seni sordu.;hayır
+cemo;gn_cemo_hal_0.wav;Cemo;;Bir yanım bahar bahçe, bir yanım kira derdi.;hayır
+cemo;gn_cemo_hal_1.wav;Cemo;;Gülerim ama telim ağlar, bakma sen bana.;hayır
+cemo;gn_cemo_sohbet_0.wav;Cemo;;Dün düğünde çaldım. Gelin ağladı, damat ağladı, bahşiş ağlattı.;hayır
+cemo;gn_cemo_sohbet_1.wav;Cemo;;Seyhan'ın suyu gibi akar bu türkü, dönmez geri.;hayır
+cemo;gn_cemo_sohbet_2.wav;Cemo;;Mecit Dayı bardak kırdı, dedim ritim tuttu.;hayır
+cemo;gn_cemo_sohbet_3.wav;Cemo;;Kavga dediğin yanlış akorttur. Telin gevşerse düzelir.;hayır
+cemo;gn_cemo_veda_0.wav;Cemo;;Git ama sesin kalsın.;hayır
+cengo;g108_132.wav;Cengo;supheli;Savaş, şimdi şöyle ki... Biz bir halt yedik. Yani yemedik de, yiyecektik.;hayır
+cengo;g108_134.wav;Cengo;uzgun;Sus Burak. Diyeceğim şu: Bu akşam için bir laf dönüyor. Tuzak lafı.;hayır
+cengo;g108_136.wav;Cengo;mutlu;Eyvallah. Bu lafın altında kalmayız.;hayır
+cengo;g108_139.wav;Cengo;uzgun;Haklısın. Şimdi şöyle ki, yine de dikkat et.;hayır
+cengo;g110_171.wav;Cengo;;Şimdi şöyle ki Savaş, sen bizi affettin. Biz de bu gece borcumuzu ödeyelim dedik.;hayır
+cengo;y102_245.wav;Cengo;korkmus;Şimdi şöyle ki, Ozi haber yollamış. Bu gece parka gelecekmiş. Bizim için.;hayır
+cengo;y102_248.wav;Cengo;uzgun;Nesih'in evinde onu gören biziz. Sustuk. Susmak da bir suçmuş Savaş.;hayır
+cengo;y102_252.wav;Cengo;;Sağ kalırsak konuşuruz, doğru.;hayır
+cengo;gn_cengo_selam_0.wav;Cengo;;Ooo Savaş, şimdi şöyle ki, tam da seni konuşuyorduk.;hayır
+cengo;gn_cengo_selam_1.wav;Cengo;;Gel gel. Bir işim var, yani iş denmez de, fırsat.;hayır
+cengo;gn_cengo_hal_0.wav;Cengo;;Şimdi şöyle ki, iyiyim desem yalan, kötüyüm desem o da yalan.;hayır
+cengo;gn_cengo_hal_1.wav;Cengo;;Burak'ı kolluyorum. Bu tam gün iş.;hayır
+cengo;gn_cengo_sohbet_0.wav;Cengo;;Ozi'yle aynı sokaktan geçmem. Korkudan değil, yani biraz korkudan.;hayır
+cengo;gn_cengo_sohbet_1.wav;Cengo;;Burak'a cüzdanımı emanet ettim. Cüzdan duruyor, para duruyor, kimliğimi kaybetmiş.;hayır
+cengo;gn_cengo_sohbet_2.wav;Cengo;;Şimdi şöyle ki, kolay para diye bir şey yokmuş. Denedim, biliyorum.;hayır
+cengo;gn_cengo_sohbet_3.wav;Cengo;;Anam der ki, ikinizi toplasam bir adam etmez. Haksız da değil.;hayır
+cengo;gn_cengo_tamam_0.wav;Cengo;;Tamam. Pazarlığını sonra yaparız.;hayır
+cengo;gn_cengo_red_0.wav;Cengo;;Şimdi şöyle ki, bizim aramız düzelmeden olmaz.;hayır
+cengo;gn_cengo_veda_0.wav;Cengo;;Hadi görüşürüz. Lafım bitmedi ama görüşürüz.;hayır
+cengo;gn_cengo_telefon_0.wav;Cengo;;Alo? Şimdi şöyle ki, müsait değilim ama söyle.;hayır
+cengo;gn_cengo_gordum_0.wav;Cengo;;Şimdi şöyle ki, geldiler!;hayır
+cengo;gn_cengo_yarali_0.wav;Cengo;;Vuruldum! Burak'a söylemeyin!;hayır
+cengo;gn_cengo_tesekkur_0.wav;Cengo;;Eyvallah. Bu lafın altında kalmam.;hayır
+cengo;gn_cengo_dusmanca_0.wav;Cengo;;Bana gözüme görünme demiştin. Görünmüyorum işte, sen geldin.;hayır
+cevdet;g108_146.wav;Kurt Cevdet;;Karahan. Sesin babana benziyor.;hayır
+cevdet;g108_148.wav;Kurt Cevdet;;Seni oraya kim gönderdi, onu düşün. Ben kimseyi zorlamam. Herkes kendi satar.;hayır
+cevdet;g110_174.wav;Kurt Cevdet;;Bravo. Rıfat'ı da gömdün. Baban bu kadar ileri gidememişti.;hayır
+cevdet;g110_176.wav;Kurt Cevdet;;Ben sadece kapıyı açtım. İçeri giren başkasıydı.;hayır
+cevdet;g110_178.wav;Kurt Cevdet;;O ismi zaten biliyorsun. Bütün şehir ona borçlu. Duydun mu sirenleri?;hayır
+cevdet;g110_180.wav;Kurt Cevdet;mutlu;Vur hadi. Vur da ömrünü mapusta geçir.;hayır
+cevdet;g110_182.wav;Kurt Cevdet;supheli;Babandan akıllısın. O yüzden daha tehlikelisin.;hayır
+cevdet;gn_cevdet_selam_0.wav;Kurt Cevdet;;Karahan'ın oğlu. Cesaretin var.;hayır
+cevdet;gn_cevdet_hal_0.wav;Kurt Cevdet;;Ben hep iyiyim.;hayır
+cevdet;gn_cevdet_sohbet_0.wav;Kurt Cevdet;;Bu şehirde herkesin bir fiyatı var. Seninkini arıyorum.;hayır
+cevdet;gn_cevdet_veda_0.wav;Kurt Cevdet;;Yine görüşürüz. Kaçınılmaz.;hayır
+cevdet;gn_cevdet_dusmanca_0.wav;Kurt Cevdet;;Karahan'ın oğlu. Cesaretin var, aklın nerede?;hayır
+cihat;g107_114.wav;Cihat Sarsılmaz;;Hoş geldin kardeşim. Sarsılmaz döndü, haberin olsun.;hayır
+cihat;g107_122.wav;Cihat Sarsılmaz;;Doğru söz kardeşim. Ekmek parası peşinde o da.;hayır
+cihat;g108_140.wav;Cihat Sarsılmaz;supheli;Bu iş kokuyor kardeşim. Cevdet tek başına sokağa çıkmaz.;hayır
+cihat;g108_143.wav;Cihat Sarsılmaz;;Sen bilirsin. Ama ben arkanı kollarım.;hayır
+cihat;g108_145.wav;Cihat Sarsılmaz;mutlu;Kapı bende kardeşim.;hayır
+cihat;g110_165.wav;Cihat Sarsılmaz;;Sarsılmaz'ın adı boşuna Sarsılmaz değil kardeşim. Geliyorum.;hayır
+cihat;gn_cihat_selam_0.wav;Cihat Sarsılmaz;;Hoş geldin kardeşim.;hayır
+cihat;gn_cihat_selam_1.wav;Cihat Sarsılmaz;;Gel kardeşim, yanıma otur.;hayır
+cihat;gn_cihat_hal_0.wav;Cihat Sarsılmaz;;Dimdik ayaktayım kardeşim. Sarsılmaz düşmez.;hayır
+cihat;gn_cihat_hal_1.wav;Cihat Sarsılmaz;;Omzum ağrıyor. Duvar kırdım, duvar daha iyi durumda.;hayır
+cihat;gn_cihat_sohbet_0.wav;Cihat Sarsılmaz;;Mapusta bir şey öğrendim kardeşim. Az konuşan çok yaşar.;hayır
+cihat;gn_cihat_sohbet_1.wav;Cihat Sarsılmaz;;Sero'yla aynı ranzada yattık. O uyumaz, ben horlarım. Anlaştık.;hayır
+cihat;gn_cihat_sohbet_2.wav;Cihat Sarsılmaz;;Cabbar'la güreştim. Berabere bitti. İkimiz de kalkamadık.;hayır
+cihat;gn_cihat_sohbet_3.wav;Cihat Sarsılmaz;;Ailesine laf söyleten adamın sofrası olmaz.;hayır
+cihat;gn_cihat_tamam_0.wav;Cihat Sarsılmaz;;Geliyorum kardeşim.;hayır
+cihat;gn_cihat_tamam_1.wav;Cihat Sarsılmaz;;Yürü. Arkan sağlam.;hayır
+cihat;gn_cihat_red_0.wav;Cihat Sarsılmaz;;Kırgınım kardeşim. Bugün gelmem.;hayır
+cihat;gn_cihat_veda_0.wav;Cihat Sarsılmaz;;Yolun açık olsun kardeşim.;hayır
+cihat;gn_cihat_telefon_0.wav;Cihat Sarsılmaz;;Söyle kardeşim.;hayır
+cihat;gn_cihat_telefon_1.wav;Cihat Sarsılmaz;;Cihat. Dinliyorum.;hayır
+cihat;gn_cihat_arac_0.wav;Cihat Sarsılmaz;;Bu koltuk bana dar kardeşim.;hayır
+cihat;gn_cihat_arac_1.wav;Cihat Sarsılmaz;;Ağır git. Acelesi olan pişman olur.;hayır
+cihat;gn_cihat_gece_0.wav;Cihat Sarsılmaz;;Gece ağırdır kardeşim. İnsan da ağır yürüyecek.;hayır
+cihat;gn_cihat_yagmur_0.wav;Cihat Sarsılmaz;;Yağmur beni yıkamaz, ben yağmuru yıkarım.;hayır
+cihat;gn_cihat_hafiza_kaldir_0.wav;Cihat Sarsılmaz;;Beni yerden kaldırmak kolay değildir. Sen kaldırdın kardeşim.;hayır
+cihat;gn_cihat_hafiza_kotu_0.wav;Cihat Sarsılmaz;;O sözün ağırdı kardeşim. Hâlâ taşıyorum.;hayır
+cihat;gn_cihat_gordum_0.wav;Cihat Sarsılmaz;;Karşıdalar. Arkama geç kardeşim!;hayır
+cihat;gn_cihat_yarali_0.wav;Cihat Sarsılmaz;;Dizim gitti kardeşim! Kaldır beni!;hayır
+cihat;gn_cihat_tesekkur_0.wav;Cihat Sarsılmaz;;Eyvallah kardeşim. Şimdi sıra bende.;hayır
+cio;g101_0.wav;Cio;mutlu;Alo! La Savaş, döndün de haber mi vermiyon sen? Ayıp la, ayıp!;hayır
+cio;g101_2.wav;Cio;;Kalk gel hele kahveye! Özgür burda, Anafor burda. Mecit Dayı çayı demledi, soğutma la!;hayır
+cio;g101_4.wav;Cio;mutlu;Ha şöyle! Araban kapının önünde. Ben baktım ona, valla gelin gibi.;hayır
+cio;g101_6.wav;Cio;;Yorgunluk kahvede geçer gardaş. Hem laf var, telefonda olmaz.;hayır
+cio;g101_18.wav;Cio;mutlu;İşte geldi la! Gel gardaşım, gel bir sarılayım!;hayır
+cio;g101_24.wav;Cio;uzgun;İki haftadır yok gardaş. Telefonu kapalı.;hayır
+cio;g101_32.wav;Cio;korkmus;La susun hele! Bakkal Hüseyin arıyor. Pazar yerinde adamı sıkıştırmışlar!;hayır
+cio;g101_37.wav;Cio;;La gardaş, bu iş büyüyecek. Haberin olsun.;hayır
+cio;g104_80.wav;Cio;supheli;Yapmadın demek. Üstün başın da tertemiz la, maşallah.;hayır
+cio;g106_109.wav;Cio;korkmus;Savaş! Nuri Usta'nın dükkânını basmışlar la! Vedo da içerde!;hayır
+cio;g108_141.wav;Cio;;Gökhan'a da güvenmiyom la. Dün gece telefonda birine fısıldıyordu.;hayır
+cio;g108_149.wav;Cio;kizgin;Gökhan! Kesin Gökhan la!;hayır
+cio;g109_161.wav;Cio;uzgun;Üçümüz büyüttük la o çocuğu. Dördüncümüzdü o bizim.;hayır
+cio;g112_228.wav;Cio;mutlu;Çıktı la çıktı! Gel buraya! Üç gün üç yıl oldu gardaş!;hayır
+cio;g112_231.wav;Cio;;Senin dostun bizim dostumuz la. Yürü, Mecit Dayı çayı demledi.;hayır
+cio;gn_cio_selam_0.wav;Cio;;La Savaş! Gel la gel!;hayır
+cio;gn_cio_selam_1.wav;Cio;;Vay gardaşım! Yolunu mu şaşırdın la?;hayır
+cio;gn_cio_selam_2.wav;Cio;;Emret gardaş, araba çalışır, ben çalışırım!;hayır
+cio;gn_cio_hal_0.wav;Cio;;İyiyim la! Arabayı yıkadım, kendimi yıkamadım ama olsun.;hayır
+cio;gn_cio_hal_1.wav;Cio;;Cepte para yok, gönül Mercedes gardaş!;hayır
+cio;gn_cio_hal_2.wav;Cio;;Turp gibiyim la. Bir de şu Anafor'un çenesi sussa.;hayır
+cio;gn_cio_sohbet_0.wav;Cio;;Vedo bana bir çamurluk yapmış, ağlarsın la, gerçekten ağlarsın!;hayır
+cio;gn_cio_sohbet_1.wav;Cio;;Baraj yoluna çıktım dün. Cam açık, yol boş. Dünya varmış la!;hayır
+cio;gn_cio_sohbet_2.wav;Cio;;Üçümüz dut çalardık ya hani, orayı apartman yapmışlar. Dutu kim yedi şimdi?;hayır
+cio;gn_cio_sohbet_3.wav;Cio;;Mecit Dayı tavlada beni üç kere mars etti. O adam zar tutuyor la, kesin!;hayır
+cio;gn_cio_sohbet_4.wav;Cio;;Özgür bana kitap verdi. Yüz sayfa okudum. Yani yüzüncü sayfayı okudum.;hayır
+cio;gn_cio_tamam_0.wav;Cio;;Tamam gardaş, bastım geliyorum!;hayır
+cio;gn_cio_tamam_1.wav;Cio;;Sen iste yeter la!;hayır
+cio;gn_cio_red_0.wav;Cio;;Yok gardaş. Aramız limoni, gelmem bugün.;hayır
+cio;gn_cio_veda_0.wav;Cio;;Hadi eyvallah! Ara beni la, unutma!;hayır
+cio;gn_cio_veda_1.wav;Cio;;Görüşürüz gardaşım!;hayır
+cio;gn_cio_telefon_0.wav;Cio;;Alo! Ben de tam seni arıyordum la!;hayır
+cio;gn_cio_telefon_1.wav;Cio;;Söyle gardaş, kimi kaçırıyoruz?;hayır
+cio;gn_cio_arac_0.wav;Cio;;La yavaş, amortisör o, amortisör!;hayır
+cio;gn_cio_arac_1.wav;Cio;;Vitesi erken atıyon gardaş, bırak bağırsın biraz.;hayır
+cio;gn_cio_arac_2.wav;Cio;;Müziğin sesini açsana la!;hayır
+cio;gn_cio_gece_0.wav;Cio;;Bu saatte sokakta hayırlı insan gezmez, bir de biz.;hayır
+cio;gn_cio_yagmur_0.wav;Cio;;Yine yağdı la! Ben bu arabayı niye yıkıyorum?;hayır
+cio;gn_cio_hafiza_kaldir_0.wav;Cio;;O gün beni yerden kaldırdın ya, onu unutmam la.;hayır
+cio;gn_cio_hafiza_kotu_0.wav;Cio;;Bana dediklerin hâlâ içimde gardaş. Şaka yapıyorum ama içimde.;hayır
+cio;gn_cio_gordum_0.wav;Cio;;Sağına bak la, geliyorlar!;hayır
+cio;gn_cio_yarali_0.wav;Cio;;Vuruldum gardaş! Yetiş la!;hayır
+cio;gn_cio_tesekkur_0.wav;Cio;;Canımı kurtardın la gardaş!;hayır
+dozer;gn_dozer_selam_0.wav;Dozer;;Ne bakıyon?;hayır
+dozer;gn_dozer_hal_0.wav;Dozer;;Acıktım.;hayır
+dozer;gn_dozer_sohbet_0.wav;Dozer;;Patron konuşma dedi.;hayır
+dozer;gn_dozer_veda_0.wav;Dozer;;Yürü git.;hayır
+dusman1;gn_dusman_gordum_0.wav;Haraççı;;Orada! Alın şunu!;hayır
+dusman1;gn_dusman_gordum_1.wav;Haraççı;;Karahan bu! Sıkın!;hayır
+dusman1;gn_dusman_gordum_2.wav;Haraççı;;Geldi, geldi! Dağılın!;hayır
+dusman1;gn_dusman_sohbet_0.wav;Haraççı;;Abi ne zaman gelecek, üşüdüm.;hayır
+elif;g105_88.wav;Elif Karahan;korkmus;Abi! Kapıda adamlar var! Annem korkudan titriyor, çabuk gel!;hayır
+elif;g105_90.wav;Elif Karahan;kizgin;Bu mu abi? Dönünce her şey düzelecek dediğin bu mu?;hayır
+elif;g105_92.wav;Elif Karahan;;Ben hukuk okuyorum anne. Bunun sonunu biliyorum. Ya mezar ya mapus.;hayır
+elif;g105_94.wav;Elif Karahan;uzgun;Tutarsın inşallah. Babam da söz vermişti.;hayır
+elif;g105_96.wav;Elif Karahan;kizgin;Her zaman başka bir yol vardır abi.;hayır
+elif;g110_185.wav;Elif Karahan;;Peki ya yarın abi?;hayır
+elif;gn_elif_selam_0.wav;Elif Karahan;;Abi, hoş geldin.;hayır
+elif;gn_elif_selam_1.wav;Elif Karahan;;Bakıyorum hâlâ sağsın.;hayır
+elif;gn_elif_hal_0.wav;Elif Karahan;;Final haftası. Beni sorma.;hayır
+elif;gn_elif_hal_1.wav;Elif Karahan;;İyiyim abi. Sen kendine bak.;hayır
+elif;gn_elif_sohbet_0.wav;Elif Karahan;;Ceza hukuku çalışıyorum. Her maddede aklıma sen geliyorsun.;hayır
+elif;gn_elif_sohbet_1.wav;Elif Karahan;;Avukat'ın yanında staja başladım. Adam zeki ama güvenilmez.;hayır
+elif;gn_elif_sohbet_2.wav;Elif Karahan;;Annem gece kalkıp kapıyı kontrol ediyor. Haberin olsun.;hayır
+elif;gn_elif_telefon_0.wav;Elif Karahan;;Abi, dersteyim, kısa söyle.;hayır
+elif;gn_elif_veda_0.wav;Elif Karahan;;Dikkat et abi. Lütfen.;hayır
+elif;gn_elif_veda_1.wav;Elif Karahan;;Eve ekmek al gelirken.;hayır
+emre;g111_191.wav;Gardiyan Emre;;Burada kural basit. Sayımda ayakta olacaksın, kavga etmeyeceksin. Gerisinde insan gibi yaşarsın.;hayır
+emre;g111_211.wav;Gardiyan Emre;kizgin;Yeter! İkiniz de koğuşa! Bunu yazmam lazım ama önce kim başlattı onu yazacağım.;hayır
+emre;g112_224.wav;Gardiyan Emre;;Zahit revire. Necip'in hesabını da ben tuttum, dosyası müdürde.;hayır
+emre;gn_emre_selam_0.wav;Gardiyan Emre;;Ziyaret saati bitti kardeşim. Ama su içmek istersen var.;hayır
+emre;gn_emre_selam_1.wav;Gardiyan Emre;;Buyurun. Çizginin gerisinde bekleyelim lütfen.;hayır
+emre;gn_emre_hal_0.wav;Gardiyan Emre;;Nöbet uzun. Kimse kavga etmezse iyi geçer.;hayır
+emre;gn_emre_sohbet_0.wav;Gardiyan Emre;;Kapıyı kilitlemek kolay. İnsanın içini kilitlememek zor.;hayır
+emre;gn_emre_sohbet_1.wav;Gardiyan Emre;;Necip'in ayakkabısı benim iki maaşım. Bunu yazıyorum bir kenara.;hayır
+emre;gn_emre_veda_0.wav;Gardiyan Emre;;Hayırlı günler. Bir daha müşterimiz olmayın.;hayır
+garip;g110_166.wav;Garip;korkmus;Kusura bakmayın abi, ben de gelsem? Çantamı hazırladım. Sargı bezi, hepsi var.;hayır
+garip;g110_168.wav;Garip;uzgun;Tamam abi. Siz bilirsiniz. Ama dönün.;hayır
+garip;g110_170.wav;Garip;heyecan;Söz abi. Bir adım bile.;hayır
+garip;gn_garip_selam_0.wav;Garip;;Hoş geldin abi. Kusura bakma, görmedim seni.;hayır
+garip;gn_garip_selam_1.wav;Garip;;Selam abi. Rahatsız etmiyorum ya?;hayır
+garip;gn_garip_hal_0.wav;Garip;;İyiyim abi, sağ ol sorduğun için. Sen nasılsın?;hayır
+garip;gn_garip_hal_1.wav;Garip;;Biraz üşüttüm abi. Önemli değil, geçer kendi kendine.;hayır
+garip;gn_garip_sohbet_0.wav;Garip;;Zeynep abla bana dikiş öğretti abi. Portakala atıyorum, portakallar iyileşti.;hayır
+garip;gn_garip_sohbet_1.wav;Garip;;Cio abiyle aynı gün aynı köşede kalmıştık. O gülüyordu, ben onu taşıyordum.;hayır
+garip;gn_garip_sohbet_2.wav;Garip;;Çantamda on sargı var abi. Kusura bakmayın, sekizini Anafor abi için ayırdım.;hayır
+garip;gn_garip_sohbet_3.wav;Garip;;Ben kimseye yük olmak istemem abi. O yüzden hep biraz geride dururum.;hayır
+garip;gn_garip_tamam_0.wav;Garip;;Tamam abi, çantamı alıp geliyorum.;hayır
+garip;gn_garip_tamam_1.wav;Garip;;Olur abi. Faydam dokunursa ne mutlu.;hayır
+garip;gn_garip_red_0.wav;Garip;;Kusura bakma abi. Bugün içimden gelmiyor.;hayır
+garip;gn_garip_veda_0.wav;Garip;;Bir yerin ağrırsa haber ver abi, ne olur.;hayır
+garip;gn_garip_telefon_0.wav;Garip;;Efendim abi? Biri yaralı mı?;hayır
+garip;gn_garip_telefon_1.wav;Garip;;Buyur abi. Kusura bakma, geç açtım.;hayır
+garip;gn_garip_arac_0.wav;Garip;;Abi biraz yavaş olsak? Kusura bakma, midem...;hayır
+garip;gn_garip_arac_1.wav;Garip;;Arkada ben otururum abi, siz rahat edin.;hayır
+garip;gn_garip_gece_0.wav;Garip;;Abi mezarlığın oradan geçmesek olur mu?;hayır
+garip;gn_garip_yagmur_0.wav;Garip;;Islanma abi. Şemsiye getirdim, sen al.;hayır
+garip;gn_garip_hafiza_kaldir_0.wav;Garip;;Beni kaldırdığın günü unutmam abi. Kimse beni kaldırmazdı.;hayır
+garip;gn_garip_hafiza_kotu_0.wav;Garip;;Bana kızgın mısın hâlâ abi? Haklıysan söyle, düzelteyim.;hayır
+garip;gn_garip_gordum_0.wav;Garip;;Abi geliyorlar! Kusura bakma, bağırdım!;hayır
+garip;gn_garip_yarali_0.wav;Garip;;Abi... Kan benim kanım bu sefer...;hayır
+garip;gn_garip_tesekkur_0.wav;Garip;;Teşekkür ederim abi. Bak, titremiyorum.;hayır
+gokhan;g104_77.wav;Gökhan;korkmus;Savaş? Sen misin? Kardeşim, ben de hesabı kapattılar sandım.;hayır
+gokhan;g104_79.wav;Gökhan;;Cevdet'e borçlandım. Büyük düşündüm, büyük borçlandım. Sizi satmamı istedi, yapmadım.;hayır
+gokhan;g104_82.wav;Gökhan;mutlu;Bunu unutmam. Bir gün hepinizi zengin edecem.;hayır
+gokhan;g104_84.wav;Gökhan;supheli;Hesap diyorsan, hesap. Haklısın.;hayır
+gokhan;g108_129.wav;Gökhan;heyecan;Savaş, Cevdet'in yerini buldum. İnşaatta, tek başına. Bu gece büyük oynayacağız.;hayır
+gokhan;g108_131.wav;Gökhan;;Benim gözüm yüksekte, kulağım her yerde. Bir saatin var.;hayır
+gokhan;g109_150.wav;Gökhan;;Geleceğini hesaplamıştım. Babanın mezarı burası. Bak Savaş, o da bu mahalle için öldü. Ne geçti eline?;hayır
+gokhan;g109_152.wav;Gökhan;;Akıllı adamsın. Sami Çetinkor bana bir kumarhane verdi. Koca bir kumarhane. Sizin bana verdiğiniz ne? Bir bardak çay.;hayır
+gokhan;g109_154.wav;Gökhan;;Kardeşlik borç ödemiyor.;hayır
+gokhan;g109_156.wav;Gökhan;supheli;Bu merhamet var ya, seni bitirecek olan o.;hayır
+gokhan;g109_158.wav;Gökhan;kizgin;Yaz. Ben de yazıyorum.;hayır
+gokhan;g109_159.wav;Gökhan;kizgin;Artık iki ayrı taraftayız. Beyler! Karahan sizin!;hayır
+gokhan;gn_gokhan_selam_0.wav;Gökhan;;Savaş! Gel otur, büyük bir şey düşünüyorum.;hayır
+gokhan;gn_gokhan_selam_1.wav;Gökhan;;Kardeşim, sen hâlâ bu masada mısın?;hayır
+gokhan;gn_gokhan_hal_0.wav;Gökhan;;Hesapta param yok, hesabım çok.;hayır
+gokhan;gn_gokhan_sohbet_0.wav;Gökhan;;Bu mahallenin yarısı arsa, yarısı uyku. İkisi de satılır.;hayır
+gokhan;gn_gokhan_sohbet_1.wav;Gökhan;;Bir kumarhane açsam, sen kapıda durmazsın. Ortak olursun.;hayır
+gokhan;gn_gokhan_telefon_0.wav;Gökhan;;Kısa konuş, öteki hatta para var.;hayır
+gokhan;gn_gokhan_veda_0.wav;Gökhan;;Düşün dediklerimi. Fırsat iki kere çalmaz.;hayır
+gokhan;gn_gokhan_dusmanca_0.wav;Gökhan;;Artık aynı masada değiliz Savaş. Senin çayın soğudu.;hayır
+gokhan;gn_gokhan_dusmanca_1.wav;Gökhan;;Sen mahalleyi seç, ben şehri alayım.;hayır
+huseyin;g101_34.wav;Hüseyin Çelik;korkmus;Allah razı olsun Savaş. Bıçak gösterdiler evladım, bıçak.;hayır
+huseyin;g101_36.wav;Hüseyin Çelik;;Gelirler. Hesapları bitmez bunların. Al şunu, dükkânda duruyordu, bende durmasın.;hayır
+huseyin;g107_126.wav;Hüseyin Çelik;mutlu;Bu, bu benim verdiğim para. Kuruşu kuruşuna. Allah senden razı olsun oğlum.;hayır
+huseyin;g107_128.wav;Hüseyin Çelik;;Dağıtırım. Defterini tuttum hepsinin.;hayır
+huseyin;gn_huseyin_selam_0.wav;Hüseyin Çelik;;Hoş geldin Savaş. Ekmek taze.;hayır
+huseyin;gn_huseyin_hal_0.wav;Hüseyin Çelik;;Hesap tutmuyor evladım, veresiye çok.;hayır
+huseyin;gn_huseyin_sohbet_0.wav;Hüseyin Çelik;;Mecit Dayı bana hile yapıyorsun diyor. Ben mi? Estağfurullah.;hayır
+huseyin;gn_huseyin_sohbet_1.wav;Hüseyin Çelik;;Şekere yine zam geldi. Söylemeye utanıyorum müşteriye.;hayır
+huseyin;gn_huseyin_telefon_0.wav;Hüseyin Çelik;;Öz Hürriyet Bakkaliyesi, buyurun.;hayır
+huseyin;gn_huseyin_veda_0.wav;Hüseyin Çelik;;Güle güle evladım.;hayır
+irfo;gn_irfo_selam_0.wav;İrfo;;Ve sahaya kim giriyor? Savaaaş Karahan! Tribünler ayakta!;hayır
+irfo;gn_irfo_selam_1.wav;İrfo;;Geldi geldi geldi! Hoş geldin!;hayır
+irfo;gn_irfo_hal_0.wav;İrfo;;Formdayım! Dizler sakat, kalp yüz yirmi, moral üst direk!;hayır
+irfo;gn_irfo_hal_1.wav;İrfo;;Bugün üç maç anlattım, sesim uzatmalara gitti!;hayır
+irfo;gn_irfo_sohbet_0.wav;İrfo;;Kararlı bir şut çekti, kaleci değil file ağladı! File!;hayır
+irfo;gn_irfo_sohbet_1.wav;İrfo;;Çakal'ın adamları haraç istedi, kırmızı kart gösterdim! Kaçtım tabii sonra!;hayır
+irfo;gn_irfo_sohbet_2.wav;İrfo;;Çim eskidi! Ama hayaller yepyeni sayın seyirciler!;hayır
+irfo;gn_irfo_veda_0.wav;İrfo;;Ve maç bitti! Teşekkürler Savaş Karahan!;hayır
+kadin1;gn_kadin_selam_0.wav;Hatice Korkmaz;;Merhaba.;hayır
+kadin1;gn_kadin_selam_1.wav;Hatice Korkmaz;;Buyurun?;hayır
+kadin1;gn_kadin_hal_0.wav;Hatice Korkmaz;;İyiyiz çok şükür.;hayır
+kadin1;gn_kadin_hal_1.wav;Hatice Korkmaz;;Pazardan geliyorum, kollarım koptu.;hayır
+kadin1;gn_kadin_sohbet_0.wav;Hatice Korkmaz;;Çocuklar sokakta oynuyor, arabayı yavaş sür olur mu?;hayır
+kadin1;gn_kadin_sohbet_1.wav;Hatice Korkmaz;;Domatese baktın mı sen? Ateş pahası.;hayır
+kadin1;gn_kadin_sohbet_2.wav;Hatice Korkmaz;;Meryem'in oğlu değil misin sen? Annen seni çok bekledi.;hayır
+kadin1;gn_kadin_kork_0.wav;Hatice Korkmaz;;İmdat! Yardım edin!;hayır
+kadin1;gn_kadin_kork_1.wav;Hatice Korkmaz;;Çocuklar, içeri!;hayır
+kadin1;gn_kadin_veda_0.wav;Hatice Korkmaz;;Hoşça kal.;hayır
+kararli;g101_14.wav;Kararlı Çocuk;heyecan;Savaş abi! Döneceksin dedim, döndün. Ben demiştim herkese.;hayır
+kararli;g101_16.wav;Kararlı Çocuk;;Kararlı abi. Adım o. Sahaya girecem dedim, girecem. Ama Çakal'ın adamları para istiyor.;hayır
+kararli;gn_kararli_selam_0.wav;Kararlı Çocuk;;Savaş abi. Seni bekliyordum, geleceğini biliyordum.;hayır
+kararli;gn_kararli_selam_1.wav;Kararlı Çocuk;;Abi, söz verdim, bugün antrenmanı kaçırmadım.;hayır
+kararli;gn_kararli_hal_0.wav;Kararlı Çocuk;;İyiyim. İyi olacam dedim, iyiyim.;hayır
+kararli;gn_kararli_hal_1.wav;Kararlı Çocuk;;Bugün iki gol attım. Üç diyecektim, yalan söylemem.;hayır
+kararli;gn_kararli_sohbet_0.wav;Kararlı Çocuk;;Ekibe girecem abi. Hayır de, yine girecem.;hayır
+kararli;gn_kararli_sohbet_1.wav;Kararlı Çocuk;;İrfo abi bana sol ayak dedi. Bir ay sol ayakla merdiven çıktım.;hayır
+kararli;gn_kararli_sohbet_2.wav;Kararlı Çocuk;;Adımı niye sordun? Kararlı yeter. İnsan ne yaparsa adı odur.;hayır
+kararli;gn_kararli_veda_0.wav;Kararlı Çocuk;;Gidiyorum. Ama yarın yine burdayım.;hayır
+levent;gn_levent_selam_0.wav;Levent Arı;;Soru sormam, sen de sorma. Neresi?;hayır
+levent;gn_levent_hal_0.wav;Levent Arı;;Meşgulüm.;hayır
+levent;gn_levent_sohbet_0.wav;Levent Arı;;Bir gün seni diktiğim yerden sökecekler, haberin olsun.;hayır
+levent;gn_levent_veda_0.wav;Levent Arı;;Dikişi ıslatma.;hayır
+mecit;g101_20.wav;Mecit Dayı;mutlu;Bırakın çocuğu evladım, önce bir çayını içsin. Babası da çayı böyle açık severdi.;hayır
+mecit;g101_25.wav;Mecit Dayı;;Oğlum, bu işin ucu derin. Cevdet babanla bir sofrada oturmuş adam.;hayır
+mecit;g101_31.wav;Mecit Dayı;uzgun;Aynı baban. Allah sonunu benzetmesin evladım.;hayır
+mecit;g103_51.wav;Mecit Dayı;;Evladım, kahveye bir misafir geldi, seni soruyor. Eskiden böylesine kapıyı gösterirdik.;hayır
+mecit;g103_53.wav;Mecit Dayı;;Çakal Rıfat. Gel de büyümeden gitsin.;hayır
+mecit;g103_57.wav;Mecit Dayı;kizgin;Burası benim dükkânım Rıfat. Burada bedel konuşulmaz.;hayır
+mecit;g103_65.wav;Mecit Dayı;uzgun;İyi misin evladım? Ben sana her şeyi anlatmadım.;hayır
+mecit;g106_97.wav;Mecit Dayı;;Evladım, meydanda bir komiser var. Seni görmek istiyor. Kaçma, konuş.;hayır
+mecit;gn_mecit_selam_0.wav;Mecit Dayı;;Hoş geldin evladım. Çay taze.;hayır
+mecit;gn_mecit_selam_1.wav;Mecit Dayı;;Gel evladım, ocak yanıyor.;hayır
+mecit;gn_mecit_hal_0.wav;Mecit Dayı;;Dizler ağrıyor ama ocak sönmedi daha evladım.;hayır
+mecit;gn_mecit_hal_1.wav;Mecit Dayı;;Çay satan aç kalmaz derlerdi eskiden. Doğruymuş.;hayır
+mecit;gn_mecit_sohbet_0.wav;Mecit Dayı;;Bakkal Hüseyin tavlada hile yapıyor. Kırk yıldır yakalayamadım.;hayır
+mecit;gn_mecit_sohbet_1.wav;Mecit Dayı;;Bu masada babanla çok oturduk evladım. Şu çizik onun anahtarından kaldı.;hayır
+mecit;gn_mecit_sohbet_2.wav;Mecit Dayı;;Eskiden birbirimizin yüzüne bakardık. Şimdi herkes avucuna bakıyor.;hayır
+mecit;gn_mecit_sohbet_3.wav;Mecit Dayı;;Ben duyarım, görürüm, söylemem. Kahvecilik budur evladım.;hayır
+mecit;gn_mecit_sohbet_4.wav;Mecit Dayı;;Cemo dün bir türkü çaldı, bardakları yıkamayı unuttum.;hayır
+mecit;gn_mecit_gece_0.wav;Mecit Dayı;;Kapatmak üzereydim ama sana çay var evladım.;hayır
+mecit;gn_mecit_yagmur_0.wav;Mecit Dayı;;Yağmur yağınca kahve dolar. Allah bereket versin.;hayır
+mecit;gn_mecit_telefon_0.wav;Mecit Dayı;;Alo, Dostlar Kahvehanesi. Ha, sen misin evladım?;hayır
+mecit;gn_mecit_veda_0.wav;Mecit Dayı;;Selametle evladım. Bardağı bırak, ben alırım.;hayır
+memo;gn_memo_selam_0.wav;Memo Usta;;Gel yiğidim, ocak yanıyor!;hayır
+memo;gn_memo_hal_0.wav;Memo Usta;;Dumandan gözüm yanıyor ama gönlüm hoş.;hayır
+memo;gn_memo_sohbet_0.wav;Memo Usta;;Kebabın sırrı sabırdır. Bir de kuyruk yağı.;hayır
+memo;gn_memo_sohbet_1.wav;Memo Usta;;Anafor dün dört porsiyon yedi. Ben saymaktan yoruldum.;hayır
+memo;gn_memo_telefon_0.wav;Memo Usta;;Memo Usta, buyur! Kaç porsiyon?;hayır
+memo;gn_memo_veda_0.wav;Memo Usta;;Yine beklerim aslanım!;hayır
+meryem;g101_7.wav;Meryem Karahan;mutlu;Yavrum! Gözlerime inanamadım sabah. İki yıl oldu be yavrum.;hayır
+meryem;g101_9.wav;Meryem Karahan;;Kapının önünde üç gündür aynı araba bekliyor. Tanımadığım adamlar. İçime dert oldu.;hayır
+meryem;g101_11.wav;Meryem Karahan;uzgun;Baban da böyle derdi. Allah seni korusun yavrum.;hayır
+meryem;g101_13.wav;Meryem Karahan;korkmus;Biri sakallı, gözü hep evin camında. Barbaros tarafından dediler.;hayır
+meryem;g105_91.wav;Meryem Karahan;uzgun;Kızım sus. Ağabeyin geldi, buradayız, sağız çok şükür.;hayır
+meryem;g110_183.wav;Meryem Karahan;uzgun;Üstün başın kan. Senin mi yavrum?;hayır
+meryem;gn_meryem_selam_0.wav;Meryem Karahan;;Oğlum, geldin mi?;hayır
+meryem;gn_meryem_selam_1.wav;Meryem Karahan;;Yavrum, aç mısın?;hayır
+meryem;gn_meryem_hal_0.wav;Meryem Karahan;;İyiyim, sen iyi ol yeter.;hayır
+meryem;gn_meryem_hal_1.wav;Meryem Karahan;;Dizlerim sızlıyor. Yağmur gelecek demek ki.;hayır
+meryem;gn_meryem_sohbet_0.wav;Meryem Karahan;;Mercimek yaptım. Ye de öyle çık.;hayır
+meryem;gn_meryem_sohbet_1.wav;Meryem Karahan;;Kardeşin gece gündüz ders çalışıyor. Gözleri kızardı.;hayır
+meryem;gn_meryem_sohbet_2.wav;Meryem Karahan;;Babanın ceketi dolapta duruyor hâlâ. Atamadım.;hayır
+meryem;gn_meryem_sohbet_3.wav;Meryem Karahan;;Komşu kızı sordu seni. Bir şey demedim, sen bilirsin.;hayır
+meryem;gn_meryem_gece_0.wav;Meryem Karahan;;Bu saatte dışarı çıkma yavrum.;hayır
+meryem;gn_meryem_telefon_0.wav;Meryem Karahan;;Oğlum, iyi misin? Bir şey mi oldu?;hayır
+meryem;gn_meryem_veda_0.wav;Meryem Karahan;;Allah'a emanet ol yavrum.;hayır
+meryem;gn_meryem_veda_1.wav;Meryem Karahan;;Geç kalma.;hayır
+metin;g104_69.wav;Tilki Metin;mutlu;Ooo, beyler gelmiş! Buyurun, mal mı baktınız, laf mı?;hayır
+metin;g104_71.wav;Tilki Metin;supheli;O isim pahalı mal canım kardeşim. Hem ağzım da kurudu.;hayır
+metin;g104_73.wav;Tilki Metin;mutlu;Hah, dilim çözüldü! Terk edilmiş fabrikada. Beş altı kişi var yanında.;hayır
+metin;g104_75.wav;Tilki Metin;korkmus;Tamam, tamam! Fabrikada! Terk edilmiş fabrikada!;hayır
+metin;g104_76.wav;Tilki Metin;;Şunu da alın, siftah olsun. Oraya eli boş gidilmez.;hayır
+metin;gn_metin_selam_0.wav;Tilki Metin;;Ooo, kıymetli müşterim!;hayır
+metin;gn_metin_hal_0.wav;Tilki Metin;;İşler kesat ama umut bol.;hayır
+metin;gn_metin_sohbet_0.wav;Tilki Metin;;Bende her şey bulunur. Bulunmazsa buldururuz.;hayır
+metin;gn_metin_sohbet_1.wav;Tilki Metin;;Benim tek kuralım var. Soru sorma, fatura isteme.;hayır
+metin;gn_metin_telefon_0.wav;Tilki Metin;;Alo? İsim verme, isim verme!;hayır
+metin;gn_metin_veda_0.wav;Tilki Metin;;Beni tanımıyorsun, tamam mı canım?;hayır
+necip;g112_215.wav;Gardiyan Necip;mutlu;Ooo, Savaş kardeşim! Hayırlı olsun, tahliye varmış. Koridor biraz karanlık bu akşam, ampul bitmiş, ne yaparsın.;hayır
+necip;g112_217.wav;Gardiyan Necip;supheli;Hediye, hediye. Sami Bey ince adamdır. Benim bir şeyden haberim yok, bilesin.;hayır
+necip;g112_219.wav;Gardiyan Necip;korkmus;Dur hele! Konuşuruz, anlaşırız! Savaş!;hayır
+necip;g112_221.wav;Gardiyan Necip;;Çekildim. Ben hep çekilirim zaten.;hayır
+necip;gn_necip_selam_0.wav;Gardiyan Necip;;Ooo hoş geldin! Çay parası verirsen çay da var!;hayır
+necip;gn_necip_hal_0.wav;Gardiyan Necip;;İdare ediyoruz işte, elimiz dar, cebimiz geniş.;hayır
+necip;gn_necip_sohbet_0.wav;Gardiyan Necip;;Ben kimseden bir şey istemem. Koyarlarsa bakmam, o ayrı.;hayır
+necip;gn_necip_veda_0.wav;Gardiyan Necip;;Görmedin beni, görmedim seni!;hayır
+necip;gn_necip_dusmanca_0.wav;Gardiyan Necip;;Savaş kardeşim, eski defterleri açmayalım, ben hep iyi niyetliydim!;hayır
+nesih;y101_232.wav;Nesih;uzgun;Hanım burada yatıyor. Karanfil severdi. Her gün getiriyorum.;hayır
+nesih;y101_234.wav;Nesih;kizgin;Ozi. Ben evde yoktum. Keşke... Keşke olsaydım.;hayır
+nesih;y101_236.wav;Nesih;yorgun;Ben kan istemiyorum Savaş. Adını duyunca titremesinler istiyorum, o kadar.;hayır
+nesih;y101_238.wav;Nesih;;Delil dediler. Bıçağı dediler. Bul onu, giderim.;hayır
+nesih;y101_242.wav;Nesih;uzgun;Bu onun yüzüğü. Bu hanımın yüzüğü Savaş.;hayır
+nesih;y101_244.wav;Nesih;yorgun;Bu gece ilk defa uyurum belki. Allah razı olsun.;hayır
+nesih;y102_253.wav;Nesih;yorgun;Bitti mi Savaş?;hayır
+nesih;y102_256.wav;Nesih;uzgun;Vurmam. Hanım seni severdi, Burak. Kırıntını toplardı arkandan. Gelin, beraber gidelim yanına.;hayır
+nesih;gn_nesih_selam_0.wav;Nesih;;Selam... Otur istersen.;hayır
+nesih;gn_nesih_selam_1.wav;Nesih;;Savaş. Sen misin?;hayır
+nesih;gn_nesih_hal_0.wav;Nesih;;Sabah oluyor, akşam oluyor.;hayır
+nesih;gn_nesih_hal_1.wav;Nesih;;Hanım olsa iyiyim derdim.;hayır
+nesih;gn_nesih_sohbet_0.wav;Nesih;;Hanım bu ağacın altında otururdu. Ben ona karpuz keserdim.;hayır
+nesih;gn_nesih_sohbet_1.wav;Nesih;;Evde iki bardak yıkıyorum hâlâ. Birini kullanan yok.;hayır
+nesih;gn_nesih_sohbet_2.wav;Nesih;;O adamın adını ağzıma almıyorum. Ağzım kirlenmesin.;hayır
+nesih;gn_nesih_veda_0.wav;Nesih;;Git sen. Evdekiler beklemesin.;hayır
+nuri;g106_110.wav;Nuri Öztürk;kizgin;Kırk yıllık dükkân be! Kırk yıllık! Neyimi alacaklar, anahtar takımımı mı?;hayır
+nuri;g106_113.wav;Nuri Öztürk;;Baban da böyle derdi. Getir arabanı, zırh gibi yapacam onu!;hayır
+nuri;gn_nuri_selam_0.wav;Nuri Öztürk;;Ne var? Yine mi vurdun arabayı?;hayır
+nuri;gn_nuri_hal_0.wav;Nuri Öztürk;;Aksiyim. Hep aksiyim. Sen işine bak.;hayır
+nuri;gn_nuri_sohbet_0.wav;Nuri Öztürk;;Motor insan gibidir. Bağırıyorsa derdi vardır.;hayır
+nuri;gn_nuri_sohbet_1.wav;Nuri Öztürk;;Vedo iyi ustaydı. Direksiyona heves etti, bıraktı anahtarı.;hayır
+nuri;gn_nuri_telefon_0.wav;Nuri Öztürk;;Nuri. Kısa kes, elim yağlı.;hayır
+nuri;gn_nuri_veda_0.wav;Nuri Öztürk;;Yağına baktır bir ara.;hayır
+okan;gn_okan_selam_0.wav;Okan Er;;İyi günler, kimlik lütfen. Şaka yapıyorum.;hayır
+okan;gn_okan_hal_0.wav;Okan Er;;Tayinim yeni çıktı, alışmaya çalışıyorum.;hayır
+okan;gn_okan_sohbet_0.wav;Okan Er;;Buranın kebabı güzelmiş, ondan başka iyi haberim yok.;hayır
+okan;gn_okan_veda_0.wav;Okan Er;;Kurallara uyalım lütfen.;hayır
+okan;gn_okan_gordum_0.wav;Okan Er;;Dur! Polis! Silahını at!;hayır
+okan;gn_polis_selam_0.wav;Okan Er;;İyi günler.;hayır
+okan;gn_polis_gordum_0.wav;Okan Er;;Kıpırdama! Eller yukarı!;hayır
+okan;gn_polis_sohbet_0.wav;Okan Er;;Devam edin, burada beklemeyin.;hayır
+okan;gn_polis_veda_0.wav;Okan Er;;İyi günler.;hayır
+ozgur;g101_19.wav;Özgür;;Hoş geldin Savaş. Üçümüz yine bir masadayız. Eksiğimiz buydu.;hayır
+ozgur;g101_22.wav;Özgür;;Cevdet tek başına değil. Arkasında Sami Çetinkor var. O yüzden acele etmeyelim.;hayır
+ozgur;g101_27.wav;Özgür;;Doğrusu bu. Plan yaparsak kaybetmeyiz.;hayır
+ozgur;g102_39.wav;Özgür;;Savaş, Gökhan'ın eski evine bakmamız lazım. Anahtar bende. Anafor'u da al, ama sakin dursun.;hayır
+ozgur;g102_41.wav;Özgür;supheli;Kapı zorlanmamış. İçeriden açılmış. Bunu aklında tut.;hayır
+ozgur;g102_45.wav;Özgür;;Gökhan'ın eski hayali. Karşısında da hep aynı isim: Metin. Depolardaki kaçakçı.;hayır
+ozgur;g102_48.wav;Özgür;;Mantıklı. Ama verdiği bilgiyi iki kere kontrol ederiz.;hayır
+ozgur;g107_116.wav;Özgür;;Cuma yarın. Cevdet elli bin istiyor. O para da Sami'ye gidiyor.;hayır
+ozgur;g109_160.wav;Özgür;uzgun;Kapının içeriden açıldığını söylemiştim. Keşke yanılsaydım.;hayır
+ozgur;g112_229.wav;Özgür;;Hoş geldin. Gökhan kumarhaneyi açmış, Sami kurdeleyi kesmiş. Mahallenin göbeğine.;hayır
+ozgur;gn_ozgur_selam_0.wav;Özgür;;Hoş geldin Savaş. Ben de seni düşünüyordum.;hayır
+ozgur;gn_ozgur_selam_1.wav;Özgür;;Selam. Konuşmamız gereken iki konu var.;hayır
+ozgur;gn_ozgur_hal_0.wav;Özgür;;İyiyim. Az uyudum ama kafam yerinde.;hayır
+ozgur;gn_ozgur_hal_1.wav;Özgür;;Yorgunum, çünkü düşünmek dövüşmekten daha çok yoruyor.;hayır
+ozgur;gn_ozgur_sohbet_0.wav;Özgür;;Sami'nin adamları salı ve cuma hareket ediyor. İki hafta not tuttum.;hayır
+ozgur;gn_ozgur_sohbet_1.wav;Özgür;;Tümer Abi bana bir soru sordu, üç gündür cevabını arıyorum.;hayır
+ozgur;gn_ozgur_sohbet_2.wav;Özgür;;Cio'ya kitap verdim. Son sayfasını okuyup bana özetledi.;hayır
+ozgur;gn_ozgur_sohbet_3.wav;Özgür;;Bu mahalleyi kavgayla koruruz ama ancak okulla kurtarırız.;hayır
+ozgur;gn_ozgur_sohbet_4.wav;Özgür;;Berto benim planlarımı sevmiyor. Haklı olduğu yerler var, dinliyorum.;hayır
+ozgur;gn_ozgur_tamam_0.wav;Özgür;;Tamam. Önce nereye gittiğimizi bileyim, sonra gelirim.;hayır
+ozgur;gn_ozgur_tamam_1.wav;Özgür;;Geliyorum. Arka yoldan dolaşalım, daha güvenli.;hayır
+ozgur;gn_ozgur_red_0.wav;Özgür;;Bugün gelmeyeceğim. Sebebini biliyorsun, konuşmadan çözülmez.;hayır
+ozgur;gn_ozgur_veda_0.wav;Özgür;;Dikkat et. Acele eden yanlış yapar.;hayır
+ozgur;gn_ozgur_telefon_0.wav;Özgür;;Dinliyorum Savaş. Kısa anlat, telefon güvenli değil.;hayır
+ozgur;gn_ozgur_telefon_1.wav;Özgür;;Efendim. Bir sorun mu var?;hayır
+ozgur;gn_ozgur_arac_0.wav;Özgür;;Bu yolu kullanma, köşede her akşam aynı araç duruyor.;hayır
+ozgur;gn_ozgur_arac_1.wav;Özgür;;Emniyet kemerini tak lütfen. İstatistikler ortada.;hayır
+ozgur;gn_ozgur_gece_0.wav;Özgür;;Gece hata yapmak kolaydır. Ağırdan alalım.;hayır
+ozgur;gn_ozgur_yagmur_0.wav;Özgür;;Yağmur izleri siler. Bizim de, onların da.;hayır
+ozgur;gn_ozgur_hafiza_kaldir_0.wav;Özgür;;Beni orada bırakmadın. Bunun hesabını tutmuyorum, çünkü ödenmez.;hayır
+ozgur;gn_ozgur_hafiza_kotu_0.wav;Özgür;;O gün verdiğin karar yanlıştı. Söylemem gerekiyordu, söyledim.;hayır
+ozgur;gn_ozgur_gordum_0.wav;Özgür;;İki kişi solda, biri yüksekte. Siper al!;hayır
+ozgur;gn_ozgur_yarali_0.wav;Özgür;;Vuruldum. Kanama var, acele etmeniz lazım!;hayır
+ozgur;gn_ozgur_tesekkur_0.wav;Özgür;;Teşekkür ederim. Devam edebilirim.;hayır
+ozi;y101_239.wav;Ozi;;Kokuyu aldın demek. Kadın da böyle meraklıydı.;hayır
+ozi;y101_241.wav;Ozi;mutlu;Çıkacağım. Önce iki kardeşim var, Cengo'yla Burak. Onların sırası.;hayır
+ozi;gn_ozi_dusmanca_0.wav;Ozi;;Gel bakalım, yaklaş. Fısıldayayım kulağına.;hayır
+ozi;gn_ozi_dusmanca_1.wav;Ozi;;Nesih'e selam söyle. Karanfil gönderdim mi, unuttum.;hayır
+ozi;gn_ozi_gordum_0.wav;Ozi;;Buldum sizi. Saklanın, seviyorum onu.;hayır
+riza;g106_98.wav;Rıza Tekin;;Savaş Karahan. Babanın gözleri var sende.;hayır
+riza;g106_100.wav;Rıza Tekin;yorgun;Dosyası on dört yıldır masamda. Kapatmadım.;hayır
+riza;g106_101.wav;Rıza Tekin;;Dün gece evinin önünde silah sıkılmış. Duydun mu bir şey?;hayır
+riza;g106_103.wav;Rıza Tekin;supheli;Boş kovanlar da mı uyuyordu? Neyse. Gözüm üstünde.;hayır
+riza;g106_105.wav;Rıza Tekin;;Cesursun. Bunu yazılı vermezsin tabii. Ama kulağımda kalır.;hayır
+riza;g106_106.wav;Rıza Tekin;;Bir tavsiye. Bu akşam sanayiye gitme.;hayır
+riza;g106_108.wav;Rıza Tekin;;Gitme dedim.;hayır
+riza;g111_187.wav;Rıza Tekin;yorgun;Günaydın Savaş. Sanayideki gürültüyü duymuşsundur.;hayır
+riza;g111_189.wav;Rıza Tekin;;Biliyorum. Kapıda iki kişi daha var, kelepçeyi onlar takmasın diye ben geldim. Yürü.;hayır
+riza;gn_riza_selam_0.wav;Rıza Tekin;;Karahan. Uslu duruyor musun?;hayır
+riza;gn_riza_selam_1.wav;Rıza Tekin;;Merhaba delikanlı.;hayır
+riza;gn_riza_hal_0.wav;Rıza Tekin;;Yorgunum. Yirmi beş yıldır yorgunum.;hayır
+riza;gn_riza_sohbet_0.wav;Rıza Tekin;;Bu mahallede herkes her şeyi görür, kimse bir şey bilmez.;hayır
+riza;gn_riza_sohbet_1.wav;Rıza Tekin;;Emekliliğime iki yıl var. O dosyayı kapatmadan gitmem.;hayır
+riza;gn_riza_telefon_0.wav;Rıza Tekin;;Rıza, dinliyorum.;hayır
+riza;gn_riza_veda_0.wav;Rıza Tekin;;Gözüm üstünde.;hayır
+salih;gn_salih_selam_0.wav;Salih;;Hoş geldin. Su bugün durgun, sen değilsin.;hayır
+salih;gn_salih_selam_1.wav;Salih;;Gel, otur. Balık acele edeni sevmez.;hayır
+salih;gn_salih_hal_0.wav;Salih;;Göl nasılsa ben de öyleyim. Bugün duruyoruz.;hayır
+salih;gn_salih_hal_1.wav;Salih;;Rüzgâr döndü, dizim sızladı.;hayır
+salih;gn_salih_sohbet_0.wav;Salih;;Derin su ses çıkarmaz. Sığ su gürültü yapar.;hayır
+salih;gn_salih_sohbet_1.wav;Salih;;Dün bir sazan tuttum, gözüme baktı. Bıraktım.;hayır
+salih;gn_salih_sohbet_2.wav;Salih;;Tümer'le saatlerce konuşmadan oturduk. İyi sohbetti.;hayır
+salih;gn_salih_sohbet_3.wav;Salih;;Akıntıya karşı kürek çekme. Kıyıdan yürü.;hayır
+salih;gn_salih_veda_0.wav;Salih;;Yolun duru olsun.;hayır
+sami;gn_sami_selam_0.wav;Sami Çetinkor;;Buyurun delikanlı. Randevunuz var mıydı?;hayır
+sami;gn_sami_hal_0.wav;Sami Çetinkor;;Gayet iyiyim. Hava güzel, şehir de bana iyi davranıyor.;hayır
+sami;gn_sami_sohbet_0.wav;Sami Çetinkor;;Annenize selam söyleyin. Evini beğeniyorum, sokağı sessiz.;hayır
+sami;gn_sami_sohbet_1.wav;Sami Çetinkor;;Ben kimseye zarar vermem. Borçlarını hatırlatırım, o kadar.;hayır
+sami;gn_sami_veda_0.wav;Sami Çetinkor;;İyi günler dilerim. Yolunuz kısa olsun, yani açık.;hayır
+sami;gn_sami_dusmanca_0.wav;Sami Çetinkor;;Ne hoş sürpriz. Babanız da randevusuz gelmişti.;hayır
+sami;gn_sami_dusmanca_1.wav;Sami Çetinkor;;Cesaretinizi takdir ediyorum. Bedelini de hesaplıyorum.;hayır
+sansar;gn_sansar_selam_0.wav;Sansar;;Uzak dur.;hayır
+sansar;gn_sansar_hal_0.wav;Sansar;;Seni ilgilendirmez.;hayır
+sansar;gn_sansar_sohbet_0.wav;Sansar;;Ben iş konuşurum. İşin var mı?;hayır
+sansar;gn_sansar_veda_0.wav;Sansar;;Beni görmedin.;hayır
+savas;g101_1.wav;Savaş Karahan;;Gece geldim Cio. Anamı uyandırmadım.;hayır
+savas;g101_3.wav;Savaş Karahan;;Yüzümü yıkayıp geliyom.;hayır
+savas;g101_5.wav;Savaş Karahan;;Yorgunum. İki yıllık yol geldim.;hayır
+savas;g101_8.wav;Savaş Karahan;;Geldim ana. Bir daha da gitmem.;hayır
+savas;g101_10.wav;Savaş Karahan;;Merak etme ana. Ben bakarım.;hayır
+savas;g101_12.wav;Savaş Karahan;;Yüzlerini gördün mü ana?;hayır
+savas;g101_15.wav;Savaş Karahan;;Büyümüşsün. Adın ne senin, hâlâ söylemiyon mu?;hayır
+savas;g101_17.wav;Savaş Karahan;;Sen antrenmana git. Gerisi bende.;hayır
+savas;g101_23.wav;Savaş Karahan;;Gökhan nerede? Kahveye ilk o gelirdi.;hayır
+savas;g101_26.wav;Savaş Karahan;;Önce konuşuruz. Kan akmadan çözülecekse çözeriz.;hayır
+savas;g101_29.wav;Savaş Karahan;;Benim mahallemde kimse haraç kesemez. Neredeler?;hayır
+savas;g101_33.wav;Savaş Karahan;;Kalkın. Gidiyoruz.;hayır
+savas;g101_35.wav;Savaş Karahan;;Geçti Hüseyin abi. Bir daha gelirlerse beni ara.;hayır
+savas;g101_38.wav;Savaş Karahan;;Büyüsün. Biz de büyüdük.;hayır
+savas;g102_40.wav;Savaş Karahan;;Tamam. Çıkıyom.;hayır
+savas;g102_43.wav;Savaş Karahan;;Dur Anafor. Arkamda kal. Sessiz.;hayır
+savas;g102_44.wav;Savaş Karahan;;Borç defteri. Bir de çizim var. Kumarhane yazıyor üstünde.;hayır
+savas;g102_47.wav;Savaş Karahan;;Metin para konuşur. Parayla gideriz.;hayır
+savas;g102_49.wav;Savaş Karahan;;Parayla değil. Gözünün içine bakarak.;hayır
+savas;g103_52.wav;Savaş Karahan;;Kimmiş dayı?;hayır
+savas;g103_55.wav;Savaş Karahan;;Lafını söyle. Çayını iç. Yoluna git.;hayır
+savas;g103_59.wav;Savaş Karahan;;Dayıma öyle konuşan bu kapıdan yürüyerek çıkmaz.;hayır
+savas;g103_61.wav;Savaş Karahan;;Söyle. Bedeli neymiş?;hayır
+savas;g103_63.wav;Savaş Karahan;;Gökhan nerede?;hayır
+savas;g103_67.wav;Savaş Karahan;;Onu kaçıran.;hayır
+savas;g104_70.wav;Savaş Karahan;;Gökhan lazım.;hayır
+savas;g104_72.wav;Savaş Karahan;;Al. Şimdi konuş.;hayır
+savas;g104_74.wav;Savaş Karahan;;Bir daha sormayacam Metin.;hayır
+savas;g104_78.wav;Savaş Karahan;;Kalk. Gidiyoruz. Kim yaptı bunu?;hayır
+savas;g104_81.wav;Savaş Karahan;;Sen bizdensin. Kalk.;hayır
+savas;g104_83.wav;Savaş Karahan;;Bunun hesabını evde konuşuruz. Yürü.;hayır
+savas;g104_86.wav;Savaş Karahan;;Sen de değişmemişsin Zeynep.;hayır
+savas;g105_89.wav;Savaş Karahan;kizgin;Kapıyı kilitle, üst kata çıkın. Işığı kapat. Geliyom!;hayır
+savas;g105_93.wav;Savaş Karahan;;Söz Elif. Bu işi bitirip bırakacam.;hayır
+savas;g105_95.wav;Savaş Karahan;;Başka yolu yok. Onlar durmaz, ben de durmam.;hayır
+savas;g106_99.wav;Savaş Karahan;;Babamı tanır mıydın komiserim?;hayır
+savas;g106_102.wav;Savaş Karahan;;Uykum ağırdır komiserim.;hayır
+savas;g106_104.wav;Savaş Karahan;;Kurt Cevdet'in adamlarıydı. Bakkaldan haraç kesiyorlar.;hayır
+savas;g106_107.wav;Savaş Karahan;;Niye?;hayır
+savas;g106_112.wav;Savaş Karahan;;"Sağ olun yeter. {iliski savas nuri 5; iliski savas vedo 10}";hayır
+savas;g107_115.wav;Savaş Karahan;;Eksiğimiz sendin Cihat.;hayır
+savas;g107_119.wav;Savaş Karahan;;Aracı durduralım.;hayır
+savas;g107_121.wav;Savaş Karahan;;Durduralım ama şoföre dokunmayın.;hayır
+savas;g107_124.wav;Savaş Karahan;;Bakkal Hüseyin'indi. Memo Usta'nındı. Yerine gidiyor.;hayır
+savas;g107_127.wav;Savaş Karahan;;Herkese hakkını dağıt Hüseyin abi.;hayır
+savas;g108_130.wav;Savaş Karahan;;Nereden biliyon?;hayır
+savas;g108_135.wav;Savaş Karahan;;Gelip söylediniz. Bu bana yeter.;hayır
+savas;g108_138.wav;Savaş Karahan;;Beni gözetleyen dostum değil. Gözüme görünmeyin.;hayır
+savas;g108_142.wav;Savaş Karahan;;O bizimle büyüdü. Gidiyoruz.;hayır
+savas;g108_144.wav;Savaş Karahan;;Gideriz, ama önden bakarız. Cihat, gözün kapıda olsun.;hayır
+savas;g108_147.wav;Savaş Karahan;kizgin;Yüzüme söyleyemediğin lafı telefonda etme.;hayır
+savas;g109_151.wav;Savaş Karahan;kizgin;Fabrika da yalandı. Kaçırılmadın sen.;hayır
+savas;g109_153.wav;Savaş Karahan;uzgun;Bir sofra verdik Gökhan. Kardeş sofrası.;hayır
+savas;g109_155.wav;Savaş Karahan;;Babamın başında kan dökmem. Git. Bu mahalleye bir daha basma.;hayır
+savas;g109_157.wav;Savaş Karahan;;Bu sofrayı devirenin hesabı kapanmaz. Yazdım bunu.;hayır
+savas;g109_162.wav;Savaş Karahan;;Artık değil. Cevdet yarın gece sanayide. Bu işi bitiriyoruz.;hayır
+savas;g110_163.wav;Savaş Karahan;;Bu gece Çakal da Cevdet de sanayide. Gelmek istemeyen şimdi söylesin. Darılmam.;hayır
+savas;g110_167.wav;Savaş Karahan;;Sen kal. Biri sağ dönmezse anama sen haber verecen.;hayır
+savas;g110_169.wav;Savaş Karahan;;Gel. Ama yanımdan bir adım ayrılma.;hayır
+savas;g110_173.wav;Savaş Karahan;;Arkamda durun. Kahramanlık yok.;hayır
+savas;g110_175.wav;Savaş Karahan;kizgin;Babamı sen mi vurdun?;hayır
+savas;g110_177.wav;Savaş Karahan;;Kim? İsmini söyle!;hayır
+savas;g110_179.wav;Savaş Karahan;;Söyle dedim sana!;hayır
+savas;g110_181.wav;Savaş Karahan;;Bugün yaşıyorsun Cevdet. Bunu unutma.;hayır
+savas;g110_184.wav;Savaş Karahan;yorgun;Değil ana. Mahalle bu gece rahat uyur.;hayır
+savas;g110_186.wav;Savaş Karahan;;Yarın, babamın katilinin kapısını çalacam.;hayır
+savas;g111_188.wav;Savaş Karahan;;Uykum ağırdır komiserim.;hayır
+savas;g111_190.wav;Savaş Karahan;;Anam uyuyor. Sessiz çıkalım.;hayır
+savas;g111_193.wav;Savaş Karahan;;Eyvallah. Bu ranza boş mu?;hayır
+savas;g111_196.wav;Savaş Karahan;;Sen kimsin?;hayır
+savas;g111_198.wav;Savaş Karahan;;Sırtımı dayayacak adam arıyordum.;hayır
+savas;g111_200.wav;Savaş Karahan;;Ben tanımadığıma güvenmem.;hayır
+savas;g111_205.wav;Savaş Karahan;;Ben bunun için içerdeyim Zahit. Kimseye haraç vermem.;hayır
+savas;g111_207.wav;Savaş Karahan;;Benden sana bir şey çıkmaz.;hayır
+savas;g111_210.wav;Savaş Karahan;;Tanıdım Azad.;hayır
+savas;g112_213.wav;Savaş Karahan;;Kötüsü?;hayır
+savas;g112_216.wav;Savaş Karahan;;Ayakkabın yeni Necip.;hayır
+savas;g112_218.wav;Savaş Karahan;;Bu lafını Emre'ye anlatırsın.;hayır
+savas;g112_220.wav;Savaş Karahan;;Çekil yolumdan.;hayır
+savas;g112_226.wav;Savaş Karahan;;Çıkınca ilk işin ne?;hayır
+savas;g112_230.wav;Savaş Karahan;;Azad diye bir adam gelecek. Kapımız ona açık.;hayır
+savas;y101_233.wav;Savaş Karahan;;Başın sağ olsun Nesih abi. Kim yaptı?;hayır
+savas;y101_235.wav;Savaş Karahan;;Bu hesap artık benim de hesabım.;hayır
+savas;y101_237.wav;Savaş Karahan;;Rıza komisere gidelim. Mahkeme görsün.;hayır
+savas;y101_240.wav;Savaş Karahan;kizgin;Saklandığın delikten çık Ozi.;hayır
+savas;y101_243.wav;Savaş Karahan;;Yanında kalsın abi.;hayır
+savas;y102_247.wav;Savaş Karahan;;Niye taktı size?;hayır
+savas;y102_249.wav;Savaş Karahan;;Bu iş bitince Nesih'e her şeyi anlatacaksınız.;hayır
+savas;y102_251.wav;Savaş Karahan;;Önce sağ kalalım. Arkama geçin.;hayır
+savas;y102_254.wav;Savaş Karahan;;Bitti abi.;hayır
+savas;gn_savas_selam_0.wav;Savaş Karahan;;Selamünaleyküm.;hayır
+savas;gn_savas_selam_1.wav;Savaş Karahan;;Kolay gelsin.;hayır
+savas;gn_savas_selam_2.wav;Savaş Karahan;;İyisin ya?;hayır
+savas;gn_savas_selam_3.wav;Savaş Karahan;;Hayırdır, burda ne yapıyon?;hayır
+savas;gn_savas_selam_4.wav;Savaş Karahan;;Eyvallah. Nasıl gidiyor?;hayır
+savas;gn_savas_hal_0.wav;Savaş Karahan;;Keyfin yerinde mi?;hayır
+savas;gn_savas_hal_1.wav;Savaş Karahan;;Rengin soluk. Bir derdin mi var?;hayır
+savas;gn_savas_hal_2.wav;Savaş Karahan;;İyi misin? Doğruyu söyle.;hayır
+savas;gn_savas_hal_3.wav;Savaş Karahan;;Canın sıkkın gibi. Anlat.;hayır
+savas;gn_savas_sohbet_0.wav;Savaş Karahan;;Mahallede ne konuşuluyor?;hayır
+savas;gn_savas_sohbet_1.wav;Savaş Karahan;;Duyduğun bir şey var mı?;hayır
+savas;gn_savas_sohbet_2.wav;Savaş Karahan;;Ben yokken ne değişti?;hayır
+savas;gn_savas_sohbet_3.wav;Savaş Karahan;;Sen ne düşünüyon bu işlere?;hayır
+savas;gn_savas_telefon_0.wav;Savaş Karahan;;Alo, benim. Müsait misin?;hayır
+savas;gn_savas_telefon_1.wav;Savaş Karahan;;Alo. Konuşabilir miyiz?;hayır
+savas;gn_savas_telefon_2.wav;Savaş Karahan;;Alo, bir şey soracam sana.;hayır
+savas;gn_savas_takip_0.wav;Savaş Karahan;;Gel benimle.;hayır
+savas;gn_savas_takip_1.wav;Savaş Karahan;;Yanımdan ayrılma.;hayır
+savas;gn_savas_bekle_0.wav;Savaş Karahan;;Burda bekle. Dönerim.;hayır
+savas;gn_savas_bekle_1.wav;Savaş Karahan;;Burda kal, gözünü dört aç.;hayır
+savas;gn_savas_arac_0.wav;Savaş Karahan;;Bu yolları özlemişim.;hayır
+savas;gn_savas_arac_1.wav;Savaş Karahan;;Camı aç da Adana havası girsin.;hayır
+savas;gn_savas_yorgun_0.wav;Savaş Karahan;;Bugün de bitti.;hayır
+savas;gn_savas_gece_0.wav;Savaş Karahan;;Gece bu sokaklar başka oluyor.;hayır
+savas;gn_savas_yagmur_0.wav;Savaş Karahan;;Yağmur bastırdı.;hayır
+selin;gn_selin_selam_0.wav;Selin Aydın;;Savaş Karahan, tek bir soru sorabilir miyim?;hayır
+selin;gn_selin_hal_0.wav;Selin Aydın;;İyiyim. Peşimde bir araba var ama alıştım.;hayır
+selin;gn_selin_sohbet_0.wav;Selin Aydın;;Sami Çetinkor'un on yedi şirketi var. On altısı boş tabela.;hayır
+selin;gn_selin_telefon_0.wav;Selin Aydın;;Selin Aydın. Kaydediyorum, haberin olsun.;hayır
+selin;gn_selin_veda_0.wav;Selin Aydın;;Haberi önce benden duyarsın.;hayır
+selo;gn_selo_selam_0.wav;Berber Selo;;Savaş'ım, gel saçına bir bakayım, ne hâle gelmiş!;hayır
+selo;gn_selo_hal_0.wav;Berber Selo;;İyiyim canım, çenem yoruldu biraz.;hayır
+selo;gn_selo_sohbet_0.wav;Berber Selo;;Duydun mu? Muhtar yeni araba almış. Parayı nereden bulduysa.;hayır
+selo;gn_selo_sohbet_1.wav;Berber Selo;;Şu Kurt Cevdet'in berberi benim arkadaşım. Adam tıraş olurken bile gözünü kapatmıyormuş.;hayır
+selo;gn_selo_sohbet_2.wav;Berber Selo;;Kimseye söyleme ama Hüseyin abi saçını boyatıyor.;hayır
+selo;gn_selo_telefon_0.wav;Berber Selo;;Berber Selo, buyurun canım!;hayır
+selo;gn_selo_veda_0.wav;Berber Selo;;Haftaya bekliyorum, unutma!;hayır
+sero;gn_sero_selam_0.wav;Sero;;Geldiğini iki sokak önceden gördüm.;hayır
+sero;gn_sero_selam_1.wav;Sero;;Selam. Etraf temiz.;hayır
+sero;gn_sero_hal_0.wav;Sero;;Uykum yok. Gözüm açık. Her zamanki gibi.;hayır
+sero;gn_sero_hal_1.wav;Sero;;İyi. Rüzgâr da iyi.;hayır
+sero;gn_sero_sohbet_0.wav;Sero;;Köşede gri araba. İki gün, aynı yer. Plakayı yazdım.;hayır
+sero;gn_sero_sohbet_1.wav;Sero;;Çatıdan saydım. Kahveye on iki kişi girdi, on bir kişi çıktı.;hayır
+sero;gn_sero_sohbet_2.wav;Sero;;Cihat horluyor. Dört yüz metreden duyulur. Ölçtüm.;hayır
+sero;gn_sero_sohbet_3.wav;Sero;;Yarın yağmur var. Kuzeyden, öğleden sonra.;hayır
+sero;gn_sero_tamam_0.wav;Sero;;Anlaşıldı. Yerimi alıyorum.;hayır
+sero;gn_sero_tamam_1.wav;Sero;;Geliyorum. İki dakika.;hayır
+sero;gn_sero_red_0.wav;Sero;;Olumsuz. Sebebini sen biliyorsun.;hayır
+sero;gn_sero_veda_0.wav;Sero;;Arkana bak yürürken.;hayır
+sero;gn_sero_telefon_0.wav;Sero;;Sero. Dinliyorum.;hayır
+sero;gn_sero_arac_0.wav;Sero;;Arkadaki farlar üç dönüştür bizimle. Döndü. Temiz.;hayır
+sero;gn_sero_arac_1.wav;Sero;;Sağ aynayı ayarla. Kör nokta var.;hayır
+sero;gn_sero_gece_0.wav;Sero;;Gece benim saatim.;hayır
+sero;gn_sero_yagmur_0.wav;Sero;;Yağmur ayak sesini kapatır. Not aldım.;hayır
+sero;gn_sero_hafiza_kaldir_0.wav;Sero;;Beni açıkta bırakmadın. Kayda geçti.;hayır
+sero;gn_sero_hafiza_kotu_0.wav;Sero;;Söylediğin kayıtta duruyor. Silmedim.;hayır
+sero;gn_sero_gordum_0.wav;Sero;;Temas! İki yüz metre, saat iki yönünde!;hayır
+sero;gn_sero_yarali_0.wav;Sero;;Vuruldum. Konum aynı. Acele edin!;hayır
+sero;gn_sero_tesekkur_0.wav;Sero;;Borç yazıldı. Ödenecek.;hayır
+sivil1;gn_sivil_selam_0.wav;Hasan Koç;;Aleykümselam gardaş.;hayır
+sivil1;gn_sivil_selam_1.wav;Hasan Koç;;Buyur abi, birine mi baktın?;hayır
+sivil1;gn_sivil_selam_2.wav;Hasan Koç;;Merhaba.;hayır
+sivil1;gn_sivil_hal_0.wav;Hasan Koç;;Geçinip gidiyoz işte.;hayır
+sivil1;gn_sivil_hal_1.wav;Hasan Koç;;Şükür, idare ediyoz.;hayır
+sivil1;gn_sivil_hal_2.wav;Hasan Koç;;Sıcaktan bunaldım, başka derdim yok.;hayır
+sivil1;gn_sivil_sohbet_0.wav;Hasan Koç;;Mahalleye yeni bir reis gelmiş diyorlar. Sen misin yoksa?;hayır
+sivil1;gn_sivil_sohbet_1.wav;Hasan Koç;;Akşam maç var, kahvede izleyecez.;hayır
+sivil1;gn_sivil_sohbet_2.wav;Hasan Koç;;Bu yol iki yıldır kazılıyor, bitmedi gitti.;hayır
+sivil1;gn_sivil_sohbet_3.wav;Hasan Koç;;Şalgam içtin mi? İçmeden olmaz.;hayır
+sivil1;gn_sivil_kork_0.wav;Hasan Koç;;Silah var, kaçın!;hayır
+sivil1;gn_sivil_kork_1.wav;Hasan Koç;;Allah'ım sen koru!;hayır
+sivil1;gn_sivil_kork_2.wav;Hasan Koç;;Polis çağırın, polis!;hayır
+sivil1;gn_sivil_yagmur_0.wav;Hasan Koç;;Islandık be gardaş.;hayır
+sivil1;gn_sivil_gece_0.wav;Hasan Koç;;Bu saatte dolaşma, tekin değil buralar.;hayır
+sivil1;gn_sivil_veda_0.wav;Hasan Koç;;Eyvallah.;hayır
+sivil1;gn_sivil_veda_1.wav;Hasan Koç;;Hadi selametle.;hayır
+sukru;gn_sukru_selam_0.wav;Muhtar Şükrü;;Merhaba Savaş evladım, ikametgâhını yeniletecektin.;hayır
+sukru;gn_sukru_hal_0.wav;Muhtar Şükrü;;Tansiyonum çıktı gene. Bu mahalle beni bitirecek.;hayır
+sukru;gn_sukru_sohbet_0.wav;Muhtar Şükrü;;Lambayı belediyeye bildirdim. Üç kere bildirdim!;hayır
+sukru;gn_sukru_veda_0.wav;Muhtar Şükrü;;Hayırlı günler evladım.;hayır
+tumer;g103_66.wav;Tümer;;Anlatmaz tabii. Önce soralım: Bir adam ortadan kaybolunca kim kazanır, evlat?;hayır
+tumer;g103_68.wav;Tümer;;Ya da kendini kaçırtan. Bunu yastığının altına koy, öyle uyu.;hayır
+tumer;gn_tumer_selam_0.wav;Tümer;;Gel evlat. Sorun mu getirdin, cevap mı?;hayır
+tumer;gn_tumer_selam_1.wav;Tümer;;Hoş geldin evlat. Ayakkabın tozlu, uzaktan gelmişsin.;hayır
+tumer;gn_tumer_hal_0.wav;Tümer;;Nasılım? Bu soruyu en son kim ciddiye aldı evlat?;hayır
+tumer;gn_tumer_hal_1.wav;Tümer;;Bazı geceler olmayan sesler duyuyorum. Konuşuyorlar, dinliyorum.;hayır
+tumer;gn_tumer_sohbet_0.wav;Tümer;;Kuyuya düşen önce ipi mi arar, iteni mi? Düşün bunu.;hayır
+tumer;gn_tumer_sohbet_1.wav;Tümer;;Kurdun dişine değil, sürünün sessizliğine bak evlat.;hayır
+tumer;gn_tumer_sohbet_2.wav;Tümer;;Salih'le balığa gittik. O balık tuttu, ben kendimi.;hayır
+tumer;gn_tumer_sohbet_3.wav;Tümer;;Özgür acele etmiyor. Aferin ona. Dünya acele edenlerle dolu.;hayır
+tumer;gn_tumer_sohbet_4.wav;Tümer;;Bir adamı yenmek mi zor, affetmek mi? Cevabı bana söyleme.;hayır
+tumer;gn_tumer_telefon_0.wav;Tümer;;Dinliyorum evlat. Sessizliğini de dinliyorum.;hayır
+tumer;gn_tumer_veda_0.wav;Tümer;;Git evlat. Yol, yürüyene görünür.;hayır
+vedo;g106_111.wav;Vedo;;Kapı ezik. Kilit yamuk. Usta sağlam. Düzelir.;hayır
+vedo;gn_vedo_selam_0.wav;Vedo;;Selam. Çekicin yanına basma.;hayır
+vedo;gn_vedo_selam_1.wav;Vedo;;Hoş geldin. Araba nerede?;hayır
+vedo;gn_vedo_hal_0.wav;Vedo;;Kaynak var, macun var, boya var. İş var yani.;hayır
+vedo;gn_vedo_hal_1.wav;Vedo;;Bel ağrıyor. Çamurluk kadar eğildim.;hayır
+vedo;gn_vedo_sohbet_0.wav;Vedo;;Senin kapının fitili bitmiş. Rüzgâr alır.;hayır
+vedo;gn_vedo_sohbet_1.wav;Vedo;;Boya düz durur, altı pas. İnsan da öyle.;hayır
+vedo;gn_vedo_sohbet_2.wav;Vedo;;Cio dün geldi, çizik için ağladı. İki milim çizik.;hayır
+vedo;gn_vedo_sohbet_3.wav;Vedo;;Nuri Usta bağırırsa korkma. Susarsa kork.;hayır
+vedo;gn_vedo_veda_0.wav;Vedo;;Yağına, suyuna baktır.;hayır
+yildirim;gn_yildirim_selam_0.wav;Yıldırım;;Geldin mi? Dur, şu kablo beni çarpmadan söyleyeyim.;hayır
+yildirim;gn_yildirim_selam_1.wav;Yıldırım;;Yine mi biri sigortaya dokunmuş? Sen miydin?;hayır
+yildirim;gn_yildirim_hal_0.wav;Yıldırım;;Nasıl olayım? Merdiven kısa, direk uzun, maaş ondan da kısa!;hayır
+yildirim;gn_yildirim_hal_1.wav;Yıldırım;;Sabahtan beri üç lamba taktım, iki tanesi yandı. Yani yanık çıktı!;hayır
+yildirim;gn_yildirim_sohbet_0.wav;Yıldırım;;Muhtar lambayı bana sorar, ben belediyeye sorarım, belediye güneşi bekler!;hayır
+yildirim;gn_yildirim_sohbet_1.wav;Yıldırım;;Bu mahallenin kablosu benden yaşlı. O dinleniyor, ben çalışıyorum!;hayır
+yildirim;gn_yildirim_sohbet_2.wav;Yıldırım;;Kaçak elektrik kullanan ev var. Söylemem, ama lambası çok parlak!;hayır
+yildirim;gn_yildirim_veda_0.wav;Yıldırım;;Hadi git, gölge etme, zaten ışık yok!;hayır
+yusuf;gn_yusuf_selam_0.wav;İmam Yusuf;;Aleykümselam evladım.;hayır
+yusuf;gn_yusuf_hal_0.wav;İmam Yusuf;;Elhamdülillah, iyiyiz.;hayır
+yusuf;gn_yusuf_sohbet_0.wav;İmam Yusuf;;Öfke bir ateştir. Önce sahibini yakar.;hayır
+yusuf;gn_yusuf_sohbet_1.wav;İmam Yusuf;;Babanın cenazesini ben kıldırdım. Bütün mahalle ağladı.;hayır
+yusuf;gn_yusuf_veda_0.wav;İmam Yusuf;;Allah yolunu açık etsin.;hayır
+zahit;g111_202.wav;Zahit Ağa;;Hele bak, Azad'ın yanına yavru gelmiş. Zahit Ağa'ya selam vermeden avluya çıkılmaz.;hayır
+zahit;g111_204.wav;Zahit Ağa;kizgin;Sen sus! Bu avlunun havası da benim, güneşi de. Haftalığını getireceksin Karahan.;hayır
+zahit;g111_206.wav;Zahit Ağa;kizgin;O zaman bedenin öder. Alın şunu!;hayır
+zahit;g111_208.wav;Zahit Ağa;mutlu;Çıkar, çıkar. Şimdi görürüz. Alın şunu!;hayır
+zahit;gn_zahit_dusmanca_0.wav;Zahit Ağa;;Zahit Ağa'nın gölgesine basma Karahan!;hayır
+zahit;gn_zahit_dusmanca_1.wav;Zahit Ağa;;Azad'a söyle, Zahit Ağa unutmaz!;hayır
+zahit;gn_zahit_gordum_0.wav;Zahit Ağa;;Zahit Ağa geldi! Diz çök!;hayır
+zeynep;g104_85.wav;Zeynep Aksoy;kizgin;İki yıl yoksun, geldiğin gün yaralı getiriyorsun. Hiç değişmemişsin Savaş.;hayır
+zeynep;g104_87.wav;Zeynep Aksoy;supheli;Bunun yarası boya gibi. Neyse, yatırın. Sen de git, aklım sende kalmasın.;hayır
+zeynep;gn_zeynep_selam_0.wav;Zeynep Aksoy;;Yaralı mısın? Değilsen niye geldin?;hayır
+zeynep;gn_zeynep_selam_1.wav;Zeynep Aksoy;;Merhaba Savaş.;hayır
+zeynep;gn_zeynep_hal_0.wav;Zeynep Aksoy;;Yirmi dört saattir ayaktayım. Nasıl olayım?;hayır
+zeynep;gn_zeynep_hal_1.wav;Zeynep Aksoy;;İyiyim. Bugün kimse ölmedi, güzel gün.;hayır
+zeynep;gn_zeynep_sohbet_0.wav;Zeynep Aksoy;;Garip çok yetenekli. Onu bu işlere sokma, okusun.;hayır
+zeynep;gn_zeynep_sohbet_1.wav;Zeynep Aksoy;;Acile en çok senin mahallenden geliyorlar. Bir düşün bunu.;hayır
+zeynep;gn_zeynep_sohbet_2.wav;Zeynep Aksoy;;Hâlâ aynı şarkıyı dinliyor musun? Ben dinleyemiyorum.;hayır
+zeynep;gn_zeynep_telefon_0.wav;Zeynep Aksoy;;Alo, acil servis. Savaş? Ne oldu?;hayır
+zeynep;gn_zeynep_veda_0.wav;Zeynep Aksoy;;Seni burada görmek istemiyorum. Anladın sen onu.;hayır
+zeynep;gn_zeynep_veda_1.wav;Zeynep Aksoy;;Kendine iyi bak.;hayır

@@ -7,7 +7,7 @@ func saat(x:float)->void:
 	Dunya.ben.saat=x
 	Dunya.ben.guncelle_gok()
 func yeni()->void: Durum.sifirla() if Durum.has_method("sifirla") else Durum.yeni()
-func gorevler()->Array: return Veri.gorev_sira
+func gorevler()->Array: return Veri.gorev_sira+Veri.yan_sira
 ## Hızlı görev denemesi: ışınlanarak her adımı tetikler (sürüş/nişan becerisi sınanmaz)
 func gorev(q:String)->bool:
 	var G:=Gorev.ben
@@ -51,7 +51,7 @@ func gorev(q:String)->bool:
 			"bin": _bin(o.global_position+Vector3(3,0,0))
 			"konus":
 				var n:=Nufus.ben.kisi(a.kim[0])
-				if a.kim[0]=="baran" and a.kim.size()>1: n=Nufus.ben.kisi(a.kim[1])
+				if a.kim[0]=="savas" and a.kim.size()>1: n=Nufus.ben.kisi(a.kim[1])
 				if n==null: print("KISI YOK ",q," ",G.i," ",a.kim)
 				else:
 					if o.arac or o.global_position.distance_to(n.global_position)>3: G._isinla(n.global_position+Vector3(1.2,0,0))

@@ -3,7 +3,7 @@ class_name Diyalog extends Node
 static var ben:Diyalog
 signal secildi(i:int); signal gec; var aktif:=false; var oncekiler:=[]; var hizli:=false # hizli: otomatik test
 func _init()->void: ben=self
-func _kisi(id:String)->Karakter: return Oyuncu.ben if id=="baran" else Nufus.ben.kisi(id)
+func _kisi(id:String)->Karakter: return Oyuncu.ben if id=="savas" else Nufus.ben.kisi(id)
 func baslat(satir:Array,kisiler:Array,telefon:="")->void:
 	if aktif: return
 	aktif=true; var o:=Oyuncu.ben; o.girdi=Vector2.ZERO; o.ates=false; o.oto_kos=false; var K:=[]
@@ -40,13 +40,13 @@ func _oynat(satir:Array,K:Array,tel:String)->void:
 			if hizli: i=randi()%l.size()
 			else: Hud.ben.secenek(l); i=await secildi
 			var q=s.sec[i]; _etki(q.get("e",[]))
-			if q.get("r","")!="": await _soyle("baran",q.r,"",K,tel)
+			if q.get("r","")!="": await _soyle("savas",q.r,"",K,tel)
 			await _oynat(q.get("s",[]),K,tel)
 		elif s.has("e"): _etki(s.e)
 		else: await _soyle(s.k,s.r,s.get("d",""),K,tel)
 func _soyle(kim:String,r:String,duygu:String,K:Array,tel:String)->void:
 	var k:=_kisi(kim); var o:=Oyuncu.ben; var m:=Veri.metin(r); var u:=0.0; Hud.ben.altyazi(Veri.ad(kim),m,0,k)
-	if tel!="" and kim!="baran":
+	if tel!="" and kim!="savas":
 		var s:=Ses.replik(r); if s: Ses.telefonda(s); u=s.get_length()
 	elif k and is_instance_valid(k):
 		k.duygu=duygu; u=k.konus(r); if k.arac==null and k.sabit=="" and tel=="": k.oynat({"kizgin":["tartis1","tartis2"].pick_random(),"mutlu":"konus2","uzgun":"uzgun"}.get(duygu,["konus1","konus2","konus3"].pick_random()),.35)
@@ -94,21 +94,27 @@ func _kamera(k:Karakter,K:Array)->void:
 func _etki(e:Array)->void:
 	for q in e:
 		match q[0]:
-			"sadakat": Durum.sadakat(q[1],int(q[2])); Durum.hatirla(q[1],"karar_iyi" if int(q[2])>0 else "karar_kotu"); Durum.bildir("%s bunu unutmayacak"%Veri.ad(q[1]))
+			"sadakat": Durum.sadakat(q[1],int(q[2])); Durum.iliski_ekle("savas",q[1],int(q[2])); Durum.hatirla(q[1],"karar_iyi" if int(q[2])>0 else "karar_kotu"); Durum.bildir("%s bunu unutmayacak"%Veri.ad(q[1]))
 			"itibar": Durum.itibar(int(q[1]))
 			"karar": Durum.s.karar[q[1]]=q[2]
 			"para": Durum.para_ekle(int(q[1]),"Para")
 			"silah": Durum.silah_ekle(q[1]); Durum.bildir(Veri.silah[q[1]].ad+" aldın")
 			"esya": Durum.esya_ekle(q[1],int(q[2]) if q.size()>2 else 1); Durum.bildir(Veri.esya[q[1]][0]+" aldın")
 			"ekip": Nufus.ben.ekibe_al(q[1])
+			"iliski":
+				var y0:=Durum.iliski(q[1],q[2]); var y1:=Durum.iliski_ekle(q[1],q[2],int(q[3])); var bk:String=q[2] if q[1]=="savas" else (q[1] if q[2]=="savas" else "")
+				if bk!="": 
+					Durum.hatirla(bk,"karar_iyi" if y1>y0 else "karar_kotu")
+					if Durum.iliski_adi(y0)!=Durum.iliski_adi(y1): Durum.bildir("%s ile ilişkin: %s"%[Veri.ad(bk),Durum.iliski_adi(y1)])
 # ---------------------------------------------------------------- serbest konuşma
 func serbest(k:Npc)->void:
 	if aktif: return
 	aktif=true; var o:=Oyuncu.ben; o.kontrol=false; o.girdi=Vector2.ZERO; Hud.ben.sinema(true); k.konusmada=true; var id:=k.kimlik; var ana:bool=Durum.s.sadakat.has(id); var r:=Sohbet.ruh(id); var y:=k.global_position-o.global_position; o.yon=atan2(y.x,y.z); o.rotation.y=o.yon
 	if k.sabit=="" : k.yon=atan2(-y.x,-y.z); k.rotation.y=k.yon
-	var ilk:=Sohbet.sec("baran","selam"); if ilk!="": await _soyle("baran",ilk,"",[k],"")
-	var h:Array=Durum.s.hafiza.get(id,[]); var a:="selam"
-	if "kaldirdin" in h and randf()<.5: a="hafiza_kaldir"
+	var ilk:=Sohbet.sec("savas","selam"); if ilk!="": await _soyle("savas",ilk,"",[k],"")
+	var h:Array=Durum.s.hafiza.get(id,[]); var a:="selam"; var kus:bool=Durum.iliski("savas",id)<=-25 and Veri.gunluk.get(id,{}).has("dusmanca")
+	if kus: a="dusmanca"; r="kizgin"
+	elif "kaldirdin" in h and randf()<.5: a="hafiza_kaldir"
 	elif "karar_kotu" in h and randf()<.3: a="hafiza_kotu"
 	elif Dunya.ben.yagmur>.3 and randf()<.6: a="yagmur"
 	elif Dunya.ben.gece_orani()>.7 and randf()<.5: a="gece"
@@ -116,6 +122,7 @@ func serbest(k:Npc)->void:
 	if s!="": await _soyle(id,s,r,[k],"")
 	Durum.s.dostluk[id]=int(Durum.s.dostluk.get(id,0))+1
 	while aktif and is_instance_valid(k) and not k.olu:
+		if kus and Gorev.ben.yan_gorev(id)=="": break # arası bozuk olanla sohbet yürümez
 		var l:=["Nasılsın?","Ne var ne yok?"]; var ek:=[]
 		if ana: ek=["Beni takip et","Burada bekle"] if Nufus.ben.ekip_uyesi(id) else ["Ekibe çağır"]
 		if ana and Nufus.ben.ekip_uyesi(id): ek.append("Eve git")
@@ -126,10 +133,12 @@ func serbest(k:Npc)->void:
 			"Nasılsın?": await _ikili(k,"hal",r)
 			"Ne var ne yok?": await _ikili(k,"sohbet",r)
 			"Ekibe çağır":
-				if int(Durum.s.sadakat[id])<25: await _soyle(id,_v(id,"red"),"kizgin",[k],"")
+				var kv:=Nufus.ben.gecimsiz(id)
+				if kv!="": Durum.bildir("%s, %s varken gelmez"%[Veri.ad(id),Veri.ad(kv)]); await _soyle(id,_v(id,"red"),"kizgin",[k],"")
+				elif int(Durum.s.sadakat[id])<25: await _soyle(id,_v(id,"red"),"kizgin",[k],"")
 				else: await _soyle(id,_v(id,"tamam"),"mutlu",[k],""); Nufus.ben.ekibe_al(id); break
-			"Beni takip et": await _soyle("baran",_v("baran","takip"),"",[k],""); await _soyle(id,_v(id,"tamam"),"",[k],""); k.takip(o); break
-			"Burada bekle": await _soyle("baran",_v("baran","bekle"),"",[k],""); await _soyle(id,_v(id,"tamam"),"",[k],""); k.bekle(); break
+			"Beni takip et": await _soyle("savas",_v("savas","takip"),"",[k],""); await _soyle(id,_v(id,"tamam"),"",[k],""); k.takip(o); break
+			"Burada bekle": await _soyle("savas",_v("savas","bekle"),"",[k],""); await _soyle(id,_v(id,"tamam"),"",[k],""); k.bekle(); break
 			"Eve git": await _soyle(id,_v(id,"veda"),"",[k],""); Nufus.ben.ekipten_cikar(id); break
 			"İş var mı?": bitir(k); Gorev.ben.baslat(g); return
 			"Görüşürüz":
@@ -139,7 +148,7 @@ func serbest(k:Npc)->void:
 	bitir(k)
 func _v(id:String,t:String)->String: return Sohbet.sec(id,t)
 func _ikili(k:Npc,t:String,r:String)->void:
-	var b:=_v("baran",t); if b!="": await _soyle("baran",b,"",[k],"")
+	var b:=_v("savas",t); if b!="": await _soyle("savas",b,"",[k],"")
 	var s:=_v(k.kimlik,t); if s=="": s=_v(k.kimlik,"selam")
 	if s!="": await _soyle(k.kimlik,s,r,[k],"")
 func bitir(k:Npc)->void:

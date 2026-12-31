@@ -1,7 +1,7 @@
 class_name Silahli
 ## Ortak ateş hesapları
 static func ates_et(k:Karakter,hedef:Vector3,dag:float)->Dictionary:
-	var v:Dictionary=Veri.silah[k.silah_id]; var n:=k.namlu(); var sp:=k.get_world_3d().direct_space_state; var son:={}; var sus:bool=k.kimlik=="baran" and "susturucu" in Durum.s.ek.get(k.silah_id,[])
+	var v:Dictionary=Veri.silah[k.silah_id]; var n:=k.namlu(); var sp:=k.get_world_3d().direct_space_state; var son:={}; var sus:bool=k.kimlik=="savas" and "susturucu" in Durum.s.ek.get(k.silah_id,[])
 	Efekt.namlu(n,(hedef-n).normalized(),.35 if sus else 1.0); Ses.efekt(v.ses if not sus else "susturucu",n,2 if not sus else -8,"Silah",1.0,26.0 if not sus else 6.0); k.poz.geri_tep=v.tepme
 	var y0:=(hedef-n).normalized(); var kat:=k.bas()-Vector3(0,.25,0)
 	for i in v.sacma:

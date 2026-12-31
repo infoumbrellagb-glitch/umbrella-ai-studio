@@ -94,8 +94,9 @@ func _rehber()->void:
 		b.alignment=HORIZONTAL_ALIGNMENT_LEFT
 		v.add_child(b)
 static func rehber()->Array:
-	var l:=["tayfun","kerem","haydar","volkan","poyraz","meryem","elif","dursun","nuri","huseyin","memo","selo","zeynep","cemal"]
-	for k in ["ercan","suat","metin","selin","riza","levent"]:
+	var l:Array=Durum.s.sadakat.keys()+["meryem","elif","mecit","tumer","bengu","vedo","nuri","huseyin","memo","selo","zeynep","cemal"]
+	for k in ["gokhan","avukat","metin","selin","riza","levent","cengo","burak","nesih","kararli"]:
+		if Durum.dusman_mi(k): continue
 		if Durum.s.hafiza.has(k) or Durum.s.arama.any(func(x): return x[0]==k): l.append(k)
 	return l
 func _aramalar()->void:
@@ -212,7 +213,7 @@ func _banka()->void:
 func _ekip()->void:
 	_ust("Ekip")
 	var v:=_liste()
-	for id in ["tayfun","kerem","haydar","volkan","poyraz"]:
+	for id in Durum.s.sadakat:
 		var e:=Nufus.ben.ekip_uyesi(id)
 		var h:=UI.hk(8)
 		var l:=UI.etiket("%s\nSadakat %%%d"%[Veri.ad(id),Durum.s.sadakat.get(id,50)],20)
@@ -223,6 +224,7 @@ func _ekip()->void:
 		v.add_child(h)
 # ------------------------------------------------ aramalar
 func arama(id:String)->void:
+	if Nufus.ben.silahsiz: Durum.bildir("Telefonun emanette. Buradan kimseyi arayamazsın."); return
 	if mesgul or Diyalog.ben.aktif: return
 	mesgul=true
 	if acikmi: ac_kapa()
@@ -242,8 +244,8 @@ func arama(id:String)->void:
 	D.aktif=true
 	Oyuncu.ben.eline_al("telefon")
 	if Oyuncu.ben.arac==null: D._tel_poz(Oyuncu.ben)
-	var s:=Sohbet.sec("baran","telefon")
-	if s!="": await D._soyle("baran",s,"",[],"tel")
+	var s:=Sohbet.sec("savas","telefon")
+	if s!="": await D._soyle("savas",s,"",[],"tel")
 	s=Sohbet.sec(id,"telefon")
 	if s=="": s=Sohbet.sec(id,"selam")
 	if s!="": await D._soyle(id,s,"",[],"tel")
@@ -260,7 +262,9 @@ func arama(id:String)->void:
 			if s!="": await D._soyle(id,s,"",[],"tel")
 			continue
 		if c=="Yanıma gel":
-			var red:bool=int(Durum.s.sadakat[id])<25
+			var kv:=Nufus.ben.gecimsiz(id)
+			if kv!="": Durum.bildir("%s, %s varken gelmez"%[Veri.ad(id),Veri.ad(kv)])
+			var red:bool=int(Durum.s.sadakat[id])<25 or kv!=""
 			s=Sohbet.sec(id,"red" if red else "tamam")
 			if s!="": await D._soyle(id,s,"",[],"tel")
 			if not red: Nufus.ben.ekibe_al(id)
