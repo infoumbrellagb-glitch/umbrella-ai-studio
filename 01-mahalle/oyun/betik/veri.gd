@@ -27,7 +27,13 @@ func _oku(y:String)->Variant: return JSON.parse_string(FileAccess.get_file_as_st
 func _init()->void:
 	kisi=_oku("veri/karakterler.json"); arac=_oku("arac/araclar.json"); silah_uc=_oku("silah/silahlar.json"); replikler=_oku("veri/replikler.json"); gunluk=_oku("veri/gunluk.json"); diyalog=_oku("veri/diyaloglar.json")
 	var g:Dictionary=_oku("veri/gorevler.json"); gorevler=g.get("gorevler",{}); gorev_sira=g.get("ana",[]); yan_sira=g.get("yan",[])
-func ad(id:String)->String: var k=kisi.get(id); return k.lakap if k and k.lakap!="" else ("Mahalleli" if id.begins_with("sivil") or id.begins_with("kadin") else ("Adam" if id.begins_with("dusman") else id.capitalize()))
+func ad(id:String)->String: var k=kisi.get(id); return k.lakap if k and k.lakap!="" else ("Mahalleli" if id.begins_with("sivil") or id.begins_with("kadin") else ("Haraççı" if id.begins_with("dusman") else "Mahalleli"))
+const ERKEK_AD:=["Hasan","Ramazan","Emre","İsmail","Mustafa","Osman","Recep","Yaşar","Kemal","Serkan","Tuncay","Bekir","Adem","Hakan","Veysel","Musa"]
+const KADIN_AD:=["Hatice","Derya","Fadime","Ayşe","Emine","Gülsüm","Sevgi","Nurcan","Songül","Leyla","Hacer","Filiz"]
+func sakin_adi(id:String)->String: # aynı model birden çok kişide kullanıldığından her sakine ayrı ad
+	if id.begins_with("sivil"): return ERKEK_AD.pick_random()
+	if id.begins_with("kadin"): return KADIN_AD.pick_random()
+	return ad(id)
 func metin(id:String)->String: return replikler.get(id,{}).get("m","")
 func para(x:int)->String:
 	var s:=str(absi(x)); var o:=""

@@ -98,7 +98,8 @@ ekle('battal',32,('Battal Ağa','Battal',51,'Koğuş ağası','Otoriter, adil.',
 ekle('levent',33,('Levent Arı','Doktor Levent',42,'Doktor','Titiz, sır tutar.','Soru sormadan tedavi eder.',b(yetenek=['Ameliyat'],ses=['dfki',1.04,1.02],iliski={'zeynep':'İş arkadaşı'})),
  yas=43,kas=.45,kilo=.45,boy=.6,kiyafet=giy('male_worksuit01',0,(.80,.82,.83),(.35,.45,.48)),sac='short01',sac_renk=(.16,.13,.11),golge=.3)
 # ---------------- SİVİL + DÜŞMAN TİPLERİ (genel)
-def siv(id,s,**k): ekle(id,s,(id,'',0,'','','',b(ses=k.pop('ses',['fahrettin',1.,1.]))),**k)
+SAKIN={'sivil1':('Hasan Koç','Hasan',34),'sivil2':('Ramazan Yavuz','Ramazan',45),'sivil3':('Emre Doğan','Emre',23),'sivil4':('İsmail Tan','İsmail',52),'kadin1':('Hatice Korkmaz','Hatice',31),'kadin2':('Derya Uslu','Derya',24),'kadin3':('Fadime Yılmaz','Fadime Teyze',66)}
+def siv(id,s,**k): ekle(id,s,((*SAKIN[id],'Mahalle sakini') if id in SAKIN else ('Haraççı','Haraççı',0,'Rakip çete üyesi'))+('','',b(ses=k.pop('ses',['fahrettin',1.,1.]))),**k)
 siv('sivil1',41,yas=33,kas=.5,kilo=.55,boy=.5,kiyafet=giy(G+'1',1,(.48,.28,.22),KOT,desen='kare'),sac='short02',sac_renk=KOY,biyik=.6,golge=.4)
 siv('sivil2',42,yas=66,kas=.35,kilo=.6,boy=.35,kiyafet=giy(G+'2',0,(.26,.28,.30),(.17,.15,.13),duz=True),sac='short04',sac_renk=(.55,.54,.53),biyik=.9,cilt='old_caucasian_male',kas_renk=(.4,.39,.38),ses=['dfki',.92,.96])
 siv('sivil3',43,yas=24,kas=.5,kilo=.4,boy=.6,kiyafet=giy(G+'4',5,(.14,.36,.28),SIYAH,duz=True),sac='culturalibre_hair_05',sac_renk=(.17,.1,.05),sakal=.2,ses=['fettah',1.08,1.04])
